@@ -1,0 +1,28 @@
+# Equipe
+
+## Equipe de Gerência
+
+|              Membro             |            Email            |     GitHub     |
+|:-------------------------------:|:---------------------------:|:--------------:|
+|     João Vitor Araujo Moura     |    joao18araujo@gmail.com   |[@joao18araujo](https://github.com/joao18araujo)|
+| Mateus Manuel Rodrigues Bezerra |   mateusmanuel21@gmail.com  |[@mateusmanuel](https://github.com/mateusmanuel)|
+|     Renata Soares dos Santos    |    renata.sds09@gmail.com   |[@renatasoares](https://github.com/renatasoares)|
+|     Sabryna de Sousa Pessoa     | sabryna.sousa1323@gmail.com |[@sabrynaasousa](https://github.com/sabrynaasousa)|
+
+## Equipe de Desenvolvimento
+
+|               Membro              |           Email           |       GitHub      |
+|:---------------------------------:|:-------------------------:|:-----------------:|
+|     Allan Jefrey Pereira Nobre    |   allanjefrey9@gmail.com  |[@AllanNobre](https://github.com/AllanNobre)|
+|   Hugo Alves dos Santos Barbosa   |    hugo.asb96@gmail.com   |[@hugo-asb](https://github.com/hugo-asb)|
+| Igor Gabriel Marciano Evangelista |  igorgabriel515@gmail.com |[@igor-gme](https://github.com/igor-gme)|
+|      João Paulo Nunes Soares      |  joaopaulo331.2@gmail.com |[@joaopaulonsoares](https://github.com/joaopaulonsoares)|
+|        Roger da Silva Lenke       |    rogerlenke@gmail.com   |[@Rdlenke](https://github.com/Rdlenke)|
+|    Ronyell Henrique dos Santos    | ronyellhenrique@gmail.com |[@Ronyell](https://github.com/Ronyell)|
+
+## Coaches
+
+|     Membro     |        E-mail       |     GitHub    |
+|:--------------:|:-------------------:|:-------------:|
+| João Guilherme |  joaaogui@gmail.com |[@joaaogui](https://github.com/joaaogui)|
+|  Elmar Roberto | elmarc5@hotmail.com |[@ElmarRoberto](https://github.com/ElmarRoberto)|
