@@ -25,4 +25,4 @@
 |     Membro     |        E-mail       |     GitHub    |
 |:--------------:|:-------------------:|:-------------:|
 | João Guilherme |  joaaogui@gmail.com |[@joaaogui](https://github.com/joaaogui)|
-|  Elmar Roberto | elmarc5@hotmail.com |[@ElmarRoberto](https://github.com/ElmarRoberto)|
+|  Elmar Roberto | elmarunb@gmail.com |[@ElmarRoberto](https://github.com/ElmarRoberto)|
