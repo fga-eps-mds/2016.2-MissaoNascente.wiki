@@ -6,10 +6,10 @@
 [6. Riscos](#6-riscos)  
 [7. Resumo do cronograma de marcos](#7-resumo-do-cronograma-de-marcos)  
 [8. Resumo do orçamento](#8-resumo-do-orçamento)  
-[9. Lista das partes interessadas](#9-lista-das-partes-interessadas) 
-[10. Requisitos para a aprovação do projeto](#10-requisitos-para-aprovação-do-projeto) 
-[11. Gerência do projeto](#11-gerência-do-projeto) 
-[12. Patrocinadores](#12-patrocinadores) 
+[9. Lista das partes interessadas](#9-lista-das-partes-interessadas)   
+[10. Requisitos para a aprovação do projeto](#10-requisitos-para-aprovação-do-projeto)   
+[11. Gerência do projeto](#11-gerência-do-projeto)   
+[12. Patrocinadores](#12-patrocinadores)   
 
 ### 1. Introdução
 ### 2. Descrição do projeto 
