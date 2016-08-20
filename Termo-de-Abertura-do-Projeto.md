@@ -20,13 +20,19 @@
 ### 7. Resumo do cronograma de marcos
 ### 8. Resumo do orçamento
 ### 9. Lista das partes interessadas
-* **Equipe do Jardim de Botânico**   
+* **Superintendência técnico científica do Jardim de Botânico (SUTEC)**   
+"A equipe técnica do JBB é composta por servidores públicos que trabalham em prol da conscientização ambiental para produzir e divulgar conhecimento sobre o Bioma Cerrado, além de sensibilizar a sociedade para sua conservação." (JBB, [201-?]). As informações da equipe da SUTEC envolvida no projeto estão listadas na tabela abaixo:   
+
+|              Nome             |           Cargo            |   
+|:-----------------------------:|:--------------------------:|   
+| Vânia Araújo Soares | Superintendente Técnico |   
+| Ana Luiza Rios Caldas| Gerente de Apoio Educacional|   
 * **Visitantes da trilha**  
 O público que realiza a trilha geralmente são estudantes em visitas organizadas por instituições de ensino, e ocasionalmente alguns entusiastas do Jardim Botânico de Brasília.  
 * **Equipe de Gerência de Projetos e Portfólios de _Software_**  
 A equipe de gerência de projetos e portfólio de _software_ é formada por alunos de graduação de Engenharia de _Software_ da Universidade de Brasília campus Gama que cursam a disciplina Gerência de Projetos e Portfólios de _Software_, cuja informações estão listadas na tabela abaixo:
 
-|              Membro             |            Email            |
+|              Nome             |            _E-mail_            |
 |:-------------------------------:|:---------------------------:|
 |     João Vitor Araujo Moura     |    joao18araujo@gmail.com   |
 | Mateus Manuel Rodrigues Bezerra |   mateusmanuel21@gmail.com  |
@@ -36,7 +42,7 @@ A equipe de gerência de projetos e portfólio de _software_ é formada por alun
 * **Equipe de Desenvolvimento de _Software_**   
 A equipe de desenvolvimento de _software_ é formada por alunos de graduação de Engenharia de _Software_ da Universidade de Brasília campus Gama que cursam a disciplina Gerência de Projetos e Portfólios de _Software_, cuja informações estão listadas na tabela abaixo:
 
-|               Membro              |           Email           |       
+|               Nome             |           _E-mail_           |       
 |:---------------------------------:|:-------------------------:|
 |     Allan Jefrey Pereira Nobre    |   allanjefrey9@gmail.com  |
 |   Hugo Alves dos Santos Barbosa   |    hugo.asb96@gmail.com   |
