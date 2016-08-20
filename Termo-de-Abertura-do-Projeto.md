@@ -20,6 +20,31 @@
 ### 7. Resumo do cronograma de marcos
 ### 8. Resumo do orçamento
 ### 9. Lista das partes interessadas
+* **Equipe do Jardim de Botânico**   
+* **Visitantes da trilha**  
+O público que realiza a trilha geralmente são estudantes em visitas organizadas por instituições de ensino, e ocasionalmente alguns entusiastas do Jardim Botânico de Brasília.  
+* **Equipe de Gerência de Projetos e Portfólios de _Software_**  
+A equipe de gerência de projetos e portfólio de _software_ é formada por alunos de graduação de Engenharia de _Software_ da Universidade de Brasília campus Gama que cursam a disciplina Gerência de Projetos e Portfólios de _Software_, cuja informações estão listadas na tabela abaixo:
+
+|              Membro             |            Email            |
+|:-------------------------------:|:---------------------------:|
+|     João Vitor Araujo Moura     |    joao18araujo@gmail.com   |
+| Mateus Manuel Rodrigues Bezerra |   mateusmanuel21@gmail.com  |
+|     Renata Soares dos Santos    |    renata.sds09@gmail.com   |
+|     Sabryna de Sousa Pessoa     | sabryna.sousa1323@gmail.com |
+
+* **Equipe de Desenvolvimento de _Software_**   
+A equipe de desenvolvimento de _software_ é formada por alunos de graduação de Engenharia de _Software_ da Universidade de Brasília campus Gama que cursam a disciplina Gerência de Projetos e Portfólios de _Software_, cuja informações estão listadas na tabela abaixo:
+
+|               Membro              |           Email           |       
+|:---------------------------------:|:-------------------------:|
+|     Allan Jefrey Pereira Nobre    |   allanjefrey9@gmail.com  |
+|   Hugo Alves dos Santos Barbosa   |    hugo.asb96@gmail.com   |
+| Igor Gabriel Marciano Evangelista |  igorgabriel515@gmail.com |
+|      João Paulo Nunes Soares      |  joaopaulo331.2@gmail.com |
+|        Roger da Silva Lenke       |    rogerlenke@gmail.com   |
+|    Ronyell Henrique dos Santos    | ronyellhenrique@gmail.com |
+
 ### 10. Requisitos para aprovação do projeto
 ### 11. Gerência do projeto
 ### 12. Patrocionadores
