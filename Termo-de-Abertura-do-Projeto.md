@@ -52,5 +52,9 @@ A equipe de desenvolvimento de _software_ é formada por alunos de graduação d
 |    Ronyell Henrique dos Santos    | ronyellhenrique@gmail.com |
 
 ### 10. Requisitos para aprovação do projeto
+
 ### 11. Gerência do projeto
-### 12. Patrocionadores
+A equipe de gerência do projeto é formada por alunos de graduação de Engenharia de _Software_ da Universidade de Brasília campus Gama que cursam a disciplina Gerência de Projetos e Portfólios de _Software_ que possuem a responsabilidade de monitorar, planejar, controlar e executar todo o processo envolvido no projeto.
+
+### 12. Patrocinadores
+O patrocinador do projeto é o Jardim Botânico de Brasília (JBB) que "é uma área protegida, vinculada à Secretaria de Meio Ambiente do Distrito Federal – SEMA/DF, cujas atividades são: a constituição e manutenção de Coleções de Plantas, Desenvolvimento de Pesquisa, Educação Ambiental e Lazer orientados para a conservação da Biodiversidade." (JBB, [201-?]).
