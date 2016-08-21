@@ -17,7 +17,7 @@
 | 21/08/2016 |   0.3    |       Posicionamento        |  Ronyell Henrique|
 | 21/08/2016 |   0.4    |       Descrição dos Envolvidos e dos Usuários        |  Allan Jefrey|
 
-
+<br>
 ### 1. Introdução
 #### 1.1 Finalidade
 
@@ -35,7 +35,7 @@ JARDIM BOTÂNICO DE BRASÍLIA. Quem somos. Disponível em: <http://www.jardimbot
 
 Este documento contém detalhes das características a respeito do software a ser construído, tornando evidentes os problemas que estimularam sua criação e as soluções a eles propostas. A organização aqui utilizada se dá da seguinte maneira: inicialmente estarão apresentadas as razões que influenciaram o desenvolvimento da aplicação, assim como a descrição dos envolvidos. No fim são mostrados os recursos do produto, suas funcionalidades e os aspectos para medição de qualidade.
 
-
+<br>
 ### 2. Posicionamento
 
 #### 2.1  Oportunidade de Negócios
@@ -93,7 +93,7 @@ com a natureza.
   </tr>
 </table>
 
-
+<br>
 ### 3. Descrição dos Envolvidos e dos Usuários
 
 #### 3.1  Resumo dos Envolvidos
@@ -294,8 +294,14 @@ O software será utilizado através de dispositivos móveis que possuam o sistem
 ##### 3.7.1 Métodos tradicionais de aprendizado
 Por diversos fatores, alguns visitantes podem preferir optar por um método mais tradicional de instrução como: cartazes, placas e o próprio guia do JBB como fontes únicas de informação sobre a biodiversidade do Jardim Botânico de Brasília, descartando o uso do aplicativo.
 
-
+<br>
 ### 4. Visão Geral do Produto
+
+<br>
 ### 5. Recursos do Produto
+
+<br>
 ### 6. Restrições
+
+<br>
 ### 7. Faixas de Qualidade
