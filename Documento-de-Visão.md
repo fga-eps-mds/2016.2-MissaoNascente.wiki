@@ -312,12 +312,12 @@ com a natureza.
 
 <br>
 ### 5. Recursos do Produto
-* Modo explorador, onde o usuário caminha pelo ambiente a procura de elementos para armazenar em seu almanaque.  
-* Modo aventura, no qual o usuário segue o percurso de uma trilha a fim de realizar algumas missões e para isso ele conta com a ajuda de um professor virtual.  
-* O usuário pode responder perguntas a cerca dos conteúdos apresentados para obter mais energia. Essa energia é um recurso utilizado dentro do jogo para que os elementos possam ser registrados em almanaques e vai sendo gasto a cada registro.  
-* O usuário ganhará conquistas de acordo com ações especiais realizadas dentro do jogo.  
-* O usuário pode registrar fotos de momentos durante sua exploração, que substitui a ilustração padrão do elemento pela imagem capturada, de maneira que o almanaque de cada usuário seja diferente.  
-* Ranking comparativo de pontuações entre usuários, que será depende do modo explorador e da quantidade de elementos registrados no almanaque.
+* <p align="justify">Modo explorador, onde o usuário caminha pelo ambiente a procura de elementos para armazenar em seu almanaque.  
+* <p align="justify">Modo aventura, no qual o usuário segue o percurso de uma trilha a fim de realizar algumas missões e para isso ele conta com a ajuda de um professor virtual.  
+* <p align="justify">O usuário pode responder perguntas a cerca dos conteúdos apresentados para obter mais energia. Essa energia é um recurso utilizado dentro do jogo para que os elementos possam ser registrados em almanaques e vai sendo gasto a cada registro.  
+* <p align="justify">O usuário ganhará conquistas de acordo com ações especiais realizadas dentro do jogo.  
+* <p align="justify">O usuário pode registrar fotos de momentos durante sua exploração, que substitui a ilustração padrão do elemento pela imagem capturada, de maneira que o almanaque de cada usuário seja diferente.  
+* <p align="justify">Ranking comparativo de pontuações entre usuários, que será depende do modo explorador e da quantidade de elementos registrados no almanaque.
 
 <br>
 ### 6. Restrições
