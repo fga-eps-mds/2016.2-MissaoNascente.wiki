@@ -14,7 +14,7 @@
 |:----------:|:--------:|:---------------------------:|:-------------:|
 | 20/08/2016 |   0.1    |      Início do documento    |  Roger Lenke  |
 | 21/08/2016 |   0.2    |        Introdução           |  Roger Lenke  |
-| 21/08/2016 |   0.3    |    Descrição do Problema    |  Ronyell Henrique|
+| 21/08/2016 |   0.3    |       Posicionamento        |  Ronyell Henrique|
 
 ### 1. Introdução
 #### 1.1 Finalidade
@@ -43,23 +43,53 @@ Dessa forma o (NOME DO APLICATIVO) visa auxiliar e motivar as pessoas durante vi
 com a natureza.
 
 #### 2.2  Descrição do Problema
-
-|**O problema seria**	| a falta de incentivo para retornar ao JBB e o desinteresse em relação as informações ecológicas apresentadas.|
-|:----:|:----:|
-|**Que afeta** |  os visitantes do Jardim Botânico.				   |
-|**Cujo impacto é**| o desperdício do espaço e do conhecimento sobre o cerrado.|
-|**E uma boa solução seria**| uma aplicação que estimulasse os visitantes a explorar a área com mais interesse, aprendendo mais sobre a vegetação local e despertando o sentimento de retorno para obter mais informações.|
-
+<table style="width:100%">
+  <tr>
+    <td><b>O problema seria</b>.</td>
+    <td>a falta de incentivo para retornar ao JBB e o desinteresse em relação as informações ecológicas apresentadas</td> 
+  </tr>
+  <tr>
+    <td><b>que afeta</b></td>
+    <td>os visitantes do Jardim Botânico</td> 
+  </tr>
+  <tr>
+    <td><b>cujo impacto é</b></td>
+    <td>o desperdício do espaço e do conhecimento sobre o cerrado</td> 
+  </tr>
+   <tr>
+    <td><b>e uma boa solução seria</b></td>
+    <td>uma aplicação que estimulasse os visitantes a explorar a área com mais interesse, aprendendo mais sobre a vegetação local e despertando o sentimento de retorno para obter mais informações.</td> 
+  </tr>
+</table>
 
 #### 2.3  Sentença de Posição do Produto
 
-|**Para**| visitantes do JBB.						   |
-|:----:|:----:|
-|**Que**| precisam de um estímulo para explorar a área.     |
-|**O**| (NOME DO APLICATIVO).	                                   |
-|**Que**| é um aplicativo mobile.	                                   |
-|**Diferente de**| métodos tradicionais de aprendizado.	                   |
-|**Nosso  Produto**| oferece uma forma divertida de conhecer mais sobre o cerrado. |
+<table style="width:100%">
+  <tr>
+    <td><b>Para</b></td>
+    <td>visitantes do JBB</td> 
+  </tr>
+  <tr>
+    <td><b>que</b></td>
+    <td>precisam de um estímulo para explorar a área.</td> 
+  </tr>
+  <tr>
+    <td><b>o</b></td>
+    <td>(NOME DO APLICATIVO)</td> 
+  </tr>
+   <tr>
+    <td><b>que</b></td>
+    <td>é um aplicativo mobile</td> 
+  </tr>
+   <tr>
+    <td><b>diferente de</b></td>
+    <td>métodos tradicionais de aprendizado</td> 
+  </tr>
+   <tr>
+    <td><b>nosso produto</b></td>
+    <td>oferece uma forma divertida de conhecer mais sobre o cerrado.</td> 
+  </tr>
+</table>
 
 ### 3. Descrição dos Envolvidos e dos Usuários
 ### 4. Visão Geral do Produto
