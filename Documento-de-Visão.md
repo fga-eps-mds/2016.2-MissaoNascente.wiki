@@ -14,6 +14,7 @@
 |:----------:|:--------:|:---------------------------:|:-------------:|
 | 20/08/2016 |   0.1    |      Início do documento    |  Roger Lenke  |
 | 21/08/2016 |   0.2    |        Introdução           |  Roger Lenke  |
+| 21/08/2016 |   0.3    |    Descrição do Problema    |  Ronyell Henrique|
 
 ### 1. Introdução
 #### 1.1 Finalidade
@@ -33,6 +34,33 @@ JARDIM BOTÂNICO DE BRASÍLIA. Quem somos. Disponível em: <http://www.jardimbot
 Este documento contém detalhes das características a respeito do software a ser construído, tornando evidentes os problemas que estimularam sua criação e as soluções a eles propostas. A organização aqui utilizada se dá da seguinte maneira: inicialmente estarão apresentadas as razões que influenciaram o desenvolvimento da aplicação, assim como a descrição dos envolvidos. No fim são mostrados os recursos do produto, suas funcionalidades e os aspectos para medição de qualidade.
 
 ### 2. Posicionamento
+
+#### 2.1  Oportunidade de Negócios
+É cada vez mais evidente que a população - principalmente os jovens estudantes - vivencia uma fase tecnologicamente intensa, 
+onde locais como o Jardim Botânico de Brasília, que é um espaço interessante para o aprendizado e para o envolvimento com a 
+biodiversidade, acabam perdendo o verdadeiro foco que deveriam ter, considerando a importância ecológica e didática que possuem. 
+Dessa forma o (NOME DO APLICATIVO) visa auxiliar e motivar as pessoas durante visitas ao local, para maior absorção do conhecimento e interação 
+com a natureza.
+
+#### 2.2  Descrição do Problema
+
+|**O problema seria**	| a falta de incentivo para retornar ao JBB e o desinteresse em relação as informações ecológicas apresentadas.|
+|:----:|:----:|
+|**Que afeta** |  os visitantes do Jardim Botânico.				   |
+|**Cujo impacto é**| o desperdício do espaço e do conhecimento sobre o cerrado.|
+|**E uma boa solução seria**| uma aplicação que estimulasse os visitantes a explorar a área com mais interesse, aprendendo mais sobre a vegetação local e despertando o sentimento de retorno para obter mais informações.|
+
+
+#### 2.3  Sentença de Posição do Produto
+
+|**Para**| visitantes do JBB.						   |
+|:----:|:----:|
+|**Que**| precisam de um estímulo para explorar a área.     |
+|**O**| (NOME DO APLICATIVO).	                                   |
+|**Que**| é um aplicativo mobile.	                                   |
+|**Diferente de**| métodos tradicionais de aprendizado.	                   |
+|**Nosso  Produto**| oferece uma forma divertida de conhecer mais sobre o cerrado. |
+
 ### 3. Descrição dos Envolvidos e dos Usuários
 ### 4. Visão Geral do Produto
 ### 5. Recursos do Produto
