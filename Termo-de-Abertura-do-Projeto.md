@@ -10,6 +10,7 @@
 [10. Requisitos para a aprovação do projeto](#10-requisitos-para-aprovação-do-projeto)   
 [11. Gerência do projeto](#11-gerência-do-projeto)   
 [12. Patrocinadores](#12-patrocinadores)   
+[13. Referências bibliográficas](#13-referências-bibliográficas)   
 
 ### 1. Introdução
 ### 2. Descrição do projeto 
@@ -58,3 +59,6 @@ A equipe de gerência do projeto é formada por alunos de graduação de Engenha
 
 ### 12. Patrocinadores
 O patrocinador do projeto é o Jardim Botânico de Brasília (JBB) que "é uma área protegida, vinculada à Secretaria de Meio Ambiente do Distrito Federal – SEMA/DF, cujas atividades são: a constituição e manutenção de Coleções de Plantas, Desenvolvimento de Pesquisa, Educação Ambiental e Lazer orientados para a conservação da Biodiversidade." (JBB, [201-?]).
+
+### 13. Referências Bibliográficas
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: _Project Management Institute_, 2013.
