@@ -15,6 +15,8 @@
 | 20/08/2016 |   0.1    |      Início do documento    |  Roger Lenke  |
 | 21/08/2016 |   0.2    |        Introdução           |  Roger Lenke  |
 | 21/08/2016 |   0.3    |       Posicionamento        |  Ronyell Henrique|
+| 21/08/2016 |   0.4    |       Descrição dos Envolvidos e dos Usuários        |  Allan Jefrey|
+
 
 ### 1. Introdução
 #### 1.1 Finalidade
@@ -33,6 +35,7 @@ JARDIM BOTÂNICO DE BRASÍLIA. Quem somos. Disponível em: <http://www.jardimbot
 
 Este documento contém detalhes das características a respeito do software a ser construído, tornando evidentes os problemas que estimularam sua criação e as soluções a eles propostas. A organização aqui utilizada se dá da seguinte maneira: inicialmente estarão apresentadas as razões que influenciaram o desenvolvimento da aplicação, assim como a descrição dos envolvidos. No fim são mostrados os recursos do produto, suas funcionalidades e os aspectos para medição de qualidade.
 
+
 ### 2. Posicionamento
 
 #### 2.1  Oportunidade de Negócios
@@ -45,7 +48,7 @@ com a natureza.
 #### 2.2  Descrição do Problema
 <table style="width:100%">
   <tr>
-    <td><b>O problema seria</b>.</td>
+    <td><b>O problema seria</b></td>
     <td>a falta de incentivo para retornar ao JBB e o desinteresse em relação as informações ecológicas apresentadas</td> 
   </tr>
   <tr>
@@ -63,7 +66,6 @@ com a natureza.
 </table>
 
 #### 2.3  Sentença de Posição do Produto
-
 <table style="width:100%">
   <tr>
     <td><b>Para</b></td>
@@ -91,7 +93,208 @@ com a natureza.
   </tr>
 </table>
 
+
 ### 3. Descrição dos Envolvidos e dos Usuários
+
+#### 3.1  Resumo dos Envolvidos
+<table style="width:100%">
+  <tr>
+    <td><b>Nome</b></td>
+    <td><b>Descrição</b></td>
+    <td><b>Responsabilidade</b></td>
+  </tr>
+  <tr>
+    <td>Equipe de Programação</td>
+    <td>Estudantes da Universidade de Brasília da disciplina de Métodos de Desenvolvimento de software.</td>
+    <td>Desenvolver e implementar o software descrito neste documento.</td>
+  </tr>
+  <tr>
+    <td>Equipe de Gestão do Projeto</td>
+    <td>Universidade de Brasília da disciplina de Gestão de Portfólios e Projetos de software.</td>
+    <td>Desenvolvimento da aplicação, identificando possíveis problemas e apontando caminhos e soluções.</td>
+  </tr>
+  <tr>
+    <td>Clientes</td>
+    <td>Colaboradores da Superintendência técnico científica do Jardim Botânico (SUTEC).</td>
+    <td>Disponibilizar informações, que deverão estar contidas na aplicação para a transferência aos usuários.</td>
+  </tr>
+</table>
+
+#### 3.2  Resumo dos Usuários
+<table style="width:100%">
+  <tr>
+    <td><b>Nome</b></td>
+    <td><b>Descrição</b></td>
+  </tr>
+  <tr>
+    <td>Visitante</td>
+    <td>Pessoa que irá visitar o JBB e deseja se relacionar de uma forma mais descontraída com o cerrado e seus elementos</td>
+  </tr>
+</table>
+
+#### 3.3  Ambiente do Usuário
+O software será utilizado através de dispositivos móveis que possuam o sistema operacional Android. O aparelho deverá ter a versão do Android igual ou superior a (VERSÃO ANDROID).
+
+#### 3.4  Perfis dos Envolvidos
+##### 3.4.1 Equipe de Gestão de Projeto
+<table style="width:100%">
+  <tr>
+    <td><b>Representantes</b></td>
+    <td>João Vitor Araujo Moura (14/0023518)<br>Mateus Manuel Rodrigues Bezerra (14/0063978)<br>Renata Soares dos Santos (14/0065415)<br>Sabryna de Sousa Pessoa (14/0051155)</td>
+  </tr>
+  <tr>
+    <td><b>Descrição</b></td>
+    <td>Gerentes de Projeto.</td>
+  </tr>
+  <tr>
+    <td><b>Tipo</b></td>
+    <td>Estudantes da Universidade de Brasília da disciplina de Gestão de Portifólios e Projetos de software.</td>
+  </tr>
+  <tr>
+    <td><b>Responsabilidades</b></td>
+    <td>Estabelecer metas e prazos, assim como organizar a equipe conduzindo-a aos objetivos propostos.</td>
+  </tr>
+  <tr>
+    <td><b>Critérios de Sucesso</b></td>
+    <td>Manter a equipe comprometida com o projeto, contribuir com o crescimento profissional da equipe de desenvolvimento, estabelecer um processo de desenvolvimento de software bem definido e entregar o produto dentro do prazo, custo e nível de qualidade planejados.</td>
+  </tr>
+  <tr>
+    <td><b>Envolvimento</b></td>
+    <td>Alto.</td>
+  </tr>
+  <tr>
+    <td><b>Comentários/Problemas</b></td>
+    <td>*Será preenchido por GPP*</td>
+  </tr>
+</table>
+
+##### 3.4.2 Equipe de Desenvolvimento
+<table style="width:100%">
+  <tr>
+    <td><b>Representantes</b></td>
+    <td>Allan Jefrey Pereira Nobre (15/0029624)<br>Hugo Alves dos Santos Barbosa (15/0036884)<br>Igor Gabriel Marciano Evangelista (15/0037074)<br>João Paulo Nunes Soares (15/0038267)<br>Roger da Silva Lenke (15/0021437)<br>Ronyell Henrique dos Santos (15/0046073)</td>
+  </tr>
+  <tr>
+    <td><b>Descrição</b></td>
+    <td>Desenvolvedores.</td>
+  </tr>
+  <tr>
+    <td><b>Tipo</b></td>
+    <td>Estudantes da Universidade de Brasília da disciplina de Métodos de Desenvolvimento de software (MDS).</td>
+  </tr>
+  <tr>
+    <td><b>Responsabilidades</b></td>
+    <td>Desenvolvimento, implementação e testagem da aplicação.</td>
+  </tr>
+  <tr>
+    <td><b>Critérios de Sucesso</b></td>
+    <td>Entrega do software com as funções requisitadas implementadas dentro do prazo estipulado.</td>
+  </tr>
+  <tr>
+    <td><b>Envolvimento</b></td>
+    <td>Alto.</td>
+  </tr>
+  <tr>
+    <td><b>Comentários/Problemas</b></td>
+    <td>O desafio em aprender uma nova linguagem e aplicá-la em um projeto de porte maior do que qualquer outro feito pelos integrantes da equipe de desenvolvimento, além do fator programar em equipe, que é uma grande novidade para os desenvolvedores.</td>
+  </tr>
+</table>
+
+##### 3.4.3 Superintendência técnico científica do Jardim Botânico (SUTEC)
+<table style="width:100%">
+  <tr>
+    <td><b>Representantes</b></td>
+    <td>Vânia Araújo Soares<br>Ana Luiza Rios Caldas</td>
+  </tr>
+  <tr>
+    <td><b>Descrição</b></td>
+    <td>Colaboradores que trabalham com o objetivo de promover a conscientização ambiental, divulgando conhecimento sobre o cerrado e frisando a importância da preservação desse bioma, promovendo o lazer e a educação ambiental, além de promoverem pesquisas e a criação de novas tecnologias.</td>
+  </tr>
+  <tr>
+    <td><b>Tipo</b></td>
+    <td>Cliente especialista em botânica.</td>
+  </tr>
+  <tr>
+    <td><b>Responsabilidades</b></td>
+    <td>Designar os principais requisitos e as informações educativas contidas na aplicação.</td>
+  </tr>
+  <tr>
+    <td><b>Critérios de Sucesso</b></td>
+    <td>Aumento da quantidade de visitantes, de modo que o interesse pelas informações aumente assim como o índice de retorno ao JBB.</td>
+  </tr>
+  <tr>
+    <td><b>Envolvimento</b></td>
+    <td>Alto.</td>
+  </tr>
+  <tr>
+    <td><b>Comentários/Problemas</b></td>
+    <td>Solicitação de funcionalidades do aplicativo que estejam além do conhecimento técnico dos desenvolvedores.</td>
+  </tr>
+</table>
+
+#### 3.5  Perfis dos Usuários
+##### 3.5.1 Visitantes
+<table style="width:100%">
+  <tr>
+    <td><b>Representantes</b></td>
+    <td>Visitantes</td>
+  </tr>
+  <tr>
+    <td><b>Descrição</b></td>
+    <td>Pessoa que vai ao Jardim Botânico de Brasília.</td>
+  </tr>
+  <tr>
+    <td><b>Tipo</b></td>
+    <td>Usuário Informal.</td>
+  </tr>
+  <tr>
+    <td><b>Responsabilidades</b></td>
+    <td>Acessar a aplicação e explorar o local.</td>
+  </tr>
+  <tr>
+    <td><b>Critérios de Sucesso</b></td>
+    <td>Aumento do conhecimento sobre a biodiversidade do cerrado e interesse em realizar mais visitas ao JBB.</td>
+  </tr>
+  <tr>
+    <td><b>Envolvimento</b></td>
+    <td>Baixo.</td>
+  </tr>
+  <tr>
+    <td><b>Comentários/Problemas</b></td>
+    <td>Usuário que já fez alguma vez a trilha ou que conhece a localização de todos elementos, devido a um número limitado destes.</td>
+  </tr>
+</table>
+
+####  3.6 Principais Necessidades dos Usuários ou dos Envolvidos
+<table style="width:100%">
+  <tr>
+    <td><b>Necessidade</b></td>
+    <td><b>Prioridade</b></td>
+    <td><b>Preocupações</b></td>
+    <td><b>Solução Proposta</b></td>
+    <td><b>Solução Atual</b></td>
+  </tr>
+    <tr>
+    <td>Aprender sobre o cerrado durante a visita.</td>
+    <td>Alta.</td>
+    <td>As informações serem passadas de forma simples e clara ao usuário sem perder seu valor agregado.</td>
+    <td>Apresentar as informações sobre o ambiente de forma fácil e interativa.</td>
+    <td>Ter presente um guia para instruir sobre os aspectos do cerrado.</td>
+  </tr>
+    <tr>
+    <td>Incentivar o retorno dos visitantes ao JBB.</td>
+    <td>Alta.</td>
+    <td>Perda do interesse do local por parte dos visitantes após determinada visita.</td>
+    <td>Apresentar diferentes informações de acordo com o período do ano.</td>
+    <td>Os colaboradores sempre enfatizam ao final das visitas que não foi exposta toda a informação do JBB, além de fazer convites para visitas aos finais de semana.</td>
+  </tr>
+</table>
+
+#### 3.7  Alternativas e Concorrência
+##### 3.7.1 Métodos tradicionais de aprendizado
+Por diversos fatores, alguns visitantes podem preferir optar por um método mais tradicional de instrução como: cartazes, placas e o próprio guia do JBB como fontes únicas de informação sobre a biodiversidade do Jardim Botânico de Brasília, descartando o uso do aplicativo.
+
+
 ### 4. Visão Geral do Produto
 ### 5. Recursos do Produto
 ### 6. Restrições
