@@ -24,11 +24,11 @@
 ### 1. Introdução
 #### 1.1 Finalidade
 
-Este documento tem a finalidade de estabelecer uma visão geral sobre o aplicativo (NOME DO APP), esclarecendo suas características e necessidades.
+<p align="justify">Este documento tem a finalidade de estabelecer uma visão geral sobre o aplicativo (NOME DO APP), esclarecendo suas características e necessidades.
 
 #### 1.2 Escopo
 
-O Jardim Botânico de Brasília, ou JBB, é a instituição que controla o espaço de mesmo nome, cujo o objetivo é desenvolver projetos de pesquisa e atividades de educação ambiental orientadas para a conservação da biodiversidade e do cerrado. O (NOME DO APP) possibilita uma maior integração dos visitantes com os recursos oferecidos pelo JBB, estimulando o maior interesse no aprendizado e o retorno periódico. O (NOME DO APP) também instiga uma competição entre os usuários com um sistema de *rankings* e coleções, onde o principal elemento colecionável é o conhecimento.
+<p align="justify">O Jardim Botânico de Brasília, ou JBB, é a instituição que controla o espaço de mesmo nome, cujo o objetivo é desenvolver projetos de pesquisa e atividades de educação ambiental orientadas para a conservação da biodiversidade e do cerrado. O (NOME DO APP) possibilita uma maior integração dos visitantes com os recursos oferecidos pelo JBB, estimulando o maior interesse no aprendizado e o retorno periódico. O (NOME DO APP) também instiga uma competição entre os usuários com um sistema de *rankings* e coleções, onde o principal elemento colecionável é o conhecimento.
 
 #### 1.3 Referências Bibliográficas
 
@@ -36,13 +36,13 @@ JARDIM BOTÂNICO DE BRASÍLIA. Quem somos. Disponível em: <http://www.jardimbot
 
 #### 1.4 Visão geral
 
-Este documento contém detalhes das características a respeito do software a ser construído, tornando evidentes os problemas que estimularam sua criação e as soluções a eles propostas. A organização aqui utilizada se dá da seguinte maneira: inicialmente estarão apresentadas as razões que influenciaram o desenvolvimento da aplicação, assim como a descrição dos envolvidos. No fim são mostrados os recursos do produto, suas funcionalidades e os aspectos para medição de qualidade.
+<p align="justify">Este documento contém detalhes das características a respeito do software a ser construído, tornando evidentes os problemas que estimularam sua criação e as soluções a eles propostas. A organização aqui utilizada se dá da seguinte maneira: inicialmente estarão apresentadas as razões que influenciaram o desenvolvimento da aplicação, assim como a descrição dos envolvidos. No fim são mostrados os recursos do produto, suas funcionalidades e os aspectos para medição de qualidade.
 
 <br>
 ### 2. Posicionamento
 
 #### 2.1  Oportunidade de Negócios
-É cada vez mais evidente que a população - principalmente os jovens estudantes - vivencia uma fase tecnologicamente intensa, 
+<p align="justify">É cada vez mais evidente que a população - principalmente os jovens estudantes - vivencia uma fase tecnologicamente intensa, 
 onde locais como o Jardim Botânico de Brasília, que é um espaço interessante para o aprendizado e para o envolvimento com a 
 biodiversidade, acabam perdendo o verdadeiro foco que deveriam ter, considerando a importância ecológica e didática que possuem. 
 Dessa forma o (NOME DO APLICATIVO) visa auxiliar e motivar as pessoas durante visitas ao local, para maior absorção do conhecimento e interação 
@@ -136,7 +136,7 @@ com a natureza.
 </table>
 
 #### 3.3  Ambiente do Usuário
-O software será utilizado através de dispositivos móveis que possuam o sistema operacional Android. O aparelho deverá ter a versão do Android igual ou superior a (VERSÃO ANDROID).
+<p align="justify">O software será utilizado através de dispositivos móveis que possuam o sistema operacional Android. O aparelho deverá ter a versão do Android igual ou superior a (VERSÃO ANDROID).
 
 #### 3.4  Perfis dos Envolvidos
 ##### 3.4.1 Equipe de Gestão de Projeto
@@ -295,12 +295,12 @@ O software será utilizado através de dispositivos móveis que possuam o sistem
 
 #### 3.7  Alternativas e Concorrência
 ##### 3.7.1 Métodos tradicionais de aprendizado
-Por diversos fatores, alguns visitantes podem preferir optar por um método mais tradicional de instrução como: cartazes, placas e o próprio guia do JBB como fontes únicas de informação sobre a biodiversidade do Jardim Botânico de Brasília, descartando o uso do aplicativo.
+<p align="justify">Por diversos fatores, alguns visitantes podem preferir optar por um método mais tradicional de instrução como: cartazes, placas e o próprio guia do JBB como fontes únicas de informação sobre a biodiversidade do Jardim Botânico de Brasília, descartando o uso do aplicativo.
 
 <br>
 ### 4. Visão Geral do Produto
 #### 4.1. Perspectiva do Produto
-O sistema irá oferecer uma forma alternativa para a exploração e visitação do Jardim Botânico de Brasília, além de fornecer uma maneira mais interativa para que os visitantes aprendam sobre a vegetação local. Isto é feito utilizando-se de duas interfaces principais: o modo aventura, que utiliza dos elementos de maior destaque presentes no JBB para guiar o usuário durante uma trilha pelo cerrado, e o modo explorador, que instiga o visitante a vasculhar todo o ambiente de maneira a completar todos os livros existentes no almanaque.
+<p align="justify">O sistema irá oferecer uma forma alternativa para a exploração e visitação do Jardim Botânico de Brasília, além de fornecer uma maneira mais interativa para que os visitantes aprendam sobre a vegetação local. Isto é feito utilizando-se de duas interfaces principais: o modo aventura, que utiliza dos elementos de maior destaque presentes no JBB para guiar o usuário durante uma trilha pelo cerrado, e o modo explorador, que instiga o visitante a vasculhar todo o ambiente de maneira a completar todos os livros existentes no almanaque.
 
 #### 4.2. Resumo dos Recursos
 
@@ -321,27 +321,27 @@ O sistema irá oferecer uma forma alternativa para a exploração e visitação 
 
 <br>
 ### 6. Restrições
-(NOME APP) é um aplicativo desenvolvido unicamente para o sistema operacional Android. Dessa maneira, existem algumas restrições com relação ao uso sistema:  
+<p align="justify">(NOME APP) é um aplicativo desenvolvido unicamente para o sistema operacional Android. Dessa maneira, existem algumas restrições com relação ao uso sistema:  
 * Possuir um dispositivo móvel com o sistema operacional necessário.  
 * Ter conectividade com internet para realizar o seu primeiro cadastro no aplicativo.
 
 <br>
 ### 7. Faixas de Qualidade
 ####7.1 Restrições de Implementação
- O sistema será desenvolvido na linguagem Java , utilizando um kit de desenvolvimento Android. Além disso, o modelo arquitetural será o MVC (Modelo - Visão - Controle).
+<p align="justify"> O sistema será desenvolvido na linguagem Java , utilizando um kit de desenvolvimento Android. Além disso, o modelo arquitetural será o MVC (Modelo - Visão - Controle).
 
 ####7.2 Requisitos do Sistema
- O software deve ser acessado por qualquer dispositivo móvel que possua o sistema operacional Android e com a versão mínima  requisitada.
+<p align="justify"> O software deve ser acessado por qualquer dispositivo móvel que possua o sistema operacional Android e com a versão mínima  requisitada.
 
 ####7.3 Requisito de Design
- O sistema deverá possuir um design gráfico agradável e intuitivo para que possa ser utilizado por qualquer usuário interessado.	 
+<p align="justify"> O sistema deverá possuir um design gráfico agradável e intuitivo para que possa ser utilizado por qualquer usuário interessado.	 
 
 ####7.4 Requisito de Portabilidade 
- O acesso ao sistema deverá ser disponibilizado através do aplicativo, disponível na plataforma Android. E será responsivo em qualquer dispositivo que rode a versão mínima necessária para a boa execução do sistema.
+<p align="justify"> O acesso ao sistema deverá ser disponibilizado através do aplicativo, disponível na plataforma Android. E será responsivo em qualquer dispositivo que rode a versão mínima necessária para a boa execução do sistema.
 
 ####7.5 Requisito de Confiabilidade
- O software deve entregar ao usuário informações verdadeiras a cerca do elemento encontrado.
+<p align="justify"> O software deve entregar ao usuário informações verdadeiras a cerca do elemento encontrado.
 
 ####7.6 Requisito de Privacidade
-  O sistema deve garantir a privacidade do usuário, como os dados de login e senha, ou quaisquer outros dados que o usuário informar para o sistema.
+<p align="justify">  O sistema deve garantir a privacidade do usuário, como os dados de login e senha, ou quaisquer outros dados que o usuário informar para o sistema.
  
