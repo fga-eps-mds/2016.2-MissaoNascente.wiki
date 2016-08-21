@@ -17,7 +17,8 @@
 | 21/08/2016 |   0.3    |       Posicionamento        |  Ronyell Henrique|
 | 21/08/2016 |   0.4    |       Descrição dos Envolvidos e dos Usuários        |  Allan Jefrey|
 | 21/08/2016 |   0.5    |    Visão Geral do Produto   | Igor Gabriel|
-
+| 21/08/2016 |   0.6    |     Recursos do Programa    | Hugo Alves|
+| 21/08/2016 |   0.7    |        Restrições           | Hugo Alves|          
 <br>
 ### 1. Introdução
 #### 1.1 Finalidade
@@ -310,9 +311,18 @@ O sistema irá oferecer uma forma alternativa para a exploração e visitação 
 
 <br>
 ### 5. Recursos do Produto
+* Modo explorador, onde o usuário caminha pelo ambiente a procura de elementos para armazenar em seu almanaque.  
+* Modo aventura, no qual o usuário segue o percurso de uma trilha a fim de realizar algumas missões e para isso ele conta com a ajuda de um professor virtual.  
+* O usuário pode responder perguntas a cerca dos conteúdos apresentados para obter mais energia. Essa energia é um recurso utilizado dentro do jogo para que os elementos possam ser registrados em almanaques e vai sendo gasto a cada registro.  
+* O usuário ganhará conquistas de acordo com ações especiais realizadas dentro do jogo.  
+* O usuário pode registrar fotos de momentos durante sua exploração, que substitui a ilustração padrão do elemento pela imagem capturada, de maneira que o almanaque de cada usuário seja diferente.  
+* Ranking comparativo de pontuações entre usuários, que será depende do modo explorador e da quantidade de elementos registrados no almanaque.
 
 <br>
 ### 6. Restrições
+(NOME APP) é um aplicativo desenvolvido unicamente para o sistema operacional Android. Dessa maneira, existem algumas restrições com relação ao uso sistema:  
+* Possuir um dispositivo móvel com o sistema operacional necessário.  
+* Ter conectividade com internet para realizar o seu primeiro cadastro no aplicativo.
 
 <br>
 ### 7. Faixas de Qualidade
