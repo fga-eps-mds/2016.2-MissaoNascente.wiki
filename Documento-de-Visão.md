@@ -18,7 +18,8 @@
 | 21/08/2016 |   0.4    |       Descrição dos Envolvidos e dos Usuários        |  Allan Jefrey|
 | 21/08/2016 |   0.5    |    Visão Geral do Produto   | Igor Gabriel|
 | 21/08/2016 |   0.6    |     Recursos do Programa    | Hugo Alves|
-| 21/08/2016 |   0.7    |        Restrições           | Hugo Alves|          
+| 21/08/2016 |   0.7    |        Restrições           | Hugo Alves|   
+| 21/08/2016 |   0.8    |     Intervalos de Qualidade | João Paulo Nunes |       
 <br>
 ### 1. Introdução
 #### 1.1 Finalidade
@@ -326,3 +327,21 @@ O sistema irá oferecer uma forma alternativa para a exploração e visitação 
 
 <br>
 ### 7. Faixas de Qualidade
+####7.1 Restrições de Implementação
+ O sistema será desenvolvido na linguagem Java , utilizando um kit de desenvolvimento Android. Além disso, o modelo arquitetural será o MVC (Modelo - Visão - Controle).
+
+####7.2 Requisitos do Sistema
+ O software deve ser acessado por qualquer dispositivo móvel que possua o sistema operacional Android e com a versão mínima  requisitada.
+
+####7.3 Requisito de Design
+ O sistema deverá possuir um design gráfico agradável e intuitivo para que possa ser utilizado por qualquer usuário interessado.	 
+
+####7.4 Requisito de Portabilidade 
+ O acesso ao sistema deverá ser disponibilizado através do aplicativo, disponível na plataforma Android. E será responsivo em qualquer dispositivo que rode a versão mínima necessária para a boa execução do sistema.
+
+####7.5 Requisito de Confiabilidade
+ O software deve entregar ao usuário informações verdadeiras a cerca do elemento encontrado.
+
+####7.6 Requisito de Privacidade
+  O sistema deve garantir a privacidade do usuário, como os dados de login e senha, ou quaisquer outros dados que o usuário informar para o sistema.
+ 
