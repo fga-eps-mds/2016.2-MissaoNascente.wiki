@@ -20,6 +20,7 @@
 |:----:|:------:|:---------:|:-----:|
 | 21/08/2016 | 0.1 | Partes interessadas, Requisitos para a Aprovação, Gerência e Patrocinadores | Renata Soares |
 | 22/08/2016 | 0.2 | Introdução, Descrição do Projeto e Resumo do cronograma | Mateus Manuel |
+| 23/08/2016 | 0.3 | Justificativa do Projeto e Riscos | João Vitor Araujo |
 
 ### 1. Introdução
 
@@ -30,9 +31,20 @@ Este documento entabula e delimita o projeto do Jardim Botânico Mobile, propici
 O (NOME DO APLICATIVO) é um projeto de um aplicativo para o Jardim Botânico de Brasília, mais especificamente, para a Trilha da Nascente do Riacho Cabeça de Viado. A iniciativa consiste em uma aplicação mobile que proporcione a exploração dos principais elementos da trilha que remetem ao cerrado, bem como, a explicação de aspectos biológicos despercebidos por a maioria dos visitantes. 
 
 ### 3. Justificativa do projeto
+
+O Jardim Botânico de Brasília possui uma extensa e variada vegetação. Tal característica é responsável pela existência de diferentes trilhas com diferentes tipos de vegetação cada uma. As visitas a essas trilhas podem ocorrer de forma individual ou guiada. 
+As visitas guiadas contam com um funcionário do Jardim Botânico, que segue a trilha, junto aos visitantes, informando sobre as características dos elementos presentes na trilha. Entretanto, quando as visitas possuem um grande número de visitantes - como comumente acontece em frequentes visitas escolares, é difícil conseguir com que todos consigam escutar o guia (ou guias) de forma clara.
+As visitas individuais contam com a desvantagem de não haver um modo de se adquirir informações claras e detalhadas sobre a trilha utilizada, uma vez estando nela. Além disso, o estímulo para se voltar a uma trilha, uma vez visitada, é baixo, devido à falta de mecanismos que estimulem essa volta. Isso diminui o número de visitantes diários nas trilhas.
+Um aplicativo que fomente uma forma de visita virtualmente guiada traria maior organização e difusão de informações em visitas guiadas, bem como maior aproveitamento da riqueza das trilhas em visitas individuais.
+
 ### 4. Objetivos do projeto
 ### 5. Requisitos de alto nível
 ### 6. Riscos
+
+Os principais riscos do projeto envolvem recursos e capacitação tecnológica da equipe. Devido ao fato de o projeto estar inserido dentro do contexto de duas disciplinas de graduação, um risco notável é a possibilidade de algum membro da equipe desistir da disciplina por algum motivo específico. Outro risco relacionado ao contexto das disciplinas é a possibilidade de o software não ser entregue, já que o prazo final de entrega é fixo.
+	Em relação a recursos, há o risco de os recursos necessários para a confecção de dispositivos auxiliares ao projeto (tais como placas de QR Codes para a trilha), impossibilitando, assim, a utilização do aplicativo.
+Outro risco está no fato de que o desenvolvimento para Android é algo novo para todos os membros da equipe, podendo trazer dificuldade à produção da aplicação.   
+
 ### 7. Resumo do cronograma de marcos
 
 O cronograma do projeto coincide com o da disciplina de Gerência de Projetos e Portfólios de Software. Dessa maneira tem seu início no dia 08 de agosto e fim no dia 29 de dezembro, quando se apresenta e entrega o produto derivado do projeto realizado. Entretanto, no dia 24 de setembro, devido aos requisitos da disciplina é apresentado um versão funcional da aplicação. Assim, o cronograma pode ser dividido em dois períodos: o primeiro de 46 dias em que se estabelece um visão tradicional sobre as atividades as serem realizadas, e o segundo de 64 dias em que se adota uma perspectiva ágil no desenvolver do projeto, totalizando 100 dias de projeto.
