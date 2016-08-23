@@ -3,11 +3,11 @@
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
 |22/08/2016 |  1.0   | Versão Inicial| Sabryna |
-|23/08/2016 |  1.1   | Comunicação interna e externa | Sabryna |
+|23/08/2016 |  1.1   | Comunicação interna e externa, ferramentas de comunicação | Sabryna |
 
 -----
 
-[1. Objetivos](#1-objetivos)  
+[1. Objetivo](#1-objetivo)  
 [2. Introdução](#2-introdução)  
 [3. Comunicação](#3-comunicação)
 * [3.1 Ferramentas de Comunicação](#31-ferramentas-de-comunicação) 
@@ -34,7 +34,7 @@ O plano de gerenciamento de comunicações assegura que as equipes de gerência 
 |![Telegram](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/Telegram.gif)|Telegram - utilizado para comunicações rápidas entre os envolvidos|
 |![Hangouts](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/Hangouts.png)|Hangouts - empregado para reuniões não presenciais|
 |![Drive](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/Drive.png)|Google Drive - usado no compartilhamento e armazenamento de arquivos|
-|![Slack](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/slack.png)|Slack - empregado para os envolvidos terem um acompanhamento geral do projeto e uma maior visibilidade através do relatos de atividades e integrações feitas com a ferramenta|
+|![Slack](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/slack.png)|Slack - empregado para os envolvidos terem um acompanhamento geral do projeto e uma maior visibilidade através do relatos de atividades e integrações feitas com a ferramenta. Vale ressaltar que o Slack,por ser essencialmente ágil, só será utilizado a partir da segunda release|
 |![Git](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/Git.png)| GitHub - usado para produção dos artefatos |
 
 #### 3.2 Comunicação Interna
