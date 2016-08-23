@@ -53,8 +53,9 @@ A equipe de desenvolvimento de _software_ é formada por alunos de graduação d
 |    Ronyell Henrique dos Santos    | ronyellhenrique@gmail.com |
 
 ### 10. Requisitos para aprovação do projeto
+O projeto deve ser aprovado pela superintendência técnico científica do Jardim de Botânico (SUTEC).
 
-### 11. Gerência do projeto
+### 11. Gerência do projeto 
 A equipe de gerência do projeto é formada por alunos de graduação de Engenharia de _Software_ da Universidade de Brasília campus Gama que cursam a disciplina Gerência de Projetos e Portfólios de _Software_ que possuem a responsabilidade de monitorar, planejar, controlar e executar todo o processo envolvido no projeto.
 
 ### 12. Patrocinadores
