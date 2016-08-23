@@ -9,17 +9,17 @@
 
 [1. Objetivos](#1-objetivos)  
 [2. Introdução](#2-introdução)  
-[3. Comunicação](#3-comunicação )
+[3. Comunicação](#3-comunicação)
 * [3.1 Ferramentas de Comunicação](#31-ferramentas-de-comunicação) 
 * [3.2 Comunicação Interna](#32-comunicação-interna) 
   * [3.2.1 Agenda de reuniões](#321-agenda-de-reuniões) 
-  * [3.3 Comunicação Externa](#32-comunicação-externa) 
+* [3.3 Comunicação Externa](#32-comunicação-externa) 
 
 -----
 
-### 1. Objetivos
+### 1. Objetivo
 
-Este documento tem como objetivo definir os meios de comunicação utilizados entre os envolvidos do desenvolvimento da aplicação mobile feita para o Jardim Botânico de Brasília.
+Este documento tem como objetivo definir os meios de comunicação, utilizados entre os envolvidos do desenvolvimento da aplicação mobile, feita para o Jardim Botânico de Brasília.
 
 ### 2. Introdução
 
@@ -49,13 +49,13 @@ A comunicação interna refere-se a comunicação feita com os envolvidos direta
 
 #### 3.3 Comunicação Externa
 
-É a comunicação feita com interessados do projeto, e não os envolvidos diretamente. Neste contexto do projeto, temos o Jardim Botânico como cliente, representado pela Analu Caldas e a Vânia, a professora Carla que ministra as disciplinas de MDS e GPP, e os coaches do grupo. Na tabela abaixo pode-se observar como é feito este contato com os interessados.
+É a comunicação feita com interessados do projeto, e não os envolvidos diretamente. Neste contexto do projeto, temos o Jardim Botânico como cliente, representado pela Ana Luiza Caldas e a Vânia Soares, a professora Carla que ministra as disciplinas de MDS e GPP, e os coaches do grupo. Na tabela abaixo pode-se observar como é feito este contato com os interessados.
 
 | Envolvidos | Comunicação | 
-|:--------:|:----------:|
-| Analu Caldas e Vânia| É feita através do telegram para informações rápidas, reuniões para validação, e documentação para acompanhamento do projeto |
+|:----------:|:-----------:|
+| Ana Luiza Caldas e  Vânia Soares| É feita através do telegram para informações rápidas, reuniões para validação, e documentação para acompanhamento do projeto |
 | Professora Carla | Durante as aulas das disciplinas e artefatos produzidos |
-| Coaches | Telegram, reuniões sob demanda |
+| Coaches | Telegram e reuniões sob demanda |
 
  
 
