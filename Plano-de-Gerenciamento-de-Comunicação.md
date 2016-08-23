@@ -3,6 +3,7 @@
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
 |22/08/2016 |  1.0   | Versão Inicial| Sabryna |
+|23/08/2016 |  1.1   | Comunicação interna e externa | Sabryna |
 
 -----
 
@@ -35,6 +36,8 @@ O plano de gerenciamento de comunicações assegura que as equipes de gerência 
 |![Drive](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/Drive.png)|Compartilhamento e armazenamento de arquivos|
 
 #### 3.2 Comunicação Interna
+
+A comunicação interna refere-se a comunicação feita com os envolvidos diretamente do projeto, os desenvolvedores e os gerentes.
 
 ##### 3.2.1 Agenda de reuniões
 
