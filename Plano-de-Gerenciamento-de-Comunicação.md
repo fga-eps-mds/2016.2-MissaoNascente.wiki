@@ -6,7 +6,11 @@
 
 ### 1. Objetivos
 
+Este documento tem como objetivo definir os meios de comunicação utilizados entre os envolvidos do desenvolvimento da aplicação mobile feita para o Jardim Botânico de Brasília.
+
 ### 2. Introdução
+
+O plano de gerenciamento de comunicações assegura que as equipes de gerência e desenvolvimento estejam alinhadas. Ele garante comunicação constante para a tomada de decisões, planejamentos e a realização de todas as atividades referentes ao projeto.
 
 ### 3. Comunicação
 
