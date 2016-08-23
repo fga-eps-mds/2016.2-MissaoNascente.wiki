@@ -35,7 +35,7 @@ O plano de gerenciamento de comunicações assegura que as equipes de gerência 
 |![Hangouts](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/Hangouts.png)|Hangouts - empregado para reuniões não presenciais|
 |![Drive](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/Drive.png)|Google Drive - usado no compartilhamento e armazenamento de arquivos|
 |![Slack](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/slack.png)|Slack - empregado para os envolvidos terem um acompanhamento geral do projeto e uma maior visibilidade através do relatos de atividades e integrações feitas com a ferramenta|
-|![Git](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/git.png)| GitHub - usado para produção dos artefatos |
+|![Git](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/Git.png)| GitHub - usado para produção dos artefatos |
 
 #### 3.2 Comunicação Interna
 
