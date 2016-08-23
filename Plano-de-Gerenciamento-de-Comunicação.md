@@ -34,6 +34,15 @@ O plano de gerenciamento de comunicações assegura que as equipes de gerência 
 
 #### 3.3 Comunicação Externa
 
+É a comunicação feita com interessados do projeto, e não os envolvidos diretamente. Neste contexto do projeto, temos o Jardim Botânico como cliente, representado pela Analu Caldas e a Vânia, a professora Carla que ministra as disciplinas de MDS e GPP, e os coaches do grupo. Na tabela abaixo pode-se observar como é feito este contato com os interessados.
+
+| Envolvidos | Comunicação | 
+|:--------:|:----------:|
+| Analu Caldas e Vânia| É feita através do telegram para informações rápidas, reuniões para validação e documentação para acompanhamento do projeto |
+| Professora Carla | Durante as aulas das disciplinas e artefatos produzidos |
+| Coaches | Telegram, reuniões sob demanda |
+
+ 
 
 
 
