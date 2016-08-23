@@ -1,3 +1,12 @@
+### Histórico de Revisões
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+| 21/08/2016 | 0.1 | Partes interessadas, Requisitos para a Aprovação, Gerência e Patrocinadores | Renata Soares |
+| 22/08/2016 | 0.2 | Introdução, Descrição do Projeto e Resumo do cronograma | Mateus Manuel |
+| 23/08/2016 | 0.3 | Justificativa do Projeto e Riscos | João Vitor Araujo |
+
+-----
 
 [1. Introdução](#1-introdução)  
 [2. Descrição do projeto](#2-descrição-do-projeto)  
@@ -14,13 +23,6 @@
 [13. Referências bibliográficas](#13-referências-bibliográficas)   
 
 ------------------------------------
-### Histórico de Revisões
-
-| Data | Versão | Descrição | Autor |
-|:----:|:------:|:---------:|:-----:|
-| 21/08/2016 | 0.1 | Partes interessadas, Requisitos para a Aprovação, Gerência e Patrocinadores | Renata Soares |
-| 22/08/2016 | 0.2 | Introdução, Descrição do Projeto e Resumo do cronograma | Mateus Manuel |
-| 23/08/2016 | 0.3 | Justificativa do Projeto e Riscos | João Vitor Araujo |
 
 ### 1. Introdução
 
