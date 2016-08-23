@@ -4,6 +4,18 @@
 |:---------:|:------:|:-------------:|:-------:|
 |22/08/2016 |  1.0   | Versão Inicial| Sabryna |
 
+-----
+
+[1. Objetivos](#1-objetivos)  
+[2. Introdução](#2-introdução)  
+[3. Comunicação](#3-comunicação )
+* [3.1 Ferramentas de Comunicação](#31-ferramentas-de-comunicação) 
+* [3.2 Comunicação Interna](#32-comunicação-interna) 
+  * [3.2.1 Agenda de reuniões](#321-agenda-de-reuniões) 
+  * [3.3 Comunicação Externa](#32-comunicação-externa) 
+
+-----
+
 ### 1. Objetivos
 
 Este documento tem como objetivo definir os meios de comunicação utilizados entre os envolvidos do desenvolvimento da aplicação mobile feita para o Jardim Botânico de Brasília.
@@ -38,7 +50,7 @@ O plano de gerenciamento de comunicações assegura que as equipes de gerência 
 
 | Envolvidos | Comunicação | 
 |:--------:|:----------:|
-| Analu Caldas e Vânia| É feita através do telegram para informações rápidas, reuniões para validação e documentação para acompanhamento do projeto |
+| Analu Caldas e Vânia| É feita através do telegram para informações rápidas, reuniões para validação, e documentação para acompanhamento do projeto |
 | Professora Carla | Durante as aulas das disciplinas e artefatos produzidos |
 | Coaches | Telegram, reuniões sob demanda |
 
