@@ -18,9 +18,9 @@ O plano de gerenciamento de comunicações assegura que as equipes de gerência 
 
 | Ferramenta | Descrição |
 |:----------:|:---------:|
-|Telegram|Comunicações rápidas|
-|Hangouts|Reuniões não presenciais|
-|Google Drive|Compartilhamento e armazenamento de arquivos|
+|![Telegram](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/telegram.gif)|Comunicações rápidas|
+|![Hangouts](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/hangouts.png)|Reuniões não presenciais|
+|![Drive](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/Google-Drive.png)|Compartilhamento e armazenamento de arquivos|
 
 #### 3.2 Comunicação Interna
 
@@ -38,5 +38,3 @@ O plano de gerenciamento de comunicações assegura que as equipes de gerência 
 
 
  
-
-
