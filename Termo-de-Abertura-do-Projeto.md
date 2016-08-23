@@ -1,3 +1,4 @@
+
 [1. Introdução](#1-introdução)  
 [2. Descrição do projeto](#2-descrição-do-projeto)  
 [3. Justificativa do projeto](#3-justificativa-do-projeto)  
@@ -12,24 +13,44 @@
 [12. Patrocinadores](#12-patrocinadores)   
 [13. Referências bibliográficas](#13-referências-bibliográficas)   
 
+------------------------------------
+### Histórico de Revisões
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+| 21/08/2016 | 0.1 | Partes interessadas, Requisitos para a Aprovação, Gerência e Patrocinadores | Renata Soares |
+| 22/08/2016 | 0.2 | Introdução, Descrição do Projeto e Resumo do cronograma | Mateus Manuel |
+
 ### 1. Introdução
-### 2. Descrição do projeto 
+
+Este documento entabula e delimita o projeto do Jardim Botânico Mobile, propiciando uma visão de alto nível para embasar o desenvolvimento das atividades. Devido a isso, são relatadas as principais informações do projeto, um resumo sintético do gerenciamento e o corpo de pessoas envolvidas no mesmo.
+
+### 2. Descrição do projeto
+
+O (NOME DO APLICATIVO) é um projeto de um aplicativo para o Jardim Botânico de Brasília, mais especificamente, para a Trilha da Nascente do Riacho Cabeça de Viado. A iniciativa consiste em uma aplicação mobile que proporcione a exploração dos principais elementos da trilha que remetem ao cerrado, bem como, a explicação de aspectos biológicos despercebidos por a maioria dos visitantes. 
+
 ### 3. Justificativa do projeto
 ### 4. Objetivos do projeto
 ### 5. Requisitos de alto nível
 ### 6. Riscos
 ### 7. Resumo do cronograma de marcos
+
+O cronograma do projeto coincide com o da disciplina de Gerência de Projetos e Portfólios de Software. Dessa maneira tem seu início no dia 08 de agosto e fim no dia 29 de dezembro, quando se apresenta e entrega o produto derivado do projeto realizado. Entretanto, no dia 24 de setembro, devido aos requisitos da disciplina é apresentado um versão funcional da aplicação. Assim, o cronograma pode ser dividido em dois períodos: o primeiro de 46 dias em que se estabelece um visão tradicional sobre as atividades as serem realizadas, e o segundo de 64 dias em que se adota uma perspectiva ágil no desenvolver do projeto, totalizando 100 dias de projeto.
+
 ### 8. Resumo do orçamento
 ### 9. Lista das partes interessadas
+
 * **Superintendência técnico científica do Jardim de Botânico (SUTEC)**   
 "A equipe técnica do JBB é composta por servidores públicos que trabalham em prol da conscientização ambiental para produzir e divulgar conhecimento sobre o Bioma Cerrado, além de sensibilizar a sociedade para sua conservação." (JBB, [201-?]). As informações da equipe da SUTEC envolvida no projeto estão listadas na tabela abaixo:   
 
 |              Nome             |           Cargo            |   
 |:-----------------------------:|:--------------------------:|   
 | Vânia Araújo Soares | Superintendente Técnico |   
-| Ana Luiza Rios Caldas| Gerente de Apoio Educacional|   
+| Ana Luiza Rios Caldas| Gerente de Apoio Educacional|  
+ 
 * **Visitantes da trilha**  
 O público que realiza a trilha geralmente são estudantes em visitas organizadas por instituições de ensino, e ocasionalmente alguns entusiastas do Jardim Botânico de Brasília.  
+
 * **Equipe de Gerência de Projetos e Portfólios de _Software_**  
 A equipe de gerência de projetos e portfólio de _software_ é formada por alunos de graduação de Engenharia de _Software_ da Universidade de Brasília campus Gama que cursam a disciplina Gerência de Projetos e Portfólios de _Software_, cuja informações estão listadas na tabela abaixo:
 
