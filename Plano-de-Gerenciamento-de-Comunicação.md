@@ -19,7 +19,7 @@
 
 ### 1. Objetivo
 
-Este documento tem como objetivo definir os meios de comunicação, utilizados entre os envolvidos do desenvolvimento da aplicação mobile, feita para o Jardim Botânico de Brasília.
+Este documento tem como objetivo definir os meios de comunicação utilizados entre os envolvidos do projeto de desenvolvimento da aplicação mobile para o Jardim Botânico de Brasília.
 
 ### 2. Introdução
 
@@ -51,11 +51,11 @@ A comunicação interna refere-se a comunicação feita com os envolvidos direta
 
 #### 3.3 Comunicação Externa
 
-É a comunicação feita com interessados do projeto, e não os envolvidos diretamente. Neste contexto do projeto, temos o Jardim Botânico como cliente, representado pela Ana Luiza Caldas e a Vânia Soares, a professora Carla que ministra as disciplinas de MDS e GPP, e os coaches do grupo. Na tabela abaixo pode-se observar como é feito este contato com os interessados.
+É a comunicação feita com interessados do projeto que não estão envolvidos diretamente. Neste contexto do projeto, temos o Jardim Botânico de Brasília como cliente (representado pela Ana Luiza Caldas e a Vânia Soares), a professora Carla que ministra as disciplinas de MDS e GPP e os _coaches_ do grupo. Na tabela abaixo pode-se observar como é feito este contato com os interessados.
 
 | Envolvidos | Comunicação | 
 |:----------:|:-----------:|
-| Ana Luiza Caldas e  Vânia Soares| É feita através do telegram para informações rápidas, reuniões para validação, e documentação para acompanhamento do projeto |
+| Ana Luiza Caldas e  Vânia Soares| É feita através do _telegram_ para informações rápidas, reuniões para validação, e documentação para acompanhamento do projeto |
 | Professora Carla | Durante as aulas das disciplinas e artefatos produzidos |
 | Coaches | Telegram e reuniões sob demanda |
 
