@@ -5,6 +5,7 @@
 | 21/08/2016 | 0.1 | Partes interessadas, Requisitos para a Aprovação, Gerência e Patrocinadores | Renata Soares |
 | 22/08/2016 | 0.2 | Introdução, Descrição do Projeto e Resumo do cronograma | Mateus Manuel |
 | 23/08/2016 | 0.3 | Justificativa do Projeto e Riscos | João Vitor Araujo |
+| 24/08/2016 | 0.4 | Objetivo do Projeto e Resumo do Orçamento | João Vitor Araujo |
 
 -----
 
@@ -43,6 +44,9 @@ As visitas individuais contam com a desvantagem de não haver um modo de se adqu
 Um aplicativo que fomente uma forma de visita virtualmente guiada traria maior organização e difusão de informações em visitas guiadas, bem como maior aproveitamento da riqueza das trilhas em visitas individuais.
 
 ### 4. Objetivos do projeto
+
+O objetivo do projeto é oferecer um jogo que estimule a visita às trilhas através dos modos de jogo. Além disso, aumente o nível de aprendizado nelas por meio das informações disponibilizadas na aplicação. Também pretende-se estimular os usuários a voltarem constantemente ao Jardim Botânico.  
+
 ### 5. Requisitos de alto nível
 ### 6. Riscos
 
@@ -57,6 +61,23 @@ Outro risco está no fato de que o desenvolvimento para Android é algo novo par
 O cronograma do projeto coincide com o da disciplina de Gerência de Projetos e Portfólios de Software. Dessa maneira tem seu início no dia 08 de agosto e fim no dia 29 de dezembro, quando se apresenta e entrega o produto derivado do projeto realizado. Entretanto, no dia 24 de setembro, devido aos requisitos da disciplina é apresentado um versão funcional da aplicação. Assim, o cronograma pode ser dividido em dois períodos: o primeiro de 46 dias em que se estabelece um visão tradicional sobre as atividades as serem realizadas, e o segundo de 64 dias em que se adota uma perspectiva ágil no desenvolver do projeto, totalizando 100 dias de projeto.
 
 ### 8. Resumo do orçamento
+
+Os custos do projeto envolvem o custo da equipe de desenvolvimento, o custo da equipe de gerência, o custo da consultoria dos _coaches_ e o custo dos equipamentos utilizados. O projeto se estenderá ao longo de **14 semanas** (aproximadamente 3 meses e meio).
+
+De acordo com o relatório de gestão da UnB de 2015, o custo, por hora, de um aluno da UnB graduando em Engenharia de Software é de **R$ 15,30** (cálculo baseado no custo por ano dividido pela média de créditos por ano do aluno). O trabalho semanal estimado em horas é de 10 horas por integrante da equipe de desenvolvimento e de gerência e de 2 horas por _coach_ (tempo semanal estimado de uma monitoria da UnB).
+
+O custo dos equipamentos foi estimado em R$ 2.000,00 para cada computador pessoal da equipe capaz de executar as ferramentas de desenvolvimento - estas, gratuitas.
+
+Assim sendo, os custos totais são apresentados na tabela abaixo.
+
+| Recursos | Preço Unitário | Quantidade | Preço Total |
+| --------------- | ----------------------- | ------------------ | ------------------- |
+| Integrante da Equipe de Desenvolvimento | R$ 153,00 / semana | 6 por 14 semanas | R$ 12.852,00 |  
+| Integrante da Equipe de Gerência | R$ 153,00 / semana | 4 por 14 semanas | R$ 8.568,00 |
+| _Coach_ | R$ 30,60 / semana | 2 por 14 semanas | R$ 856, 80 |
+| _Notebook_ com ferramentas de desenvolvimento | R$ 2.000,00 | 10 | R$ 20.000,00 |  
+| **Custo Total Estimado** | - | - | **R$ 42.276,80** |
+
 ### 9. Lista das partes interessadas
 
 * **Superintendência técnico científica do Jardim de Botânico (SUTEC)**   
