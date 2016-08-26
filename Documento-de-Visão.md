@@ -10,6 +10,8 @@
 | 21/08/2016 |   0.7    |        Restrições           | Hugo Alves|   
 | 21/08/2016 |   0.8    |     Intervalos de Qualidade | João Paulo Nunes |       
 | 25/08/2016 |   0.9    |     Ajuste da Introdução    | Roger Lenke |
+| 25/08/2016 |   1.0    |     Ajuste do Posicionamento    | Ronyell Henrique |
+
  
 [1. Introdução](#1-introdução)  
 [2. Posicionamento](#2-posicionamento)  
@@ -42,16 +44,16 @@ JARDIM BOTÂNICO DE BRASÍLIA. Quem somos. Disponível em: <http://www.jardimbot
 
 #### 2.1  Oportunidade de Negócios
 <p align="justify">É cada vez mais evidente que a população - principalmente os jovens estudantes - vivencia uma fase tecnologicamente intensa, 
-onde locais como o Jardim Botânico de Brasília, que é um espaço interessante para o aprendizado e para o envolvimento com a 
+em que locais como o Jardim Botânico de Brasília, que é um espaço interessante para o aprendizado e para o envolvimento com a 
 biodiversidade, acabam perdendo o verdadeiro foco que deveriam ter, considerando a importância ecológica e didática que possuem. 
-Dessa forma o (NOME DO APLICATIVO) visa auxiliar e motivar as pessoas durante visitas ao local, para maior absorção do conhecimento e interação 
+Dessa forma, o (NOME DO APLICATIVO) visa auxiliar e motivar as pessoas durante visitas ao local, para maior absorção do conhecimento e interação 
 com a natureza.
 
 #### 2.2  Descrição do Problema
 <table style="width:100%">
   <tr>
     <td><b>O problema seria</b></td>
-    <td>a falta de incentivo para retornar ao JBB e o desinteresse em relação as informações ecológicas apresentadas</td> 
+    <td>a falta de incentivo para retornar ao JBB e o desinteresse em relação às informações ecológicas apresentadas</td> 
   </tr>
   <tr>
     <td><b>que afeta</b></td>
@@ -59,7 +61,7 @@ com a natureza.
   </tr>
   <tr>
     <td><b>cujo impacto é</b></td>
-    <td>o desperdício do espaço e do conhecimento sobre o cerrado</td> 
+    <td>o desinteresse em explorar o espaço e gerar um conhecimento superficial sobre o cerrado</td> 
   </tr>
    <tr>
     <td><b>e uma boa solução seria</b></td>
@@ -75,7 +77,7 @@ com a natureza.
   </tr>
   <tr>
     <td><b>que</b></td>
-    <td>precisam de um estímulo para explorar a área.</td> 
+    <td>precisam de um estímulo para explorar a Trilha da Nascente do Córrego Cabeça de Veado</td> 
   </tr>
   <tr>
     <td><b>o</b></td>
@@ -83,15 +85,15 @@ com a natureza.
   </tr>
    <tr>
     <td><b>que</b></td>
-    <td>é um aplicativo mobile</td> 
+    <td>é um aplicativo *mobile*</td> 
   </tr>
    <tr>
     <td><b>diferente de</b></td>
-    <td>métodos tradicionais de aprendizado</td> 
+    <td>visitas guiadas por funcionários e do aplicativo Jardim Botânico da Madeira</td> 
   </tr>
    <tr>
     <td><b>nosso produto</b></td>
-    <td>oferece uma forma divertida de conhecer mais sobre o cerrado.</td> 
+    <td>oferece uma forma interativa e gamificada de conhecer mais sobre o cerrado..</td> 
   </tr>
 </table>
 
