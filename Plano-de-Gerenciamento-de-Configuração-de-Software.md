@@ -28,6 +28,9 @@ A proposta do plano de gerência de configuração de _software_ consiste em rea
 
 Primeiramente, serão apresentas as atividades planejadas para o gerenciamento, depois serão apresentadas as ferramentas utilizadas e as principais práticas relacionadas e uma descrição do planejamento do _deployment_ do projeto.
 
+#### 1.4 Referências bibliográficas
+* SANTOS, R. S.; PEREIRA, P. L. Git básico. Disponível em: [Git Básico](https://pt.wikiversity.org/wiki/Git_b%C3%A1sico). Acesso em: 26 de agosto de 2016.
+
 ### 2. Gerenciamento da Configuração de _Software_
 
 O gerenciamento da configuração de _software_ adotará algumas práticas que serão apresentadas neste tópico baseadas na característica do projeto de obter vários desenvolvedores com múltiplas linhas de desenvolvimento e uma integração constante de entregas para evolução do sistema.  
@@ -38,26 +41,36 @@ Outra prática que será incorporada ao projeto é o controle de versão de form
 #### 3.1 _Jenkins_   
 #### 3.2 _Git_/_GitHub_  
 
-Será utilizado o _Git_ que é um sistema de controle de versão e o _GitHub_ que hospeda na web os repositórios _Git_.
-##### Repositórios do projeto
+Será utilizado o _Git_ que é um sistema de controle de versão e o _GitHub_ que hospeda na web os repositórios _Git_. As práticas e padrões que serão adotadas na ferramenta estão descritas abaixo.
 
-O projeto possuirá dois repositórios remotos: um oficial e um para o desenvolvimento. O repositório oficial conterá todos os códigos revisados pela equipe de gerência do projeto e o repositório para desenvolvimento será utilizado no cotidiano dos desenvolvedores. Essa decisão facilita o fluxo de aprovação do código que será descrito abaixo.
+##### 3.2.1 Repositórios do projeto
 
-##### Política de _branches_
+O projeto possuirá dois repositórios remotos: um oficial e um para o desenvolvimento. O repositório oficial conterá todos os códigos revisados pela equipe de gerência do projeto e o repositório para desenvolvimento será utilizado no cotidiano dos desenvolvedores. Essa decisão facilita o fluxo de aprovação do código que será descrito abaixo. O nome do repositório remoto oficial será "_official_" e o nome do repositório remoto para desenvolvimento será "_development_".
 
-Ambos repositórios possuirão duas _branches_ principais: a _master_ e a _development_. A _branch_ master conterá a versão mais estável do projeto e a branch _development_ será utilizada para integração das funcionalidades e teste antes de ser incorporada á _master_.   
-No repositório de desenvolvimento, as _branches_ serão criadas e nomeadas de acordo com os casos de uso na metodologia tradicional e com as _issues_ na metodologia ágil.   
+##### 3.2.2 Política de _branches_
 
-O nome da _branch_, na metodologia tradicional, deve seguir o seguinte padrão:  
-UC < número do caso de uso conforme foram priorizados > - < Descrição breve do caso de uso sempre iniciado com letra maiúscula >.   
+Ambos repositórios possuirão duas _branches_ principais: a _master_ e a _devel_. A _branch_ master conterá a versão mais estável do projeto e a branch _devel_ será utilizada para integração das funcionalidades e teste antes de ser incorporada á _master_. Nenhum _commit_ poderá ser integrado diretamente na _master_.    
+No repositório de desenvolvimento, as _branches_ serão criadas e nomeadas de acordo com os casos de uso na metodologia tradicional e com as _issues_ na metodologia ágil. Os padrões do nomes dessas _branches_ estão descritas abaixo:
+
+O nome da _branch_, <b>na metodologia tradicional</b>, deve seguir o seguinte padrão:  
+UC < número do caso de uso conforme foram priorizados > - < Descrição breve composta pelo nome do caso de uso sempre iniciado com letra maiúscula >.   
 <b>Exemplo </b>: "UC 01 - Manter usuário".    
  
-O nome da _branch_, na metodologia ágil, deve seguir o seguinte padrão:   
-Issue < número da história de usuário conforme foram priorizadas > - < Descrição breve da _issue_ composta pelo trecho da história de usuário que está entre "desejo" e "para" sempre iniciado com letra maiúscula >.   
+O nome da _branch_, <b> na metodologia ágil</b>, deve seguir o seguinte padrão:   
+Issue < número da história de usuário conforme foram priorizadas > - < Descrição breve composta pelo trecho da história de usuário que está entre "desejo" e "para" sempre iniciado com letra maiúscula >.   
 <b>Exemplo</b>: "Issue 01 - Iniciar aventura".  
 
-##### Uso das _issues_ na metodologia ágil
-##### Padrão dos _commits_
-##### Política de aprovação do código
+##### 3.2.3 Uso das _issues_ na metodologia ágil
+
+Na segunda parte do projeto, todas as histórias de usuário se tornarão _issues_ do projeto. As _issues_ serão cadastradas em ambos repositórios e o nome deverá seguir o seguinte padrão: < número identificador de acordo com a priorização > - < Texto composto pela história de usuário sempre iniciado com letra maiúscula >. <b>Exemplo</b>: "01 - Eu, como usuário, desejo realizar cadastro para interagir com o sistema". Quando a funcionalidade referente á _issue_ for integrada ao projeto, a mesma deverá ser fechada.
+ 
+##### 3.2.4 _Commits_
+
+Os desenvolvedores devem _commitar_ sempre que construírem um componente da funcionalidade descrita no nome da _branch_ que funcione.   
+As mensagens dos _commits_ deverão seguir o seguinte padrão: < Descrição do escopo do _commit_ em inglês sempre iniciado de letra maiúscula e um verbo no gerúndio >. <b>Exemplo</b>: "Making user class".
+
+##### 3.2.5 Política de aprovação do código
+
+Os desenvolvedores devem realizar um _fork_ do repositório remoto oficial. No repositório para desenvolvimento, todas as funcionalidades desenvolvidas nas _branches_ que estejam finalizadas devem ser integradas á _branch devel_. Quando a funcionalidade integrada á _devel_ estiver estável e testada, deverá ser realizado um _pull request_ para o repositório remoto oficial. O _label_ do _pull request_ deve ser igual ao nome do caso de uso desenvolvido (na metodologia tradicional) ou igual á _issue_ desenvolvida (na metodologia ágil). A equipe de gerência ficará responsável por revisar os _pull requests_ e integrar na _devel_ do repositório remoto oficial. Quando a _branch devel_ estiver estável, completa com todas as funcionalidades da iteração (na metodologia tradicional) ou da _sprint_ (na metodologia ágil) e testada, será integrada á _branch master_ do repositório.
 
 ### 4. _Deployment_   
