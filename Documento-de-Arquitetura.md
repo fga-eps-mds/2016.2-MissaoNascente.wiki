@@ -1,5 +1,12 @@
-# Documento de Arquitetura
-[Histórico de Revisões](histórico-de-revisões)  
+### Histórico de Revisões
+
+|    Data    |  Versão  |          Descrição          |     Autor     |
+|:----------:|:--------:|:---------------------------:|:-------------:|
+| 22/08/2016 |   0.1    |      Início do documento    |  Roger Lenke  |
+| 26/08/2016 |   0.2    |      Introdução   | Roger Lenke |
+
+-----
+
 [1. Introdução](#1-introdução)  
 [2. Representação da Arquitetura](#2-representação-da-arquitetura)  
 [3. Restrições e Metas Arquiteturais](#3-restrições-e-metas-arquiteturais)  
@@ -8,14 +15,17 @@
 [6. Tamanho e Desempenho](#6-tamanho-e-desempenho)  
 [7. Qualidade](#7-qualidade)  
 
-### Histórico de Revisões
-
-|    Data    |  Versão  |          Descrição          |     Autor     |
-|:----------:|:--------:|:---------------------------:|:-------------:|
-| 22/08/2016 |   0.1    |      Início do documento    |  Roger Lenke  |
+------------------------------------
 
 ### 1. Introdução
+#### 1.1 Finalidade
+<p align ="justify">Este documento tem como objetivo apresentar uma visão da arquitetura escolhida para o _software_. Para isso são utilizadas abordagens diversas em diferentes aspectos do sistema, de modo a explicitar as decisões arquiteturais que foram tomadas pela equipe durante a definição do escopo.
+#### 1.2 Escopo
+<p align = "justify">O documento explora a arquitetura do aplicativo (NOME DO APP), para sistemas _Android_, explicitando suas características, metas e restrições arquiteturais.
 ### 2. Representação da Arquitetura
+<p align = "justify">A arquitetura utilizada no (NOME DO APP) será o _MVC_ com algumas modificações. Além das camadas clássicas existentes neste (_model, view, controller_), será utilizada uma estrutura extra, denominada _DAO_.<br>
+Nesta arquitetura, a _view_ corresponde a interface que o aplicativo terá. Esta é responsável por mostrar as informações presentes na _model_, e também por receber entradas. A _model_ é a camada que armazena os dados de recursos do aplicativo, além de conter suas validações. As entradas recebidas são manipuladas pela _controller_, que faz a comunicação entre os dois níveis anteriores.<br>
+_DAO_, ou _Data Access Object_, é o padrão que será utilizado para a execução de comandos do banco de dados _SQLite_ e acesso à informações que nele estiverem, como as informações do usuário.
 ### 3. Restrições e Metas Arquiteturais
 ### 4. Visão de Casos de Uso
 ### 5. Visão Lógica
