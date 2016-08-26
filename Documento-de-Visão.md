@@ -8,11 +8,9 @@
 | 21/08/2016 |   0.5    |    Visão Geral do Produto   | Igor Gabriel|
 | 21/08/2016 |   0.6    |     Recursos do Programa    | Hugo Alves|
 | 21/08/2016 |   0.7    |        Restrições           | Hugo Alves|   
-| 21/08/2016 |   0.8    |     Intervalos de Qualidade | João Paulo Nunes |       
-| 25/08/2016 |   0.9    |     Ajuste da Introdução    | Roger Lenke |
-| 25/08/2016 |   1.0    |     Ajuste do Posicionamento    | Ronyell Henrique |
+| 21/08/2016 |   0.8    |     Intervalos de Qualidade | João Paulo Nunes |
 
- 
+<br>
 [1. Introdução](#1-introdução)  
 [2. Posicionamento](#2-posicionamento)  
 [3. Descrição dos Envolvidos e dos Usuários](#3-descrição-dos-envolvidos-e-dos-usuários)  
@@ -21,7 +19,7 @@
 [6. Restrições](#6-restrições)  
 [7. Faixas de Qualidade](#7-faixas-de-qualidade)  
 
-
+<br>
 ### 1. Introdução
 #### 1.1 Finalidade
 
@@ -85,7 +83,7 @@ com a natureza.
   </tr>
    <tr>
     <td><b>que</b></td>
-    <td>é um aplicativo *mobile*</td> 
+    <td>é um aplicativo <i>mobile</i></td> 
   </tr>
    <tr>
     <td><b>diferente de</b></td>
@@ -108,13 +106,13 @@ com a natureza.
     <td><b>Responsabilidade</b></td>
   </tr>
   <tr>
-    <td>Equipe de Programação</td>
-    <td>Estudantes da Universidade de Brasília da disciplina de Métodos de Desenvolvimento de software.</td>
-    <td>Desenvolver e implementar o software descrito neste documento.</td>
+    <td>Equipe de Desenvolvimento</td>
+    <td>Estudantes da Universidade de Brasília da disciplina de Métodos de Desenvolvimento de <i>software</i>.</td>
+    <td>Desenvolver e implementar o <i>software</i> descrito neste documento.</td>
   </tr>
   <tr>
     <td>Equipe de Gestão do Projeto</td>
-    <td>Universidade de Brasília da disciplina de Gestão de Portfólios e Projetos de software.</td>
+    <td>Estudantes da Universidade de Brasília da disciplina de Gestão de Portfólios e Projetos de software.</td>
     <td>Desenvolvimento da aplicação, identificando possíveis problemas e apontando caminhos e soluções.</td>
   </tr>
   <tr>
@@ -137,14 +135,14 @@ com a natureza.
 </table>
 
 #### 3.3  Ambiente do Usuário
-<p align="justify">O software será utilizado através de dispositivos móveis que possuam o sistema operacional Android. O aparelho deverá ter a versão do Android igual ou superior a (VERSÃO ANDROID).
+<p align="justify">O <i>software</i> será utilizado através de dispositivos móveis que possuam o sistema operacional <i>Android</i>. O aparelho deverá ter a versão do <i>Android</i> igual ou superior a 4.4 KitKat.
 
 #### 3.4  Perfis dos Envolvidos
 ##### 3.4.1 Equipe de Gestão de Projeto
 <table style="width:100%">
   <tr>
     <td><b>Representantes</b></td>
-    <td>João Vitor Araujo Moura (14/0023518)<br>Mateus Manuel Rodrigues Bezerra (14/0063978)<br>Renata Soares dos Santos (14/0065415)<br>Sabryna de Sousa Pessoa (14/0051155)</td>
+    <td>João Vitor Araujo Moura<br>Mateus Manuel Rodrigues Bezerra<br>Renata Soares dos Santos<br>Sabryna de Sousa Pessoa</td>
   </tr>
   <tr>
     <td><b>Descrição</b></td>
@@ -152,7 +150,7 @@ com a natureza.
   </tr>
   <tr>
     <td><b>Tipo</b></td>
-    <td>Estudantes da Universidade de Brasília da disciplina de Gestão de Portifólios e Projetos de software.</td>
+    <td>Estudantes da Universidade de Brasília da disciplina de Gestão de Portifólio e Projetos de <i>Software</i>.</td>
   </tr>
   <tr>
     <td><b>Responsabilidades</b></td>
@@ -160,7 +158,7 @@ com a natureza.
   </tr>
   <tr>
     <td><b>Critérios de Sucesso</b></td>
-    <td>Manter a equipe comprometida com o projeto, contribuir com o crescimento profissional da equipe de desenvolvimento, estabelecer um processo de desenvolvimento de software bem definido e entregar o produto dentro do prazo, custo e nível de qualidade planejados.</td>
+    <td>Manter a equipe comprometida com o projeto, contribuir com o crescimento profissional da equipe de desenvolvimento, estabelecer um processo de desenvolvimento de <i>software</i> bem definido e entregar o produto dentro do prazo, custo e nível de qualidade planejados.</td>
   </tr>
   <tr>
     <td><b>Envolvimento</b></td>
@@ -176,7 +174,7 @@ com a natureza.
 <table style="width:100%">
   <tr>
     <td><b>Representantes</b></td>
-    <td>Allan Jefrey Pereira Nobre (15/0029624)<br>Hugo Alves dos Santos Barbosa (15/0036884)<br>Igor Gabriel Marciano Evangelista (15/0037074)<br>João Paulo Nunes Soares (15/0038267)<br>Roger da Silva Lenke (15/0021437)<br>Ronyell Henrique dos Santos (15/0046073)</td>
+    <td>Allan Jefrey Pereira Nobre<br>Hugo Alves dos Santos Barbosa<br>Igor Gabriel Marciano Evangelista<br>João Paulo Nunes Soares<br>Roger da Silva Lenke<br>Ronyell Henrique dos Santos</td>
   </tr>
   <tr>
     <td><b>Descrição</b></td>
@@ -184,7 +182,7 @@ com a natureza.
   </tr>
   <tr>
     <td><b>Tipo</b></td>
-    <td>Estudantes da Universidade de Brasília da disciplina de Métodos de Desenvolvimento de software (MDS).</td>
+    <td>Estudantes da Universidade de Brasília da disciplina de Métodos de Desenvolvimento de <i>Software</i> (MDS).</td>
   </tr>
   <tr>
     <td><b>Responsabilidades</b></td>
@@ -192,7 +190,7 @@ com a natureza.
   </tr>
   <tr>
     <td><b>Critérios de Sucesso</b></td>
-    <td>Entrega do software com as funções requisitadas implementadas dentro do prazo estipulado.</td>
+    <td>Entrega do <i>software</i> com as funções requisitadas implementadas dentro do prazo estipulado.</td>
   </tr>
   <tr>
     <td><b>Envolvimento</b></td>
@@ -200,7 +198,7 @@ com a natureza.
   </tr>
   <tr>
     <td><b>Comentários/Problemas</b></td>
-    <td>O desafio em aprender uma nova linguagem e aplicá-la em um projeto de porte maior do que qualquer outro feito pelos integrantes da equipe de desenvolvimento, além do fator programar em equipe, que é uma grande novidade para os desenvolvedores.</td>
+    <td>O desafio em lidar com as peculiaridades de uma aplicação <i>Android</i> em um projeto de porte maior do que qualquer outro feito pelos integrantes da equipe de desenvolvimento, além do fator programar em equipe, que é uma grande novidade para os desenvolvedores.</td>
   </tr>
 </table>
 
@@ -297,6 +295,9 @@ com a natureza.
 #### 3.7  Alternativas e Concorrência
 ##### 3.7.1 Métodos tradicionais de aprendizado
 <p align="justify">Por diversos fatores, alguns visitantes podem preferir optar por um método mais tradicional de instrução como: cartazes, placas e o próprio guia do JBB como fontes únicas de informação sobre a biodiversidade do Jardim Botânico de Brasília, descartando o uso do aplicativo.
+
+##### 3.7.2 Jardim Botânico da Madeira
+<p align="justify">O Jardim Botânico da Madeira é um jardim botânico português, localizado na cidade do Funchal, Madeira, que possui uma aplicativo para dispositivos mobile. O objetivo da aplicação é disponibilizar informações gerais sobre o local para os visitantes, de forma que o utilizador do aplicativo possa usufruir de funcionalidades como: localizar pontos de interesse para visitação e, semelhante ao nosso software, leitura dos códigos QR, existentes nas placas de identificação das plantas, mostrando informações de destaque desses mesmos pontos de leitura.
 
 <br>
 ### 4. Visão Geral do Produto
