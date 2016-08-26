@@ -8,10 +8,12 @@
 
 -----
 
-[1. Introdução](#1-introdução)  
+[1. Introdução](#1-introdução)   
+[1.1 Propósito](#1.1-propósito)   
 [2. Gerenciamento da Configuração de _Software_](#2-gerenciamento-da-configuração-de-software)   
 [3. Ferramentas](#3-ferramentas)   
 [4. _Deployment_](#4-deployment)
+
 
 -----
 
