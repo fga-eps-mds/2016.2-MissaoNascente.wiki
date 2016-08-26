@@ -1,15 +1,4 @@
-# Documento de Visão
-[Histórico de Revisões](histórico-de-revisões)  
-[1. Introdução](#1-introdução)  
-[2. Posicionamento](#2-posicionamento)  
-[3. Descrição dos Envolvidos e dos Usuários](#3-descrição-dos-envolvidos-e-dos-usuários)  
-[4. Visão Geral do Produto](#4-visão-geral-do-produto)  
-[5. Recursos do Produto](#5-recursos-do-produto)  
-[6. Restrições](#6-restrições)  
-[7. Faixas de Qualidade](#7-faixas-de-qualidade)  
-
 ### Histórico de Revisões
-
 |    Data    |  Versão  |          Descrição          |     Autor     |
 |:----------:|:--------:|:---------------------------:|:-------------:|
 | 20/08/2016 |   0.1    |      Início do documento    |  Roger Lenke  |
@@ -20,7 +9,17 @@
 | 21/08/2016 |   0.6    |     Recursos do Programa    | Hugo Alves|
 | 21/08/2016 |   0.7    |        Restrições           | Hugo Alves|   
 | 21/08/2016 |   0.8    |     Intervalos de Qualidade | João Paulo Nunes |       
-<br>
+
+ 
+[1. Introdução](#1-introdução)  
+[2. Posicionamento](#2-posicionamento)  
+[3. Descrição dos Envolvidos e dos Usuários](#3-descrição-dos-envolvidos-e-dos-usuários)  
+[4. Visão Geral do Produto](#4-visão-geral-do-produto)  
+[5. Recursos do Produto](#5-recursos-do-produto)  
+[6. Restrições](#6-restrições)  
+[7. Faixas de Qualidade](#7-faixas-de-qualidade)  
+
+
 ### 1. Introdução
 #### 1.1 Finalidade
 
@@ -28,7 +27,7 @@
 
 #### 1.2 Escopo
 
-<p align="justify">O Jardim Botânico de Brasília, ou JBB, é a instituição que controla o espaço de mesmo nome, cujo o objetivo é desenvolver projetos de pesquisa e atividades de educação ambiental orientadas para a conservação da biodiversidade e do cerrado. O (NOME DO APP) possibilita uma maior integração dos visitantes com os recursos oferecidos pelo JBB, estimulando o maior interesse no aprendizado e o retorno periódico. O (NOME DO APP) também instiga uma competição entre os usuários com um sistema de *rankings* e coleções, onde o principal elemento colecionável é o conhecimento.
+<p align="justify">O Jardim Botânico de Brasília, ou JBB, é a instituição que controla o espaço de mesmo nome, cujo as atividades são: desenvolver projetos de pesquisa, atividades de educação ambiental orientadas para a conservação da biodiversidade e preservar as coleções de plantas do cerrado. O (NOME DO APP) possibilita uma maior integração dos visitantes com o espaço do JBB, em especial a Trilha da Nascente do Córrego Cabeça de Veado, estimulando o maior interesse no aprendizado e o retorno periódico. Também é instigada uma competição entre os usuários com um sistema de *rankings* e coleções, onde o principal elemento colecionável é o conhecimento.
 
 #### 1.3 Referências Bibliográficas
 
@@ -36,7 +35,7 @@ JARDIM BOTÂNICO DE BRASÍLIA. Quem somos. Disponível em: <http://www.jardimbot
 
 #### 1.4 Visão geral
 
-<p align="justify">Este documento contém detalhes das características a respeito do software a ser construído, tornando evidentes os problemas que estimularam sua criação e as soluções a eles propostas. A organização aqui utilizada se dá da seguinte maneira: inicialmente estarão apresentadas as razões que influenciaram o desenvolvimento da aplicação, assim como a descrição dos envolvidos. No fim são mostrados os recursos do produto, suas funcionalidades e os aspectos para medição de qualidade.
+<p align="justify">Este documento contém detalhes das características a respeito do _software_ a ser construído, tornando evidentes os problemas que estimularam sua criação e as soluções a eles propostas. A organização aqui utilizada se dá da seguinte maneira: inicialmente estarão apresentadas as razões que influenciaram o desenvolvimento da aplicação, assim como a descrição dos envolvidos. No fim, são mostrados os recursos do produto, suas funcionalidades e os aspectos para medição de qualidade.
 
 <br>
 ### 2. Posicionamento
