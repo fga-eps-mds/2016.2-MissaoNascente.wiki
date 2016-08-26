@@ -6,7 +6,7 @@
 | 22/08/2016 | 0.2 | Introdução, Descrição do Projeto e Resumo do cronograma | Mateus Manuel |
 | 23/08/2016 | 0.3 | Justificativa do Projeto e Riscos | João Vitor Araujo |
 | 24/08/2016 | 0.4 | Objetivo do Projeto e Resumo do Orçamento | João Vitor Araujo |
-| 26/08/2016 | 0.5 | Requisitos de Alto Nível | Sabryna Sousa |
+| 26/08/2016 | 0.5 | Requisitos de alto nível | Sabryna Sousa |
 
 -----
 
@@ -50,7 +50,7 @@ O objetivo do projeto é oferecer um jogo que estimule a visita à Trilha da Nas
 
 ### 5. Requisitos de alto nível
 
-O NOME DO JOGO será desenvolvido em uma plataforma mobile, a fim de que a maioria dos visitantes da trilha possam ter acesso ao aplicativo. Ele será um jogo com fins educativos, em que o usuário participará da trilha e ao decorrer do percurso ganhará informações sobre os elementos presentes. Terá recursos de um jogo como: _ranking_, conquistas e coleções com intuito de deixar o jogo mais interativo para o usuário.
+O NOME DO JOGO será desenvolvido em uma plataforma mobile, a fim de que a maioria dos visitantes da trilha possam ter acesso ao aplicativo. Dadas as condições de mobilidade no Jardim Botânico, o jogo será feito para pessoas que usam aparelhos eletrônicos do tipo celular e _tablet_. Será um jogo com fins educativos, em que o usuário participará da trilha e ao decorrer do percurso ganhará informações sobre os elementos presentes. Terá recursos de um jogo como: _ranking_, conquistas e coleções com intuito de deixar o jogo mais interativo para o usuário. 
 
 ### 6. Riscos
 
