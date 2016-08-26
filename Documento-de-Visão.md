@@ -331,20 +331,20 @@ com a natureza.
 <br>
 ### 7. Faixas de Qualidade
 ####7.1 Restrições de Implementação
-<p align="justify"> O sistema será desenvolvido na linguagem Java , utilizando um kit de desenvolvimento Android. Além disso, o modelo arquitetural será o MVC (Modelo - Visão - Controle).
+<p align="justify"> O sistema será desenvolvido na linguagem _Java_ , utilizando um kit de desenvolvimento _Android_. Além disso, o modelo arquitetural será o MVC (Model - View - Controller).
 
 ####7.2 Requisitos do Sistema
-<p align="justify"> O software deve ser acessado por qualquer dispositivo móvel que possua o sistema operacional Android e com a versão mínima  requisitada.
+<p align="justify"> O _software_ deve ser acessado por qualquer dispositivo móvel que possua o sistema operacional _Android_ e com a versão mínima  requisitada.
 
-####7.3 Requisito de Design
-<p align="justify"> O sistema deverá possuir um design gráfico agradável e intuitivo para que possa ser utilizado por qualquer usuário interessado.	 
+####7.3 Requisito de _Design_
+<p align="justify"> O sistema deverá possuir um _design_ gráfico agradável e intuitivo para que possa ser utilizado por qualquer usuário interessado.	 
 
 ####7.4 Requisito de Portabilidade 
-<p align="justify"> O acesso ao sistema deverá ser disponibilizado através do aplicativo, disponível na plataforma Android. E será responsivo em qualquer dispositivo que rode a versão mínima necessária para a boa execução do sistema.
+<p align="justify"> O acesso ao sistema deverá ser disponibilizado através do aplicativo, disponível na plataforma _Android_. E será responsivo em qualquer dispositivo que rode a versão mínima necessária para a boa execução do sistema.
 
 ####7.5 Requisito de Confiabilidade
 <p align="justify"> O software deve entregar ao usuário informações verdadeiras a cerca do elemento encontrado.
 
 ####7.6 Requisito de Privacidade
-<p align="justify">  O sistema deve garantir a privacidade do usuário, como os dados de login e senha, ou quaisquer outros dados que o usuário informar para o sistema.
+<p align="justify">  O sistema deve garantir a privacidade do usuário, como os dados de _login_ e senha, ou quaisquer outros dados que o usuário informar para o sistema.
  
