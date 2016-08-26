@@ -3,7 +3,7 @@
 |    Data    |  Versão  |          Descrição          |     Autor     |
 |:----------:|:--------:|:---------------------------:|:-------------:|
 | 22/08/2016 |   0.1    |      Início do documento    |  Roger Lenke  |
-| 26/08/2016 |   0.2    |      Introdução   | Roger Lenke |
+| 26/08/2016 |   0.2    |      Introdução  e Representação da Arquitetura  | Roger Lenke |
 
 -----
 
