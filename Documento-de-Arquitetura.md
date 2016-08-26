@@ -4,6 +4,8 @@
 |:----------:|:--------:|:---------------------------:|:-------------:|
 | 22/08/2016 |   0.1    |      Início do documento    |  Roger Lenke  |
 | 26/08/2016 |   0.2    |      Introdução  e Representação da Arquitetura  | Roger Lenke |
+| 26/08/2016 |   0.3    |      Restrições e Metas de Arquitetura  | Ronyell Henrique |
+
 
 -----
 
@@ -27,6 +29,17 @@
 Nesta arquitetura, a _view_ corresponde a interface que o aplicativo terá. Esta é responsável por mostrar as informações presentes na _model_, e também por receber entradas. A _model_ é a camada que armazena os dados de recursos do aplicativo, além de conter suas validações. As entradas recebidas são manipuladas pela _controller_, que faz a comunicação entre os dois níveis anteriores.<br>
 _DAO_, ou _Data Access Object_, é o padrão que será utilizado para a execução de comandos do banco de dados _SQLite_ e acesso à informações que nele estiverem, como as informações do usuário.
 ### 3. Restrições e Metas Arquiteturais
+<p align = "justify">O (NOME DO APP) tem como o objetivo promover a interação dos visitantes do Jardim Botânico de Brasília com o bioma cerrado, especialmente na Trilha da Nascente do Córrego Cabeça de Veado.
+* <p align = "justify">Arquitetura de _software_ no modelo _MVC_, _(Model-View-Controller)_, sendo este um padrão que facilita a atualização de aspectos da interface, com a utilização da camada externa _DAO_ para organizar as operações de banco de dados;
+* <p align = "justify">Aplicativo desenvolvido na linguagem _Java_, utilizando a versão 1.8.0-101 do _kit_ de desenvolvimento _(JDK)_ e o _kit_ de desenvolvimento específico para o sistema _mobile_ _Android_ , além de _XML_ como linguagem de marcação;
+* <p align = "justify">O uso de um banco de dados relacional, o _SQLite_.
+
+<p align = "justify">Aspectos importantes do sistema:
+* <p align = "justify">Compactar ao máximo a quantidade de informações locais no aparelho do usuário;
+* <p align = "justify">Oferecer uma interface agradável, intuitiva e minimalista;
+* <p align = "justify">Manter o código organizado e bem estruturado, de modo a integrar as funções para que a manutenção aconteça de forma independente e imperceptível ao usuário;
+* <p align = "justify">Otimizar o uso da bateria para funcionamento contínuo de aproximadamente duas horas, para que a aplicação trabalhe de forma plena durante toda a Trilha da Nascente do Córrego Cabeça de Veado
+
 ### 4. Visão de Casos de Uso
 ### 5. Visão Lógica
 ### 6. Tamanho e Desempenho
