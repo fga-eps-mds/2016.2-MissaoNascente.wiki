@@ -9,7 +9,7 @@
 | 21/08/2016 |   0.6    |     Recursos do Programa    | Hugo Alves|
 | 21/08/2016 |   0.7    |        Restrições           | Hugo Alves|   
 | 21/08/2016 |   0.8    |     Intervalos de Qualidade | João Paulo Nunes |       
-
+| 25/08/2016 |   0.9    |     Ajuste da Introdução    | Roger Lenke |
  
 [1. Introdução](#1-introdução)  
 [2. Posicionamento](#2-posicionamento)  
