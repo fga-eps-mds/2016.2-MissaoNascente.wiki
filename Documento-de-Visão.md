@@ -112,7 +112,7 @@ com a natureza.
   </tr>
   <tr>
     <td>Equipe de Gestão do Projeto</td>
-    <td>Estudantes da Universidade de Brasília da disciplina de Gestão de Portfólios e Projetos de software.</td>
+    <td>Estudantes da Universidade de Brasília da disciplina de Gestão de Portfólios e Projetos <i>de software</i>.</td>
     <td>Desenvolvimento da aplicação, identificando possíveis problemas e apontando caminhos e soluções.</td>
   </tr>
   <tr>
@@ -297,7 +297,7 @@ com a natureza.
 <p align="justify">Por diversos fatores, alguns visitantes podem preferir optar por um método mais tradicional de instrução como: cartazes, placas e o próprio guia do JBB como fontes únicas de informação sobre a biodiversidade do Jardim Botânico de Brasília, descartando o uso do aplicativo.
 
 ##### 3.7.2 Jardim Botânico da Madeira
-<p align="justify">O Jardim Botânico da Madeira é um jardim botânico português, localizado na cidade do Funchal, Madeira, que possui uma aplicativo para dispositivos mobile. O objetivo da aplicação é disponibilizar informações gerais sobre o local para os visitantes, de forma que o utilizador do aplicativo possa usufruir de funcionalidades como: localizar pontos de interesse para visitação e, semelhante ao nosso software, leitura dos códigos QR, existentes nas placas de identificação das plantas, mostrando informações de destaque desses mesmos pontos de leitura.
+<p align="justify">O Jardim Botânico da Madeira é um jardim botânico português, localizado na cidade do Funchal, Madeira, que possui uma aplicativo para dispositivos mobile. O objetivo da aplicação é disponibilizar informações gerais sobre o local para os visitantes, de forma que o utilizador do aplicativo possa usufruir de funcionalidades como: localizar pontos de interesse para visitação e, semelhante ao nosso *software*, leitura dos códigos QR, existentes nas placas de identificação das plantas, mostrando informações de destaque desses mesmos pontos de leitura.
 
 <br>
 ### 4. Visão Geral do Produto
@@ -314,16 +314,17 @@ com a natureza.
 
 <br>
 ### 5. Recursos do Produto
-* <p align="justify">Modo explorador, onde o usuário caminha pelo ambiente a procura de elementos para armazenar em seu almanaque.  
-* <p align="justify">Modo aventura, no qual o usuário segue o percurso de uma trilha a fim de realizar algumas missões e para isso ele conta com a ajuda de um professor virtual.  
-* <p align="justify">O usuário pode responder perguntas a cerca dos conteúdos apresentados para obter mais energia. Essa energia é um recurso utilizado dentro do jogo para que os elementos possam ser registrados em almanaques e vai sendo gasto a cada registro.  
+* <p align="justify">Modo Explorador, onde o usuário caminha pelo ambiente a procura de elementos para armazenar em seu Almanaque.  
+* <p align="justify">Modo Aventura, no qual o usuário segue o percurso da Trilha da Nascente do Córrego Cabeça de Veado a fim de realizar algumas missões e para isso ele conta com a ajuda de um professor virtual.  
+* <p align="justify">O usuário pode responder perguntas a cerca dos conteúdos apresentados para obter mais energia.
+* <p align="justify">A energia é um recurso utilizado dentro do jogo para que os elementos possam ser registrados no Almanaque, sendo que cada vez que o usuário tenta registrar um elemento, parte dela é usada.  
 * <p align="justify">O usuário ganhará conquistas de acordo com ações especiais realizadas dentro do jogo.  
 * <p align="justify">O usuário pode registrar fotos de momentos durante sua exploração, que substitui a ilustração padrão do elemento pela imagem capturada, de maneira que o almanaque de cada usuário seja diferente.  
-* <p align="justify">Ranking comparativo de pontuações entre usuários, que será depende do modo explorador e da quantidade de elementos registrados no almanaque.
+* <p align="justify">*Ranking* comparativo de pontuações entre usuários, que será depende do modo explorador e da quantidade de elementos registrados no almanaque.
 
 <br>
 ### 6. Restrições
-<p align="justify">(NOME APP) é um aplicativo desenvolvido unicamente para o sistema operacional Android. Dessa maneira, existem algumas restrições com relação ao uso sistema:  
+<p align="justify">(NOME APP) é um aplicativo desenvolvido unicamente para o sistema operacional *Android*. Dessa maneira, existem algumas restrições com relação ao uso sistema:  
 * Possuir um dispositivo móvel com o sistema operacional necessário.  
 * Ter conectividade com internet para realizar o seu primeiro cadastro no aplicativo.
 
