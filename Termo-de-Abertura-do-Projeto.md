@@ -6,6 +6,7 @@
 | 22/08/2016 | 0.2 | Introdução, Descrição do Projeto e Resumo do cronograma | Mateus Manuel |
 | 23/08/2016 | 0.3 | Justificativa do Projeto e Riscos | João Vitor Araujo |
 | 24/08/2016 | 0.4 | Objetivo do Projeto e Resumo do Orçamento | João Vitor Araujo |
+| 26/08/2016 | 0.5 | Requisitos de Alto Nível | Sabryna Sousa |
 
 -----
 
@@ -45,9 +46,12 @@ Um aplicativo que fomente uma forma de visita virtualmente guiada traria maior o
 
 ### 4. Objetivos do projeto
 
-O objetivo do projeto é oferecer um jogo que estimule a visita às trilhas através dos modos de jogo. Além disso, aumente o nível de aprendizado nelas por meio das informações disponibilizadas na aplicação. Também pretende-se estimular os usuários a voltarem constantemente ao Jardim Botânico.  
+O objetivo do projeto é oferecer um jogo que estimule a visita à Trilha da Nascente através dos modos de jogo. Além disso, aumente o nível de aprendizado nelas por meio das informações disponibilizadas na aplicação. Também pretende-se estimular os usuários a voltarem constantemente ao Jardim Botânico.  
 
 ### 5. Requisitos de alto nível
+
+O NOME DO JOGO será desenvolvido em uma plataforma mobile, a fim de que a maioria dos visitantes da trilha possam ter acesso ao aplicativo. Ele será um jogo com fins educativos, em que o usuário participará da trilha e ao decorrer do percurso ganhará informações sobre os elementos presentes. Terá recursos de um jogo como: _ranking_, conquistas e coleções com intuito de deixar o jogo mais interativo para o usuário.
+
 ### 6. Riscos
 
 Os principais riscos do projeto envolvem recursos e capacitação tecnológica da equipe. Devido ao fato de o projeto estar inserido dentro do contexto de duas disciplinas de graduação, um risco notável é a possibilidade de algum membro da equipe desistir da disciplina por algum motivo específico. Outro risco relacionado ao contexto das disciplinas é a possibilidade de o software não ser entregue, já que o prazo final de entrega é fixo.
