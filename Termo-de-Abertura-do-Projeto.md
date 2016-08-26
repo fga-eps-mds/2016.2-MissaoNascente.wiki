@@ -72,11 +72,11 @@ Assim sendo, os custos totais são apresentados na tabela abaixo.
 
 | Recursos | Preço Unitário | Quantidade | Preço Total |
 | --------------- | ----------------------- | ------------------ | ------------------- |
-| Integrante da Equipe de Desenvolvimento | R$ 153,00 / semana | 6 por 14 semanas | R$ 12.852,00 |  
-| Integrante da Equipe de Gerência | R$ 153,00 / semana | 4 por 14 semanas | R$ 8.568,00 |
-| _Coach_ | R$ 30,60 / semana | 2 por 14 semanas | R$ 856, 80 |
+| Integrante da Equipe de Desenvolvimento | R$ 229,50 / semana | 6 por 14 semanas | R$ 19.278,00 |  
+| Integrante da Equipe de Gerência | R$ 229,50 / semana | 4 por 14 semanas | R$ 12.568,00 |
+| _Coach_ | R$ 30,60 / semana | 2 por 14 semanas | R$ 856,80 |
 | _Notebook_ com ferramentas de desenvolvimento | R$ 2.000,00 | 10 | R$ 20.000,00 |  
-| **Custo Total Estimado** | - | - | **R$ 42.276,80** |
+| **Custo Total Estimado** | - | - | **R$ 52.702,80** |
 
 ### 9. Lista das partes interessadas
 
