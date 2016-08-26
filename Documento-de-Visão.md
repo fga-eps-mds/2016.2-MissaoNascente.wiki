@@ -343,7 +343,7 @@ com a natureza.
 <p align="justify"> O acesso ao sistema deverá ser disponibilizado através do aplicativo, disponível na plataforma _Android_. E será responsivo em qualquer dispositivo que rode a versão mínima necessária para a boa execução do sistema.
 
 ####7.5 Requisito de Confiabilidade
-<p align="justify"> O software deve entregar ao usuário informações verdadeiras a cerca do elemento encontrado.
+<p align="justify"> O _software_ deve entregar ao usuário informações verdadeiras a cerca do elemento encontrado.
 
 ####7.6 Requisito de Privacidade
 <p align="justify">  O sistema deve garantir a privacidade do usuário, como os dados de _login_ e senha, ou quaisquer outros dados que o usuário informar para o sistema.
