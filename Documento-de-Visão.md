@@ -302,15 +302,14 @@ com a natureza.
 <br>
 ### 4. Visão Geral do Produto
 #### 4.1. Perspectiva do Produto
-<p align="justify">O sistema irá oferecer uma forma alternativa para a exploração e visitação do Jardim Botânico de Brasília, além de fornecer uma maneira mais interativa para que os visitantes aprendam sobre a vegetação local. Isto é feito utilizando-se de duas interfaces principais: o modo aventura, que utiliza dos elementos de maior destaque presentes no JBB para guiar o usuário durante uma trilha pelo cerrado, e o modo explorador, que instiga o visitante a vasculhar todo o ambiente de maneira a completar todos os livros existentes no almanaque.
-
+<p align="justify">O sistema irá oferecer uma forma alternativa para a exploração e visitação da Trilha da Nascente do Córrego Cabeça de Veado, além de fornecer uma maneira mais interativa para que os visitantes aprendam sobre a vegetação local. Isto é feito utilizando-se de duas interfaces principais: o Modo Aventura, que utiliza dos elementos de maior destaque presentes no JBB para guiar o usuário durante uma trilha pelo cerrado, e o Modo Explorador, que instiga o visitante a vasculhar todo o ambiente de maneira a completar todos os livros existentes no Almanaque. A medida que o usuário interage com o ambiente, em qualquer um dos modos,  a energia disponível para registrar elementos vai se esgotando, sendo necessário esperar um determinado intervalo de tempo ou responder algumas perguntas para recarregá-lá.
 #### 4.2. Resumo dos Recursos
 
 |Benefícios para o cliente| Recursos de suporte|
 |:-------------------:|:-----------:|
-|Uma maior interação dos visitantes com os elementos mais importantes do JBB| Realização de uma trilha pela área do JBB com a utilização do modo história.|    
-|Organização e padronização de informações sobre elementos do JBB|Implementação de um almanaque, onde serão salvas informações sobre os elementos registrados pelo usuário.|
-|Incentivo ao retorno dos visitantes|Divisão do almanaque em vários livros com diversos períodos, além da impossibilidade de ser completo em uma só visita.|
+|Uma maior interação dos visitantes com os elementos mais importantes do JBB| Realização da Trilha da Nascente do Córrego Cabeça de Veado do JBB com a utilização do Modo Explorador.|    
+|Organização e padronização de informações sobre elementos do JBB|Implementação de um Almanaque, onde serão salvas informações sobre os elementos registrados pelo usuário.|
+|Incentivo ao retorno dos visitantes|Divisão do Almanaque em vários livros com diversos períodos, além da impossibilidade de ser completo em uma só visita.|
 
 <br>
 ### 5. Recursos do Produto
