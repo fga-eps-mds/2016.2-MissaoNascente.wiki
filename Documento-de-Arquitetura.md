@@ -8,7 +8,7 @@
 | 26/08/2016 |   0.4    |      Visões de Caso de Uso  | João Paulo Nunes Soares |
 | 26/08/2016 |   0.5    |      Descrição dos Casos de Uso  | Igor Gabriel  |
 | 26/08/2016 |   0.6    |      Tamanho e Desempenho  | Allan Jefrey  |
-
+| 26/08/2016 |   0.7    |            Qualidade       | Hugo Alves |
 -----
 
 [1. Introdução](#1-introdução)  
@@ -90,4 +90,6 @@ A seguir são apresentadas as descrições dos casos de uso:
 <p align ="justify">O tamanho da aplicação está condicionado a ser muito grande, por conta da quantidade de imagens que serão gravadas no decorrer do modo explorador e da aventura. Outro fator a ser considerado é o uso da bateria, já que a trilha a ser explorada possui cerca de 2 horas de duração e o (NOME DO APP) deve estar funcionando durante todo o tempo. É importante ressaltar o fato de que o desempenho real do aplicativo está diretamente ligado as condições dos _QR Codes_ instalados nas posições estratégicas da trilha, assim como as condições do ambiente no momento do registro.
 
 <br>
-### 7. Qualidade
+### 7. Qualidade  
+<p align ="justify"> A arquitetura utilizada no (NOME DO APP) permite uma maior consistência do sistema. O *MVC* possibilita a melhor visualização de onde cada aspecto do produto esta localizado, além de facilitar a rastreabilidade dos casos de uso.  
+O uso de padrões da linguagem Java permite uma melhor leitura e interpretação do código-fonte. A utilização de um banco de dados interno possibilita ainda, que o aplicativo não necessite de uma conexão com rede ativa para ser utilizado continuamente, sendo esta necessária apenas no primeiro acesso.
