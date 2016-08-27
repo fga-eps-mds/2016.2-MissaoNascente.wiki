@@ -7,6 +7,7 @@
 | 26/08/2016 |   0.3    |      Restrições e Metas de Arquitetura  | Ronyell Henrique |
 | 26/08/2016 |   0.4    |      Visões de Caso de Uso  | João Paulo Nunes Soares |
 | 26/08/2016 |   0.5    |      Descrição dos Casos de Uso  | Igor Gabriel  |
+| 26/08/2016 |   0.6    |      Tamanho e Desempenho  | Allan Jefrey  |
 
 -----
 
@@ -25,10 +26,14 @@
 <p align ="justify">Este documento tem como objetivo apresentar uma visão da arquitetura escolhida para o _software_. Para isso são utilizadas abordagens diversas em diferentes aspectos do sistema, de modo a explicitar as decisões arquiteturais que foram tomadas pela equipe durante a definição do escopo.
 #### 1.2 Escopo
 <p align = "justify">O documento explora a arquitetura do aplicativo (NOME DO APP), para sistemas _Android_, explicitando suas características, metas e restrições arquiteturais.
+
+<br>
 ### 2. Representação da Arquitetura
 <p align = "justify">A arquitetura utilizada no (NOME DO APP) será o _MVC_ com algumas modificações. Além das camadas clássicas existentes neste (_model, view, controller_), será utilizada uma estrutura extra, denominada _DAO_.<br>
 Nesta arquitetura, a _view_ corresponde a interface que o aplicativo terá. Esta é responsável por mostrar as informações presentes na _model_, e também por receber entradas. A _model_ é a camada que armazena os dados de recursos do aplicativo, além de conter suas validações. As entradas recebidas são manipuladas pela _controller_, que faz a comunicação entre os dois níveis anteriores.<br>
 _DAO_, ou _Data Access Object_, é o padrão que será utilizado para a execução de comandos do banco de dados _SQLite_ e acesso à informações que nele estiverem, como as informações do usuário.
+
+<br>
 ### 3. Restrições e Metas Arquiteturais
 <p align = "justify">O (NOME DO APP) tem como o objetivo promover a interação dos visitantes do Jardim Botânico de Brasília com o bioma cerrado, especialmente na Trilha da Nascente do Córrego Cabeça de Veado.
 * <p align = "justify">Arquitetura de _software_ no modelo _MVC_, _(Model-View-Controller)_, sendo este um padrão que facilita a atualização de aspectos da interface, com a utilização da camada externa _DAO_ para organizar as operações de banco de dados;
@@ -41,6 +46,7 @@ _DAO_, ou _Data Access Object_, é o padrão que será utilizado para a execuç�
 * <p align = "justify">Manter o código organizado e bem estruturado, de modo a integrar as funções para que a manutenção aconteça de forma independente e imperceptível ao usuário;
 * <p align = "justify">Otimizar o uso da bateria para funcionamento contínuo de aproximadamente duas horas, para que a aplicação trabalhe de forma plena durante toda a Trilha da Nascente do Córrego Cabeça de Veado
 
+<br>
 ### 4. Visão de Casos de Uso
 ####4.1 Atores
 Usuário: Este ator tem o poder de realizar a maior parte dos casos de uso do aplicativo, podendo registrar os elementos da Trilha da Nascente do Córrego Cabeça de Veado, fotografar momentos interessantes, realizar o Modo Aventura entre outras funções.
@@ -76,6 +82,12 @@ A seguir são apresentadas as descrições dos casos de uso:
 * **UC13  - Visualizar notificação**
 <p align = "justify">Este caso de uso permite ao usuário visualizar notificações emitidas quando algum evento relevante acontece.
 
+<br>
 ### 5. Visão Lógica
+
+<br>
 ### 6. Tamanho e Desempenho
+<p align ="justify">O tamanho da aplicação está condicionado a ser muito grande, por conta da quantidade de imagens que serão gravadas no decorrer do modo explorador e da aventura. Outro fator a ser considerado é o uso da bateria, já que a trilha a ser explorada possui cerca de 2 horas de duração e o (NOME DO APP) deve estar funcionando durante todo o tempo. É importante ressaltar o fato de que o desempenho real do aplicativo está diretamente ligado as condições dos _QR Codes_ instalados nas posições estratégicas da trilha, assim como as condições do ambiente no momento do registro.
+
+<br>
 ### 7. Qualidade
