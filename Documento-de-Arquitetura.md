@@ -41,6 +41,10 @@ _DAO_, ou _Data Access Object_, é o padrão que será utilizado para a execuç�
 * <p align = "justify">Otimizar o uso da bateria para funcionamento contínuo de aproximadamente duas horas, para que a aplicação trabalhe de forma plena durante toda a Trilha da Nascente do Córrego Cabeça de Veado
 
 ### 4. Visão de Casos de Uso
+####4.1 Atores
+Usuário: Este ator tem o poder de realizar a maior parte dos casos de uso do aplicativo, podendo registrar os elementos da Trilha da Nascente do Córrego Cabeça de Veado, fotografar momentos interessantes, realizar o Modo Aventura entre outras funções.
+####4.2 Diagrama de casos de uso
+![](http://oi65.tinypic.com/2e30ryu.jpg)
 ### 5. Visão Lógica
 ### 6. Tamanho e Desempenho
 ### 7. Qualidade
