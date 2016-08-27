@@ -5,6 +5,7 @@
 | 22/08/2016 |   0.1    |      Início do documento    |  Roger Lenke  |
 | 26/08/2016 |   0.2    |      Introdução  e Representação da Arquitetura  | Roger Lenke |
 | 26/08/2016 |   0.3    |      Restrições e Metas de Arquitetura  | Ronyell Henrique |
+| 26/08/2016 |   0.4    |      Visões de Caso de Uso  | João Paulo Nunes Soares |
 
 
 -----
