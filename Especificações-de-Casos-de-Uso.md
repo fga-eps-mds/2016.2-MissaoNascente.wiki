@@ -10,11 +10,11 @@
 
 -----
 
-[UC 01 - Manter Usuário](#uc-01-manter-usuário)  
-[UC 02 - Realizar Login](#uc-02-realizar-login)  
-[UC 03 - Acessar Almanaque](#uc-03-acessar-almanaque)  
-[UC 04 - Acessar Elemento](#uc-04-acessar-elemento)  
-[UC 05 - Registrar Elemento](#uc-05-registrar-elemento)  
+[UC 01 - Manter Usuário](#uc-01---manter-usuário)  
+[UC 02 - Realizar Login](#uc-02---realizar-login)  
+[UC 03 - Acessar Almanaque](#uc-03---acessar-almanaque)  
+[UC 04 - Acessar Elemento](#uc-04---acessar-elemento)  
+[UC 05 - Registrar Elemento](#uc-05---registrar-elemento)  
 
 ------------------------------------
 ###UC 01 - Manter Usuário
