@@ -7,6 +7,7 @@
 | 27/08/2016 |   0.3    |      Acessar Elemento      |  João Paulo Nunes Soares  |
 | 27/08/2016 |   0.4    |      Registrar Elemento      |  Allan Jefrey  |
 | 28/08/2016 |   0.5    |      Manter Usuário      |  Ronyell Henrique  |
+| 28/08/2016 |   0.6    |      Manter Usuário      | Hugo Alves  |
 
 -----
 
@@ -54,6 +55,36 @@
       3. <p align = "justify">O sistema abre uma caixa de texto.
       4. <p align = "justify">O usuário escreve um novo nickname.
       5. <p align = "justify">O sistema valida o nickname.[RN01][FE04]
+
+  3. Fluxo de Exceção
+    - <p align = "justify">[FE01] - Validação de *e-mail*.
+      <p align = "justify">No passo 5 do fluxo principal, o usuário preenche o campo *e-mail* de maneira inválida. O sistema retorna ao passo 3.
+    - <p align = "justify">[FE02] - Validação de senha.
+      <p align = "justify">No passo 5 do fluxo principal, o usuário preenche o campo senha de maneira  inválida ou diferente do campo confirmação da senha. O sistema retorna ao passo 3.
+    - <p align = "justify">[FE03] - Validação de *nickname*.
+      <p align = "justify">No passo 5 do fluxo principal, o usuário preenche o campo de *nickname* de maneira inválida. O sistema retorna ao passo 3.
+    - <p align = "justify">[FE04] - Validação de *nickname*.
+      <p align = "justify">No passo 5 do fluxo alternativo 03, o usuário preenche o campo de nickname de maneira inválida ou que conste no banco de dados. O sistema retorna ao passo 3 do fluxo alternativo 03.
+
+* Regras de Negócio
+
+  1. [RN01] - **Dados Cadastrais**
+
+
+| Nome do Campo | Formato | Obrigatoriedade |
+|:-------------:|:-------:|:---------------:|
+| _E-mail_      | _exemplo@dominio_ | Sim |
+| _Nickname_| Texto com no mínimo 3 e no máximo 10 caracteres alfanuméricos | Sim |
+| Senha | Texto com no mínimo 6 e no máximo 12 caracteres alfanuméricos | Sim |
+| Confirmação da senha | Idêntico ao campo Senha | Sim |
+
+* Condições Prévias
+  1. **Realizar _Login_**
+    - <p align = "justify">Caso o usuário queira atualizar, ver ou excluir seu perfil, é necessário que o usuário tenha realizado o cadastro no *software*.
+
+* Condições Posteriores
+  1. **Redirecionar para o perfil de usuário**
+    - <p align = "justify">Ao final desse caso de uso, o usuário deverá ser redirecionado para a tela de configuração.
 
 <br>
 ###UC 02 - Realizar Login
