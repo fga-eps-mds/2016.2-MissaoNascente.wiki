@@ -3,6 +3,7 @@
 |    Data    |  Versão  |          Descrição          |     Autor     |
 |:----------:|:--------:|:---------------------------:|:-------------:|
 | 27/08/2016 |   0.1    |      Início do documento  e Realizar Login  |  Roger Lenke  |
+| 27/08/2016 |   0.2    |      Acessar Almanaque      |  Igor Gabriel  |
 
 -----
 
@@ -47,3 +48,23 @@
 
 * Condições Posteriores
   - <p align = "justify">Ao final deste caso de uso o usuário deve ser redirecionado para o menu do aplicativo.
+
+###UC 03 - Acessar Almanaque
+* Descrição
+  - <p align = "justify">Este caso de uso é destinado ao usuário que deseja acessar seu almanaque, que irá conter todos os seus elementos que foram registrados durante a exploração na trilha.
+* Atores
+  - <p align = "justify">Usuário.
+* Fluxos de Eventos
+  1. Fluxo Principal
+     - <p align = "justify">Este fluxo se inicia no menu inicial do jogo, onde o usuário toca o botão para acessar o almanaque. 
+        1. <p align = "justify">No menu inicial, o usuário toca no botão “Acessar Almanaque”, que o redireciona para a tela do almanaque.
+        2. <p align = "justify">O usuário visualiza o almanaque.
+        3. <p align = "justify">O caso de uso é encerrado.
+
+* Condições Prévias
+  1. **Realizar _Login_**
+    - <p align = "justify">Para poder visualizar o almanaque, o usuário deve ter realizado _login_ no sistema.
+
+* Condições Posteriores
+  - <p align = "justify">Após acessar o almanaque, o usuário pode acessar um elemento registrado.
+  - <p align = "justify">Após acessar o almanaque, o usuário pode trocar a visualização para diferentes livros.
