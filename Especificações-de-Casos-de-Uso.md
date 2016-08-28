@@ -6,7 +6,7 @@
 | 27/08/2016 |   0.2    |      Acessar Almanaque      |  Igor Gabriel  |
 | 27/08/2016 |   0.3    |      Acessar Elemento      |  João Paulo Nunes Soares  |
 | 27/08/2016 |   0.4    |      Registrar Elemento      |  Allan Jefrey  |
-
+| 28/08/2016 |   0.5    |      Manter Usuário      |  Ronyell Henrique  |
 
 -----
 
@@ -18,6 +18,42 @@
 
 ------------------------------------
 ###UC 01 - Manter Usuário
+* Descrição
+ - <p align = "justify">Este caso de uso é destinado ao usuário que quer usufruir da aplicação e o permite criar, excluir e/ou editar o próprio perfil. 
+ 
+* Atores    
+ - <p align = "justify">Usuário.
+
+
+* Fluxos de Eventos
+  1. Fluxo Principal
+    - <p align = "justify">Este fluxo é iniciado no momento em que o usuário abre o aplicativo no dispositivo mobile, não é cadastrado e deseja se cadastra.
+      1. <p align = "justify">Usuário abre o aplicativo. [FA01] [FA02][FA03]
+      2. <p align = "justify">Usuário toca no botão que o redirecionará para a tela de registro. 
+      3. <p align = "justify">Na tela de registro, serão requisitados o e-mail, senha e um nickname para o usuário.
+      4. <p align = "justify">O usuário preenche todos os campos.
+      5. <p align = "justify">O sistema valida os campos. [FE01][FE02][FE03]
+      6. <p align = "justify">O caso de uso é encerrado.
+
+  2. Fluxos Alternativos
+    - <p align = "justify">[FA01] - Este fluxo é iniciado no momento em que o usuário abre o aplicativo no dispositivo mobile.
+      1. <p align = "justify">Usuário abre o aplicativo.
+      2. <p align = "justify">O usuário toca no botão que o redirecionará para a tela de confirmação da Google Play Games.
+      3. <p align = "justify">O usuário aceita os termos.
+      4. <p align = "justify">O caso de uso é encerrado.
+
+    - <p align = "justify">[FA02] - Excluir Conta.
+      1. <p align = "justify">O Usuário toca o botão de configurações que o redirecionará para a tela de configurações.
+      2. <p align = "justify">O Usuário toca no botão de excluir conta.
+      3. <p align = "justify">Uma tela de confirmação é aberta.
+      4. <p align = "justify">O usuário retorna a tela de escolha entre Login e Cadastro.
+
+    - <p align = "justify">[FA03] - Editar dados
+      1. <p align = "justify">Usuário toca o botão de configurações que o redirecionará para  a tela de configurações.
+      2. <p align = "justify">Na tela de configurações o usuário toca o botão de editar nickname.
+      3. <p align = "justify">O sistema abre uma caixa de texto.
+      4. <p align = "justify">O usuário escreve um novo nickname.
+      5. <p align = "justify">O sistema valida o nickname.[RN01][FE04]
 
 <br>
 ###UC 02 - Realizar Login
