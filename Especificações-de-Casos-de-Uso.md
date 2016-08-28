@@ -2,7 +2,7 @@
 
 |    Data    |  Versão  |          Descrição          |     Autor     |
 |:----------:|:--------:|:---------------------------:|:-------------:|
-| 27/08/2016 |   0.1    |      Início do documento    |  Roger Lenke  |
+| 27/08/2016 |   0.1    |      Início do documento  e Realizar Login  |  Roger Lenke  |
 
 -----
 
