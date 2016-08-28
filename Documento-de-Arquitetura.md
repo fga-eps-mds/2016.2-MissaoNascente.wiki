@@ -51,35 +51,33 @@ _DAO_, ou _Data Access Object_, é o padrão que será utilizado para a execuç�
 ####4.1 Atores
 Usuário: Este ator tem o poder de realizar a maior parte dos casos de uso do aplicativo, podendo registrar os elementos da Trilha da Nascente do Córrego Cabeça de Veado, fotografar momentos interessantes, realizar o Modo Aventura entre outras funções.
 ####4.2 Diagrama de casos de uso
-![](http://oi65.tinypic.com/2e30ryu.jpg)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/UseCase.jpg)
 
 ####4.3 Descrição dos Casos de uso
 A seguir são apresentadas as descrições dos casos de uso:
-* **UC01 - Manter usuário**
+* **UC01 - Manter Usuário**
 <p align = "justify">Este caso de uso permite ao usuário cadastrar-se, editar seus dados, consultá-los e remover seu cadastro.
-* **UC02 - Realizar _login_**
+* **UC02 - Realizar _Login_**
 <p align = "justify">Este caso de uso permite ao usuário realizar o _login_ no sistema.
 * **UC03 - Acessar Almanaque**
 <p align = "justify">Este caso de uso permite ao usuário acessar seu almanaque, que irá conter todos os seus elementos registrados até o momento.
-* **UC04 - Registrar elemento**
+* **UC04 - Registrar Elemento**
 <p align = "justify">Este caso de uso permite ao usuário registrar um elemento da Trilha da Nascente do Córrego Cabeça de Veado.
-* **UC05 - Extrair informações**
-<p align = "justify">Este caso de uso permite ao usuário obter informações dos elementos através do caso de uso “Registrar elemento”.
-* **UC06 - Acessar elemento**
+* **UC05 - Acessar Elemento**
 <p align = "justify">Este caso de uso permite ao usuário acessar um elemento registrado específico, podendo assim ler suas informações.
-* **UC07 - Realizar aventura**
+* **UC06 - Realizar Aventura**
 <p align = "justify">Este caso de uso permite ao usuário iniciar o percurso da Trilha da Nascente do Córrego Cabeça de Veado, guiado por professores virtuais.
-* **UC08 - Acessar _ranking_**
+* **UC07 - Acessar _Ranking_**
 <p align = "justify">Este caso de uso permite ao usuário visualizar o _ranking_ de pontuação, baseado  na quantidade de elementos registrados.
-* **UC09 - Acessar conquistas**
+* **UC08 - Acessar Conquistas**
 <p align = "justify">Este caso de uso permite ao usuário visualizar as conquistas adquiridas.
-* **UC10 - Realizar tutorial**
+* **UC09 - Realizar Tutorial**
 <p align = "justify">Este caso de uso permite ao usuário visualizar o tutorial de utilização do aplicativo.
-* **UC11 - Responder questões**
+* **UC10 - Responder Questões**
 <p align = "justify">Este caso de uso permite ao usuário responder questões para ganhar energia.
-* **UC12 - Fotografar elemento**
+* **UC11 - Fotografar Elemento**
 <p align = "justify">Este caso de uso permite ao usuário fotografar elementos após o registro.
-* **UC13  - Visualizar notificação**
+* **UC12  - Visualizar Notificação**
 <p align = "justify">Este caso de uso permite ao usuário visualizar notificações emitidas quando algum evento relevante acontece.
 
 <br>
