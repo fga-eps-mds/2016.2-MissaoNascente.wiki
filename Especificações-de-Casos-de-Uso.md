@@ -4,6 +4,8 @@
 |:----------:|:--------:|:---------------------------:|:-------------:|
 | 27/08/2016 |   0.1    |      Início do documento  e Realizar Login  |  Roger Lenke  |
 | 27/08/2016 |   0.2    |      Acessar Almanaque      |  Igor Gabriel  |
+| 27/08/2016 |   0.3    |      Acessar Elemento      |  João Paulo Nunes Soares  |
+
 
 -----
 
@@ -68,3 +70,26 @@
 * Condições Posteriores
   - <p align = "justify">Após acessar o almanaque, o usuário pode acessar um elemento registrado.
   - <p align = "justify">Após acessar o almanaque, o usuário pode trocar a visualização para diferentes livros.
+
+###UC 04 - Acessar Elemento
+* Descrição
+  - <p align = "justify">O acesso ao elemento está relacionado à a visualização das informações detalhadas do elemento.
+* Atores
+  - <p align = "justify">Usuário.
+* Fluxos de Eventos
+  1. Fluxo Principal
+     - <p align = "justify">Este fluxo se inicia na tela do almanaque, onde o usuário pode tocar no elemento para acessá-lo. 
+        1. <p align = "justify">Na tela do almanaque, o usuário toca no elemento que deseja visualizar.
+        2. <p align = "justify">O usuário obtém as informações do elemento, como a data em que foi registrado.
+        3. <p align = "justify">O caso de uso é encerrado.
+
+* Condições Prévias
+  1. **Realizar _Login_**
+    - <p align = "justify">Para poder acessar o elemento, o usuário deve ter realizado login no sistema.
+  2. **Registrar Elemento**
+    - <p align = "justify">Para poder acessar o elemento, é necessário que o usuário tenha registrado um elemento.
+  3. **Acessar Almanaque**
+    - <p align = "justify">Para poder acessar o elemento, é necessário que o usuário tenha acessado o almanaque.
+
+* Condições Posteriores
+  - <p align = "justify">Após acessar o elemento, o usuário pode retornar ao almanaque.
