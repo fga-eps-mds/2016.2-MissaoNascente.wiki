@@ -13,6 +13,7 @@
 * [1.1 Propósito](#11-propósito) 
 * [1.2 Escopo](#12-escopo)
 * [1.3 Visão Geral](#13-visão-geral)   
+* [1.4 Referências bibliográficas](#14-referências-bibliográficas)   
    
 [2. Gerenciamento da Configuração de _Software_](#2-gerenciamento-da-configuração-de-software)    
 [3. Ferramentas](#3-ferramentas)     
