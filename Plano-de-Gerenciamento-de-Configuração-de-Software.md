@@ -54,7 +54,7 @@ Será utilizado o _Git_ que é um sistema de controle de versão e o _GitHub_ qu
 
 ##### 3.2.1 Repositórios do projeto
 
-O projeto possuirá dois repositórios remotos: um oficial e um para o desenvolvimento. O repositório oficial conterá todos os códigos revisados pela equipe de gerência do projeto e o repositório para desenvolvimento será utilizado no cotidiano dos desenvolvedores. Essa decisão facilita o fluxo de aprovação do código que será descrito no tópico 3.2.5. O nome do repositório remoto oficial será "_official_" e o nome do repositório remoto para desenvolvimento será "_development_". A imagem abaixo representa de forma gráfica as dois repositórios remotos do projeto.   
+O projeto possuirá dois repositórios remotos: um oficial e um para o desenvolvimento. O repositório oficial conterá todos os códigos revisados pela equipe de gerência do projeto e o repositório para desenvolvimento será utilizado no cotidiano dos desenvolvedores. Essa decisão facilita o fluxo de aprovação do código que será descrito no tópico 3.2.5. O nome do repositório remoto oficial será "_official_" e o nome do repositório remoto para desenvolvimento será "_development_". A imagem abaixo representa de forma gráfica os dois repositórios remotos do projeto.   
 ![Remotos](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/fork.png)
 
 ##### 3.2.2 Política de _branches_
