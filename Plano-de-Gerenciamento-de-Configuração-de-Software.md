@@ -5,13 +5,18 @@
 |25/08/2016| 0.1 | Adicionando os tópicos do documento | Renata Soares|
 |25/08/2016| 0.2 | Introdução | Renata Soares|
 |26/08/2016| 0.3 | Gerenciamento da Configuração de _Software_ e descrição/práticas das ferramentas _Git_/_Github_| Renata Soares|
+|29/08/2016| 0.4 | _Jenkins_, _deployment_, adição de imagem| Renata Soares|
 
 -----
 
 [1. Introdução](#1-introdução)   
-[1.1 Propósito](#1.1-propósito)   
+* [1.1 Propósito](#11-propósito) 
+* [1.2 Escopo](#12-escopo)
+* [1.3 Visão Geral](#13-visão-geral) 
 [2. Gerenciamento da Configuração de _Software_](#2-gerenciamento-da-configuração-de-software)   
 [3. Ferramentas](#3-ferramentas)   
+* [3.1 _Jenkins_](#12-jenkins)
+* [3.2 _Git/GitHub_](#12-git-github)   
 [4. _Deployment_](#4-deployment)
 
 
@@ -19,7 +24,6 @@
 
 ### 1. Introdução
 #### 1.1 Propósito
-
 Este plano de gerência especificará todas as práticas e ferramentas que serão utilizadas na configuração do (NOME_DO_APP) visando a rastreabilidade da evolução do sistema, pois o desenvolvimento ocorrerá em múltiplas diretrizes, e a disponibilização do _software_ para se tornar acessível ao público.
 
 #### 1.2 Escopo
@@ -41,13 +45,17 @@ Outra prática que será incorporada ao projeto é o controle de versão de form
 
 ### 3. Ferramentas   
 #### 3.1 _Jenkins_   
+
+Será utilizado o _Jenkins_ como ferramenta para a integração contínua. Esta ferramenta automatiza várias atividades como o processo de _build_, _deploy_ e testes. Além de executar automaticamente essas atividades, possui um _feedback_ do projeto que demonstra se a integração contínua falhou ou foi executada com sucesso.
+
 #### 3.2 _Git_/_GitHub_  
 
 Será utilizado o _Git_ que é um sistema de controle de versão e o _GitHub_ que hospeda na _web_ os repositórios _Git_. As práticas e padrões que serão adotadas nestas ferramentas estão descritas abaixo.
 
 ##### 3.2.1 Repositórios do projeto
 
-O projeto possuirá dois repositórios remotos: um oficial e um para o desenvolvimento. O repositório oficial conterá todos os códigos revisados pela equipe de gerência do projeto e o repositório para desenvolvimento será utilizado no cotidiano dos desenvolvedores. Essa decisão facilita o fluxo de aprovação do código que será descrito abaixo. O nome do repositório remoto oficial será "_official_" e o nome do repositório remoto para desenvolvimento será "_development_".
+O projeto possuirá dois repositórios remotos: um oficial e um para o desenvolvimento. O repositório oficial conterá todos os códigos revisados pela equipe de gerência do projeto e o repositório para desenvolvimento será utilizado no cotidiano dos desenvolvedores. Essa decisão facilita o fluxo de aprovação do código que será descrito no tópico 3.2.5. O nome do repositório remoto oficial será "_official_" e o nome do repositório remoto para desenvolvimento será "_development_". A imagem abaixo representa de forma gráfica as dois repositórios remotos do projeto.   
+![Remotos](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/fork.png)
 
 ##### 3.2.2 Política de _branches_
 
@@ -73,6 +81,8 @@ As mensagens dos _commits_ deverão seguir o seguinte padrão: < Descrição do 
 
 ##### 3.2.5 Política de aprovação do código
 
-Os desenvolvedores devem realizar um _fork_ do repositório remoto oficial. No repositório para desenvolvimento, todas as funcionalidades desenvolvidas nas _branches_ que estejam finalizadas devem ser integradas á _branch devel_. Quando a funcionalidade integrada á _devel_ estiver estável e testada, deverá ser realizado um _pull request_ para o repositório remoto oficial. O _label_ do _pull request_ deve ser igual ao nome do caso de uso desenvolvido (na metodologia tradicional) ou igual á história de usuário desenvolvida (na metodologia ágil). A equipe de gerência ficará responsável por revisar os _pull requests_ e integrar na _devel_ do repositório remoto oficial. Quando a _branch devel_ estiver estável, completa com todas as funcionalidades da iteração (na metodologia tradicional) ou da _sprint_ (na metodologia ágil) e testada, será integrada á _branch master_ do repositório remoto oficial.
+No repositório para desenvolvimento, todas as funcionalidades desenvolvidas nas _branches_ que estejam finalizadas devem ser integradas á _branch devel_. Quando a funcionalidade integrada á _devel_ estiver estável e testada, deverá ser realizado um _pull request_ para o repositório remoto oficial. O _label_ do _pull request_ deve ser igual ao nome do caso de uso desenvolvido (na metodologia tradicional) ou igual á história de usuário desenvolvida (na metodologia ágil). A equipe de gerência ficará responsável por revisar os _pull requests_ e integrar na _devel_ do repositório remoto oficial. Quando a _branch devel_ estiver estável, completa com todas as funcionalidades da iteração (na metodologia tradicional) ou da _sprint_ (na metodologia ágil) e testada, será integrada á _branch master_ do repositório remoto oficial.
 
 ### 4. _Deployment_   
+
+O aplicativo ficará hospedado na _Google Play_ para se tornar acessível ao público. Para isso, o executável do aplicativo será comprimido em APK (Android Package) e cadastrado na _Google Play_.
