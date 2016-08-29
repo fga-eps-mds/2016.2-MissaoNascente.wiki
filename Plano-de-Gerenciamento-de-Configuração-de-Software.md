@@ -12,12 +12,14 @@
 [1. Introdução](#1-introdução)   
 * [1.1 Propósito](#11-propósito) 
 * [1.2 Escopo](#12-escopo)
-* [1.3 Visão Geral](#13-visão-geral) 
-[2. Gerenciamento da Configuração de _Software_](#2-gerenciamento-da-configuração-de-software)   
-[3. Ferramentas](#3-ferramentas)   
-* [3.1 _Jenkins_](#12-jenkins)
-* [3.2 _Git/GitHub_](#12-git-github)   
-[4. _Deployment_](#4-deployment)
+* [1.3 Visão Geral](#13-visão-geral)   
+   
+[2. Gerenciamento da Configuração de _Software_](#2-gerenciamento-da-configuração-de-software)    
+[3. Ferramentas](#3-ferramentas)     
+
+* [3.1 _Jenkins_](#12-jenkins)   
+* [3.2 _Git/GitHub_](#12-git-github)     
+[4. _Deployment_](#4-deployment)    
 
 
 -----
