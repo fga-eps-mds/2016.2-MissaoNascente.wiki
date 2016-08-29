@@ -16,6 +16,8 @@
 ### 1. Introdução
 #### 1.1 Propósito
 #### 1.2 Escopo
+#### 1.3 Visão Geral
+#### 1.4 Referências Bibliográficas
 ### 2. Processo para Definição do Escopo do Projeto
 ![Processo de Definição](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/processo-escopo .png)
 ### 3. Processos para criação, aprovação e manutenção da EAP
