@@ -7,6 +7,7 @@
 | 23/08/2016 | 0.3 | Justificativa do Projeto e Riscos | João Vitor Araujo |
 | 24/08/2016 | 0.4 | Objetivo do Projeto e Resumo do Orçamento | João Vitor Araujo |
 | 26/08/2016 | 0.5 | Requisitos de alto nível | Sabryna Sousa |
+| 24/08/2016 | 0.4 | Atualizando Resumo do Orçamento e Justificativa do Projeto | João Vitor Araujo |
 
 -----
 
@@ -32,7 +33,7 @@ Este documento entabula e delimita o projeto do Jardim Botânico Mobile, propici
 
 ### 2. Descrição do projeto
 
-O (NOME DO APLICATIVO) é um projeto de um aplicativo para o Jardim Botânico de Brasília, mais especificamente, para a Trilha da Nascente do Riacho Cabeça de Viado. A iniciativa consiste em uma aplicação mobile que proporcione a exploração dos principais elementos da trilha que remetem ao cerrado, bem como, a explicação de aspectos biológicos despercebidos por a maioria dos visitantes. 
+O (NOME DO APLICATIVO) é um projeto de um aplicativo para o Jardim Botânico de Brasília, mais especificamente, para a Trilha da Nascente do Riacho Cabeça de Veado. A iniciativa consiste em uma aplicação mobile que proporcione a exploração dos principais elementos da trilha que remetem ao cerrado, bem como, a explicação de aspectos biológicos despercebidos por a maioria dos visitantes. 
 
 ### 3. Justificativa do projeto
 
@@ -42,7 +43,7 @@ As visitas guiadas contam com um funcionário do Jardim Botânico, que segue a t
 
 As visitas individuais contam com a desvantagem de não haver um modo de se adquirir informações claras e detalhadas sobre a trilha utilizada, uma vez estando nela. Além disso, o estímulo para se voltar a uma trilha, uma vez visitada, é baixo, devido à falta de mecanismos que estimulem essa volta. Isso diminui o número de visitantes diários nas trilhas.
 
-Um aplicativo que fomente uma forma de visita virtualmente guiada traria maior organização e difusão de informações em visitas guiadas, bem como maior aproveitamento da riqueza das trilhas em visitas individuais.
+Um aplicativo que fomente uma forma de visita virtualmente guiada traria maior organização e difusão de informações em visitas guiadas. Além disso, a aplicação traria maior aproveitamento da riqueza das trilhas em visitas individuais e estimularia uma cultura de revisita por meio de conquistas desbloqueáveis em partes específicas do ano.
 
 ### 4. Objetivos do projeto
 
@@ -56,19 +57,19 @@ O NOME DO JOGO será desenvolvido em uma plataforma mobile, a fim de que a maior
 
 Os principais riscos do projeto envolvem recursos e capacitação tecnológica da equipe. Devido ao fato de o projeto estar inserido dentro do contexto de duas disciplinas de graduação, um risco notável é a possibilidade de algum membro da equipe desistir da disciplina por algum motivo específico. Outro risco relacionado ao contexto das disciplinas é a possibilidade de o software não ser entregue, já que o prazo final de entrega é fixo.
 
-Em relação a recursos, há o risco de os recursos necessários para a confecção de dispositivos auxiliares ao projeto (tais como placas de QR Codes para a trilha), impossibilitando, assim, a utilização do aplicativo.
+Em relação a recursos externos ao desenvolvimento do aplicativo, há o risco de os recursos necessários para a confecção de dispositivos auxiliares ao projeto (tais como placas de QR Codes para a trilha) não serem disponibilizados, impossibilitando, assim, a utilização do aplicativo.
 
 Outro risco está no fato de que o desenvolvimento para Android é algo novo para todos os membros da equipe, podendo trazer dificuldade à produção da aplicação.   
 
 ### 7. Resumo do cronograma de marcos
 
-O cronograma do projeto coincide com o da disciplina de Gerência de Projetos e Portfólios de Software. Dessa maneira tem seu início no dia 08 de agosto e fim no dia 29 de dezembro, quando se apresenta e entrega o produto derivado do projeto realizado. Entretanto, no dia 24 de setembro, devido aos requisitos da disciplina é apresentado um versão funcional da aplicação. Assim, o cronograma pode ser dividido em dois períodos: o primeiro de 46 dias em que se estabelece um visão tradicional sobre as atividades as serem realizadas, e o segundo de 64 dias em que se adota uma perspectiva ágil no desenvolver do projeto, totalizando 100 dias de projeto.
+O cronograma do projeto coincide com o da disciplina de Gerência de Projetos e Portfólios de Software. Dessa maneira tem seu início no dia 08 de agosto e fim no dia 29 de dezembro, quando se apresenta e entrega o produto derivado do projeto realizado. Entretanto, no dia 24 de setembro, devido aos requisitos da disciplina é apresentado uma versão funcional da aplicação. Assim, o cronograma pode ser dividido em dois períodos: o primeiro de 46 dias em que se estabelece uma visão tradicional sobre as atividades as serem realizadas, e o segundo de 64 dias em que se adota uma perspectiva ágil no desenvolver do projeto, totalizando 100 dias de projeto.
 
 ### 8. Resumo do orçamento
 
 Os custos do projeto envolvem o custo da equipe de desenvolvimento, o custo da equipe de gerência, o custo da consultoria dos _coaches_ e o custo dos equipamentos utilizados. O projeto se estenderá ao longo de **14 semanas** (aproximadamente 3 meses e meio).
 
-De acordo com o relatório de gestão da UnB de 2015, o custo, por hora, de um aluno da UnB graduando em Engenharia de Software é de **R$ 15,30** (cálculo baseado no custo por ano dividido pela média de créditos por ano do aluno). O trabalho semanal estimado em horas é de 10 horas por integrante da equipe de desenvolvimento e de gerência e de 2 horas por _coach_ (tempo semanal estimado de uma monitoria da UnB).
+De acordo com o [relatório de gestão da UnB de 2015](#13-referências-bibliográficas), o custo, por hora, de um aluno da UnB graduando em Engenharia de Software é de **R$ 15,30**. Esse valor foi obtido a partir do custo por ano de um aluno de Engenharia do Campus UnB Gama (R$ 11.020,00) dividido pelo tempo médio gasto por aluno, tendo em vista o número médio de créditos por ano (48 créditos x 15 horas por crédito). O trabalho semanal estimado em horas é de 15 horas por integrante da equipe de desenvolvimento e de gerência e de 2 horas por _coach_ (tempo semanal estimado de uma monitoria da UnB).
 
 O custo dos equipamentos foi estimado em R$ 2.000,00 para cada computador pessoal da equipe capaz de executar as ferramentas de desenvolvimento - estas, gratuitas.
 
@@ -128,3 +129,5 @@ O patrocinador do projeto é o Jardim Botânico de Brasília (JBB) que "é uma �
 
 ### 13. Referências Bibliográficas
 * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: _Project Management Institute_, 2013.
+
+* Relatório de Gestão, Exercício 2015, Universidade de Brasília. Disponível em http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf . Acesso em 30 agosto de 2016 às 11:00.
