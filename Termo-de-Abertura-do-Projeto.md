@@ -7,7 +7,7 @@
 | 23/08/2016 | 0.3 | Justificativa do Projeto e Riscos | João Vitor Araujo |
 | 24/08/2016 | 0.4 | Objetivo do Projeto e Resumo do Orçamento | João Vitor Araujo |
 | 26/08/2016 | 0.5 | Requisitos de alto nível | Sabryna Sousa |
-| 24/08/2016 | 0.4 | Atualizando Resumo do Orçamento e Justificativa do Projeto | João Vitor Araujo |
+| 24/08/2016 | 0.6 | Atualizando Resumo do Orçamento e Justificativa do Projeto | João Vitor Araujo |
 
 -----
 
