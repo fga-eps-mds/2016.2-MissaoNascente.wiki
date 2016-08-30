@@ -9,6 +9,7 @@
 | 21/08/2016 |   0.6    |     Recursos do Programa    | Hugo Alves|
 | 21/08/2016 |   0.7    |        Restrições           | Hugo Alves|   
 | 21/08/2016 |   0.8    |     Intervalos de Qualidade | João Paulo Nunes |
+| 30/08/2016 |   0.9    |     Alterações nos Tópicos 6 e 7 | Allan Jefrey, Hugo Alves, Igor Gabriel, João Paulo, Roger Lenke, Ronyell Henrique |
 -----
 [1. Introdução](#1-introdução)  
 [2. Posicionamento](#2-posicionamento)  
@@ -323,27 +324,28 @@ com a natureza.
 
 <br>
 ### 6. Restrições
-<p align="justify">(NOME APP) é um aplicativo desenvolvido unicamente para o sistema operacional *Android*. Dessa maneira, existem algumas restrições com relação ao uso sistema:  
-* Possuir um dispositivo móvel com o sistema operacional necessário.  
-* Ter conectividade com internet para realizar o seu primeiro cadastro no aplicativo.
+####6.1 Restrições de Design
+<p align="justify">Animações altamente elaboradas em _3D_ não podem ser utilizadas em grande escala no _software_, devido a diversos fatores relevantes, como: uso de bateria, conhecimento técnico dos desenvolvedores e uso excessivo memória do aparelho. Além disso, é um requisito do cliente que o aplicativo não retenha o usuário de forma continua durante o trajeto da trilha, para que este interaja com o ambiente.
+
+####6.2 Restrições Externas
+<p align="justify">A leitura do _QR Code_, que é um fator determinante para o bom funcionamento da aplicação, é afetada diretamente por fatores externos, como: variações de luz e sombra no momento da leitura, possível estado do código por conta dos cuidados para com ele e acessibilidade. Além disso, é importante perceber que o (NOME DO APP) não irá funcionar em todo o território do Jardim Botânico de Brasília, por questões de segurança e de interesse pessoal do cliente.
+
+####6.3 Restrições de Implementação
+<p align="justify">O sistema será desenvolvido na linguagem _Java_, utilizando um kit de desenvolvimento _Android_. Além disso, o modelo arquitetural será o _MVC (Model - View - Controller)_. Outro fator delimitante é a, baixa perícia técnica da equipe de desenvolvedores.
 
 <br>
 ### 7. Faixas de Qualidade
-####7.1 Restrições de Implementação
-<p align="justify"> O sistema será desenvolvido na linguagem _Java_ , utilizando um kit de desenvolvimento _Android_. Além disso, o modelo arquitetural será o MVC (Model - View - Controller).
+####7.1 Requisitos do Sistema
+<p align="justify">O _software_ deve ser acessado de forma eficiente e estável por qualquer dispositivo móvel que possua o sistema operacional _Android_ e com a versão 4.4(_KitKat_) ou superior. Sem prejudicar  outros processos e funcionalidades do celular durante a execução do (NOME DO APLICATIVO).
 
-####7.2 Requisitos do Sistema
-<p align="justify"> O _software_ deve ser acessado por qualquer dispositivo móvel que possua o sistema operacional _Android_ e com a versão mínima  requisitada.
+####7.2 Requisito de _Design_
+<p align="justify">O sistema deverá possuir um _design_ gráfico agradável e intuitivo para que possa ser utilizado por qualquer usuário interessado, de modo que as interfaces sejam fluidas e de fácil compreensão, não comprometendo, dessa forma, a usabilidade da aplicação por diversos usuários distintos.	 
 
-####7.3 Requisito de _Design_
-<p align="justify"> O sistema deverá possuir um _design_ gráfico agradável e intuitivo para que possa ser utilizado por qualquer usuário interessado.	 
+####7.3 Requisito de Portabilidade 
+<p align="justify">O sistema será  responsivo, podendo ser apresentado de forma robusta e tolerante a falhas de portabilidade em diversos aparelhos _Android_.
 
-####7.4 Requisito de Portabilidade 
-<p align="justify"> O acesso ao sistema deverá ser disponibilizado através do aplicativo, disponível na plataforma _Android_. E será responsivo em qualquer dispositivo que rode a versão mínima necessária para a boa execução do sistema.
+####7.4 Requisito de Confiabilidade
+<p align="justify">As informações transmitidas pela aplicação serão concretas e totalmente confiáveis, visto que o (NOME DO APLICATIVO) tem um objetivo didático bastante acentuado. Assim, a própria cliente, que é a principal detentora do conhecimento sobre as informações transmitidas, garante a robustez destes, reforçando a confiança no uso tolerante a falhas informativas relacionadas a aplicação. 
 
-####7.5 Requisito de Confiabilidade
-<p align="justify"> O _software_ deve entregar ao usuário informações verdadeiras a cerca do elemento encontrado.
-
-####7.6 Requisito de Privacidade
-<p align="justify">  O sistema deve garantir a privacidade do usuário, como os dados de _login_ e senha, ou quaisquer outros dados que o usuário informar para o sistema.
- 
+####7.5 Requisito de Desempenho
+<p align="justify">O sistema deve obter as informações de um elemento da trilha em um tempo abaixo de cinco segundos, possibilitando ao usuário uma interação constante com o ambiente, ao mesmo tempo que conquista informações de modo eficiente e com a menor perda de tempo possível.
