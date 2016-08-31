@@ -5,6 +5,7 @@
 |22/08/2016 |  1.0   | Versão Inicial| Sabryna |
 |23/08/2016 |  1.1   | Comunicação interna e externa, ferramentas de comunicação | Sabryna |
 |24/08/2016| 1.2 | Revisão| Renata|
+|31/08| 1.3 | Comunicação interna | Sabryna
 
 -----
 
@@ -35,7 +36,7 @@ O plano de gerenciamento de comunicações assegura que as equipes de gerência 
 |![_Telegram_](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/Telegram.gif)|_Telegram_ - utilizado para comunicações rápidas entre os envolvidos|
 |![_Hangouts_](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/Hangouts.png)|_Hangouts_ - empregado para reuniões não presenciais|
 |![_Google Drive_](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/Drive.png)|_Google Drive_ - usado no compartilhamento e armazenamento de arquivos|
-|![_Slack_](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/slack.png)|_Slack_ - empregado para os envolvidos terem um acompanhamento geral do projeto e uma maior visibilidade através do relatos de atividades e integrações feitas com a ferramenta. Vale ressaltar que o _Slack_,por ser essencialmente ágil, só será utilizado a partir da segunda release|
+|![_Slack_](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/slack.png)|_Slack_ - empregado para os envolvidos terem um acompanhamento geral do projeto e uma maior visibilidade através do relatos de atividades e integrações feitas com a ferramenta. Vale ressaltar que o _Slack_, por ser essencialmente ágil, só será utilizado a partir da segunda release|
 |![_Git_](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/Git.png)| _GitHub_ - usado para produção dos artefatos |
 
 #### 3.2 Comunicação Interna
@@ -48,7 +49,7 @@ A comunicação interna refere-se a comunicação feita com os envolvidos direta
 |:--------:|:----------:|:--------:|:----------:|:----------:|
 | Reunião gerencial | GPP | Segunda-feira | 14:00-16:00 | Presencial |
 | Alinhamento dos grupos | GPP/MDS | Sábado | 14:00-18:00 | Presencial |
-| Reunião de MDS | MDS | Semanal | À definir | Presencial ou Hangouts |
+| Reunião de MDS | MDS | Semanal | Não tem um horário específico | Presencial ou Hangouts |
 
 #### 3.3 Comunicação Externa
 
