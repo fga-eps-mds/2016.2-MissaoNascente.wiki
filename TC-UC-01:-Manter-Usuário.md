@@ -10,7 +10,7 @@
 <p align = "justify"> O usuário poderá visualizar seus dados, editá-los  e excluir sua conta.
 
 #### 4. TC 01 - Dados Necessários
-<p align = "justify"> E-mail, nickname, senha.
+<p align = "justify"> *E-mail*, *nickname*, senha.
 
 ----
 
@@ -26,23 +26,71 @@
 <p align = "justify"> Usuário receberá uma mensagem de erro.
 
 #### 4. TC 02 - Dados Necessários
-<p align = "justify"> E-mail, nickname, senha.
+<p align = "justify"> *E-mail*, *nickname*, senha.
 
 ----
 
 ### TC 03 - Dados editados com sucesso
 
 #### 1. TC 03 - Descrição
-<p align = "justify">Testa se os dados do usuário foram alterados.
+<p align = "justify">Testa se os dados não foram alterados.
 
 #### 2. TC 03 - Pré-Condições
-<p align = "justify">Após logar-se e tentar editar o nickname, preencher a janela de forma válida.
+<p align = "justify">Após logar-se e tentar editar o *nickname*, preencher a janela de forma válida.
 
 #### 3. TC 03 - Pós-Condições
-<p align = "justify">O nickname do usuário deverá ter sido alterado.
+<p align = "justify">O *nickname* do usuário deverá ter sido alterado.
 
 #### 4. TC 03 - Dados Necessários
-<p align = "justify">Nickname.
+<p align = "justify">*Nickname*.
+
+----
+
+### TC 04 - Falha em editar dados
+
+#### 1. TC 04 - Descrição
+<p align = "justify">Testa se os dados não foram alterados.
+
+#### 2. TC 04 - Pré-Condições
+<p align = "justify">Após logar-se e tentar editar o *nickname*, preencher a janela de forma inválida ou *nickname* já presente no banco de dados.
+
+#### 3. TC 04 - Pós-Condições
+<p align = "justify">O sistema deve exibir um aviso informando ao usuário que a troca não foi realizada.
+
+#### 4. TC 04 - Dados Necessários
+<p align = "justify">*Nickname*.
+
+----
+
+### TC 05 - Conta excluída com sucesso
+
+#### 1. TC 05 - Descrição
+<p align = "justify">Testa se a conta do usuário foi deletada.
+
+#### 2. TC 05 - Pré-Condições
+<p align = "justify">Após logar-se e tentar excluir a conta, tocar o botão de confirmação.
+
+#### 3. TC 05 - Pós-Condições
+<p align = "justify">O sistema deve exibir um aviso informando ao usuário que a conta foi deletada, e redirecioná-lo para a tela inicial do aplicativo.
+
+#### 4. TC 05 - Dados Necessários
+<p align = "justify">Nenhum.
+
+----
+
+### TC 06 - Conta não excluída
+
+#### 1. TC 06 - Descrição
+<p align = "justify">Testa se a conta do usuário não pode ser deletada.
+
+#### 2. TC 06 - Pré-Condições
+<p align = "justify">Após logar-se e tentar excluir a conta, tocar o botão de excluir a conta, porém sem ter conexão com a internet.
+
+#### 3. TC 06 - Pós-Condições
+<p align = "justify">O sistema deve exibir um aviso informando que a conta não foi excluída, e que não existe conexão. Além disso, o sistema deve redirecionar o usuário para a tela inicial do aplicativo.
+
+#### 4. TC 06 - Dados Necessários
+<p align = "justify">Nenhum.
 
 
 [Voltar ao início](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Especificações-de-Casos-de-Teste)  
