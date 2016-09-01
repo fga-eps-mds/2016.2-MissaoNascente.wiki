@@ -51,8 +51,8 @@ Para analisar e determinar as competências necessárias de cada papel tomou-se 
   </tr>
   <tr>
     <td>Allan Jefrey Pereira Nobre</td>
-    <td rowspan="6">- Definir a visão do projeto; <br><br>- Especificar os requisitos e a arquitetura do _software_; <br><br>- Desenvolver e testar o projeto.<br></td>
-    <td rowspan="6">- Desenhar, documentar, implementar e verificar _software_ de qualidade para diversas finalidades e necessidades do cliente;<br><br>- Aprender novos modelos, técnicas e tecnologias à medida que estas surjam.<br><br></td>
+    <td rowspan="6">- Definir a visão do projeto; <br><br>- Especificar os requisitos e a arquitetura do <i>software</i>; <br><br>- Desenvolver e testar o projeto.<br></td>
+    <td rowspan="6">- Desenhar, documentar, implementar e verificar <i>software</i> de qualidade para diversas finalidades e necessidades do cliente;<br><br>- Aprender novos modelos, técnicas e tecnologias à medida que estas surjam.<br><br></td>
   </tr>
   <tr>
     <td>Igor Gabriel Marciano Evangelista</td>
