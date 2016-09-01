@@ -14,7 +14,7 @@
 
 -----
 ### Introdução
-<p align = "justify">Esse documento tem como objetivo expor formas para testar as funcionalidades oferecidas pelo (NOME DO APP), especificiando qual funcionalidade é manipulada, o que deve ser feito para realizar o teste e quais são os resultados esperados da aplicação.
+<p align = "justify">Esse documento tem como objetivo expor formas para testar as funcionalidades oferecidas pelo (NOME DO APP), especificando qual funcionalidade é manipulada, o que deve ser feito para realizar o teste e quais são os resultados esperados da aplicação.
 
 -----
 
