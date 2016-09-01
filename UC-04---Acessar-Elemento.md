@@ -10,9 +10,9 @@
 
   <p align = "justify">Este fluxo se inicia na tela do almanaque, onde o usuário pode tocar no elemento para acessá-lo. 
 
- 1.<p align = "justify">Na tela do almanaque, o usuário toca no elemento que deseja visualizar.
- 2.<p align = "justify">O usuário obtém as informações do elemento e data em que foi registrado.
- 3.<p align = "justify">O caso de uso é encerrado.
+ 1. <p align = "justify">Na tela do almanaque, o usuário toca no elemento que deseja visualizar.
+ 2. <p align = "justify">O usuário obtém as informações do elemento e data em que foi registrado.
+ 3. <p align = "justify">O caso de uso é encerrado.
 
 ###3. Condições Prévias
 
