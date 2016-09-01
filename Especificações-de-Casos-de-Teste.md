@@ -14,10 +14,14 @@
 
 ----
 
-  UC 01 - [Manter usuário](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC-UC-01:-Manter-Usuário)  
-  UC 02 - [Realizar Login](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC-UC-02:-Realizar-Login)  
-  UC 03 - [Acessar Almanaque](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC-UC-03:-Acessar-Almanaque)  
-  UC 04 - [Acessar Elemento](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC-UC-04:-Acessar-Elemento)  
+  UC 01 - [Manter usuário](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC-UC-01:-Manter-Usuário)
+<br>  
+  UC 02 - [Realizar Login](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC-UC-02:-Realizar-Login)
+<br>  
+  UC 03 - [Acessar Almanaque](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC-UC-03:-Acessar-Almanaque)
+<br>  
+  UC 04 - [Acessar Elemento](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC-UC-04:-Acessar-Elemento) 
+<br> 
   UC 05 - [Registrar Elemento](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC---UC-05:-Registrar-Elemento)  
 
 ----
