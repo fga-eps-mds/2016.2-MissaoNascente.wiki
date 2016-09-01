@@ -1,4 +1,4 @@
-### TC - UC 04: Acessar Elemento
+### TC - UC 04: Acessar informações do elemento com sucesso
 
 #### 1. TC 10 - Descrição
 <p align = "justify">Testa se as informações foram mostradas ao usuário corretamente.
