@@ -1,4 +1,4 @@
-### UC 01 - Manter Usuário
+### 1. Informações Principais
 ####1. Descrição
 ####2. Atores
 ###2. Fluxo de Eventos
