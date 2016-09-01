@@ -18,7 +18,7 @@
    + <p align = "justify">No passo **5** do fluxo principal, o sistema verifica se o *e-mail* e a senha são inválidos [RN01] ou não constam na base de dados. O sistema retorna ao passo **3** do fluxo principal.
 
 ###3. Regras de Negócio
-1. [RN01] - **Validação de informações**
+[RN01] - **Validação de informações**
 
 
 | Nome do Campo | Formato | Obrigatoriedade |
