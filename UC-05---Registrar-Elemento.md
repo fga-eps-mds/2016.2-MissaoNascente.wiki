@@ -25,11 +25,11 @@
  3. <p align = "justify">O usuário é redirecionado para o Menu Principal novamente.
  4. <p align = "justify">O caso de uso é encerrado.
 
-###4. Condições Prévias
+###3. Condições Prévias
  1. **Manter Usuário**
 <p align = "justify">Para poder registrar o elemento, o usuário deve ter realizado login no sistema.
 
-###5. Condições Posteriores
+###4. Condições Posteriores
 <p align = "justify">Após registrar o elemento, o usuário pode retornar ao Menu Principal novamente.
 
 [Voltar ao início](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Especificações-de-Casos-de-Uso)
