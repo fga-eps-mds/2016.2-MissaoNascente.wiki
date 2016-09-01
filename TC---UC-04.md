@@ -1,4 +1,4 @@
-## TC - UC 01: Acessar Elemento
+## TC - UC 04: Acessar Elemento
 
 [1. Descrição](#1-descrição)  
 
