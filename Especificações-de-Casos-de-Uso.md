@@ -13,7 +13,7 @@
 
 [UC 01 - Manter Usuário](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/UC-01---Manter-Usu%C3%A1rio)  
 [UC 02 - Realizar Login](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/UC-02---Realizar-Login)  
-[UC 03 - Acessar Almanaque](#uc-03---acessar-almanaque)  
+[UC 03 - Acessar Almanaque](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/UC-03---Acessar-Almanaque)  
 [UC 04 - Acessar Elemento](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/UC-04---Acessar-Elemento)  
 [UC 05 - Registrar Elemento](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/UC-05---Registrar-Elemento)  
 
