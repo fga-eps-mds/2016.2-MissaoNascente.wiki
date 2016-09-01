@@ -1,5 +1,3 @@
-# TC - UC 05: Registrar Elemento
-
 ## TC 11 - Registrar Elemento com sucesso
 
 ### 1. TC 11 - Descrição
