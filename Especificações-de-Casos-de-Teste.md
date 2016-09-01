@@ -12,5 +12,5 @@
   UC 02 - [Realizar Login](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC---UC-02)  
   UC 03 - [Acessar Almanaque](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC---UC-03)  
   UC 04 - [Acessar Elemento](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC---UC-04)  
-  UC 05 - [Registrar Elemento](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC---UC-05)  
+  UC 05 - [Registrar Elemento](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC---UC-05:-Registrar-Elemento)  
 
