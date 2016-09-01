@@ -11,7 +11,7 @@
 
 -----
 
-[UC 01 - Manter Usuário](#uc-01---manter-usuário)  
+[UC 01 - Manter Usuário](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/UC-01---Manter-Usu%C3%A1rio)  
 [UC 02 - Realizar Login](#uc-02---realizar-login)  
 [UC 03 - Acessar Almanaque](#uc-03---acessar-almanaque)  
 [UC 04 - Acessar Elemento](#uc-04---acessar-elemento)  
