@@ -11,6 +11,10 @@
 | 01/09/2016 |   0.7    |      Atualização      | Allan Jefrey, Igor Gabriel, Hugo Alves, João Paulo, Roger Lenke, Ronyell Henrique |
 
 -----
+### Introdução
+<p align = "justify">Esse documento possibilita a visão geral do sistema, de modo que os fluxos são apresentados de forma estruturada e delimitada, evidenciando os caminhos que o usuário pode tomar, assim, cada opção que o usuário possui é especificada e apresentada continuamente para o entendimento claro da via principal que aplicação deve realizar.
+ 
+-----
 
 [UC 01 - Manter Usuário](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/UC-01---Manter-Usu%C3%A1rio)
 <br>  
