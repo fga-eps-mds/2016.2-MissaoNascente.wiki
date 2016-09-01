@@ -12,7 +12,11 @@
 | 31/08/2016 | 0.6| Manter Usuário | Hugo Alves |
 | 31/08/2016 | 0.7| Acessar Almanaque | Igor Gabriel |
 
-----
+-----
+### Introdução
+<p align = "justify">Esse documento tem como objetivo expor formas para testar as funcionalidades oferecidas pelo (NOME DO APP), especificiando qual funcionalidade é manipulada, o que deve ser feito para realizar o teste e quais são os resultados esperados da aplicação.
+
+-----
 
   UC 01 - [Manter usuário](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC-UC-01:-Manter-Usuário)
 <br>  
