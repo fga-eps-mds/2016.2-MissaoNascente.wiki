@@ -1,27 +1,31 @@
-## TC - UC 05: Registrar Elemento
+# TC - UC 05: Registrar Elemento
 
-[1. Descrição](#1-descrição)  
+## TC 11 - Registrar Elemento com sucesso
 
-[2. Atores](#2-atores)  
+### 1. TC 11 - Descrição
+<p align = "justify">Testa se o elemento foi registrado com sucesso.
 
-[3. Pré-condições](#3-pré-condições)  
+### 2. TC 11 - Pré-Condições
+<p align = "justify"> Após logar-se, o usuário toca no botão de exploração para registrar um elemento e lê o QR Code.
 
-[4. Fluxos de Eventos](#4-fluxos-de-eventos)  
+### 3. TC 11 - Pós-Condições
+<p align = "justify"> O sistema deve informar ao usuário informações reduzidas sobre o elemento registrado, além de sua imagem vetorizada. Além disso, o elemento registrado deve ser passível de visualização no almanaque.
 
-[5. Regras de Negócio](#5-regras-de-negócios)  
-
-[6. Pós-Condições](#6-pós-condições)  
-
-
+### 4. TC 11 - Dados Necessários
+<p align = "justify"> Nenhum.
 
 ----
 
-### 1. Descrição
-### 2. Atores
-### 3. Pré-Condições
-### 4. Fluxos de Eventos 
-### 5. Regras de Negócios 
-### 6. Pós-Condições
+## TC 12 - Falha em registrar elemento
+
+### 1. TC 12 - Descrição
+<p align = "justify"> Testa se o elemento não foi registrado.
+### 2. TC 12 - Pré-Condições
+<p align = "justify">  Após logar-se, o usuário toca no botão de exploração para registrar um elemento e lê um QR Code que já foi registrado.
+### 3. TC 12 - Pós-Condições
+<p align = "justify"> O sistema informa ao usuário que o elemento já foi registrado.
+### 4. TC 12 - Dados Necessários
+<p align = "justify"> Nenhum.
 
 
 [Voltar ao início](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Especificações-de-Casos-de-Teste)  
