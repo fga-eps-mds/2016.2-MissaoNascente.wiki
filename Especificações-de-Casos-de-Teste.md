@@ -20,8 +20,8 @@
 <br>  
   UC 03 - [Acessar Almanaque](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC-UC-03:-Acessar-Almanaque)
 <br>  
-  UC 04 - [Acessar Elemento](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC-UC-04:-Acessar-Elemento) 
-<br> 
+  UC 04 - [Acessar Elemento](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC-UC-04:-Acessar-Elemento)
+<br> <br>
   UC 05 - [Registrar Elemento](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC---UC-05:-Registrar-Elemento)  
 
 ----
