@@ -1,1 +1,20 @@
-# Especificações de Casos de Teste
+### Histórico de Revisões
+
+
+
+|    Data    |  Versão  |          Descrição          |     Autor     |
+|:----------:|:--------:|:---------------------------:|:-------------:|
+| 31/08/2016 |   0.1    |      Início do Documento  |  Roger Lenke  |
+| 31/08/2016 | 0.2| Registrar Elemento | Roger Lenke |
+| 31/08/2016 | 0.3| Acessar Elemento | João Paulo Nunes Soares|
+| 31/08/2016 | 0.4| Realizar Login | Ronyell Henrique |
+| 31/08/2016 | 0.5| Manter Usuário | Allan Jefrey |
+
+----
+
+  UC 01 - [Manter usuário](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC-UC-01:-Manter-Usuário)  
+  UC 02 - [Realizar Login](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC-UC-02:-Realizar-Login)  
+  UC 03 - [Acessar Almanaque](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC---UC-03)  
+  UC 04 - [Acessar Elemento](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC-UC-04:-Acessar-Elemento)  
+  UC 05 - [Registrar Elemento](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC---UC-05:-Registrar-Elemento)  
+
