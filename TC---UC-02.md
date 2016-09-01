@@ -2,26 +2,20 @@
 
 [1. Descrição](#1-descrição)  
 
-[2. Atores](#2-atores)  
+[2. Pré-condições](#2-pré-condições)  
 
-[3. Pré-condições](#3-pré-condições)  
+[3. Pós-Condições](#3-pós-condições)  
 
-[4. Fluxos de Eventos](#4-fluxos-de-eventos)  
-
-[5. Regras de Negócio](#5-regras-de-negócios)  
-
-[6. Pós-Condições](#6-pós-condições)  
+[4. Dados Necessários](#4-dados-necessários)  
 
 
 
 ----
 
 ### 1. Descrição
-### 2. Atores
-### 3. Pré-Condições
-### 4. Fluxos de Eventos 
-### 5. Regras de Negócios 
-### 6. Pós-Condições
+### 2. Pré-Condições
+### 3. Pós-Condições
+### 4. Dados Necessários
 
 
 [Voltar ao início](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Especificações-de-Casos-de-Teste)  
