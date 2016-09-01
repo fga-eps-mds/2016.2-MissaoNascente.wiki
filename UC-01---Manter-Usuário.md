@@ -66,11 +66,11 @@ Usuário.
 
 ###4. Condições Prévias
   1. **Realizar _Login_**
-    - <p align = "justify">Caso o usuário queira atualizar, ver ou excluir seu perfil, é necessário que o usuário tenha realizado o cadastro no *software*.
+    <p align = "justify">Caso o usuário queira atualizar, ver ou excluir seu perfil, é necessário que o usuário tenha realizado o cadastro no *software*.
 
 ###5. Condições Posteriores
 1. **Redirecionar para o perfil de usuário**
-    - <p align = "justify">Ao final desse caso de uso, o usuário deverá ser redirecionado para a tela de configuração.
+    <p align = "justify">Ao final desse caso de uso, o usuário deverá ser redirecionado para a tela de configuração.
 
 
 [Voltar ao início](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Especificações-de-Casos-de-Uso)
