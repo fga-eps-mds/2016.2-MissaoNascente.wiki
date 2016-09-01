@@ -16,7 +16,7 @@
   <p align = "justify">Para poder visualizar o almanaque, o usuário deve ter realizado _login_ no sistema.
 
 ###4. Condições Posteriores
-<p align = "justify">Após acessar o almanaque, o usuário pode acessar um elemento registrado.
-<p align = "justify">Após acessar o almanaque, o usuário pode trocar a visualização para diferentes livros.
+* <p align = "justify">Após acessar o almanaque, o usuário pode acessar um elemento registrado.
+* <p align = "justify">Após acessar o almanaque, o usuário pode trocar a visualização para diferentes livros.
 
 [Voltar ao início](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Especificações-de-Casos-de-Uso)
