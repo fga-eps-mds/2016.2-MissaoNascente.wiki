@@ -17,7 +17,7 @@
 ###3. Condições Prévias
 
 ####1. **Realizar Login**
-   <p align = "justify">Para poder acessar o elemento, o usuário deve ter realizado login no sistema.
+   <p align = "justify">Para poder acessar o elemento, o usuário deve ter realizado _login_ no sistema.
 
 ####2. **Registrar Elemento**
    <p align = "justify">Para poder acessar o elemento, é necessário que o usuário tenha registrado um elemento.
