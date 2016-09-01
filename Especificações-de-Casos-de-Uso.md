@@ -12,7 +12,7 @@
 
 -----
 ### Introdução
-<p align = "justify">Esse documento possibilita a visão geral do sistema, de modo que os fluxos são apresentados de forma estruturada e delimitada, evidenciando os caminhos que o usuário pode tomar, assim, cada opção que o usuário possui é especificada e apresentada continuamente para o entendimento claro da via principal que aplicação deve realizar.
+<p align = "justify">Esse documento possibilita a visão geral do sistema, de modo que os fluxos são apresentados de forma estruturada e delimitada, evidenciando os caminhos que o usuário pode tomar. Assim, cada opção que o usuário possui é especificada e apresentada continuamente para o entendimento claro da via principal que aplicação deve realizar.
  
 -----
 
