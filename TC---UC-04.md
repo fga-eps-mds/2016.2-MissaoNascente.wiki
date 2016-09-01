@@ -1,7 +1,7 @@
 ### TC - UC 04: Acessar Elemento
 
 #### 1. TC 10 - Descrição
-<p align = "justify">Testa se as informações foram mostradas ao usuário corretamente
+<p align = "justify">Testa se as informações foram mostradas ao usuário corretamente.
 
 #### 2. TC 10 - Pré-Condições
 <p align = "justify"> Após acessar o almanaque, o usuário tocar em cima do elemento para acessar as informações.
