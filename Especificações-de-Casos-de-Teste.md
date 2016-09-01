@@ -9,6 +9,7 @@
 | 31/08/2016 | 0.3| Acessar Elemento | João Paulo Nunes Soares|
 | 31/08/2016 | 0.4| Realizar Login | Ronyell Henrique |
 | 31/08/2016 | 0.5| Manter Usuário | Allan Jefrey |
+| 31/08/2016 | 0.6| Manter Usuário | Hugo Alves |
 
 ----
 
