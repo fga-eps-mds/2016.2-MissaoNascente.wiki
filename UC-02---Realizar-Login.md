@@ -15,7 +15,7 @@
 
 ####3. Fluxo de Exceção
  1. [FE01] - Validação de _e-mail_ e senha
-   1. <p align = "justify">No passo **e** do fluxo principal, o sistema verifica se o *e-mail* e a senha são inválidos [RN01] ou não constam na base de dados. O sistema retorna ao passo **c** do fluxo principal.
+   1. <p align = "justify">No passo **5** do fluxo principal, o sistema verifica se o *e-mail* e a senha são inválidos [RN01] ou não constam na base de dados. O sistema retorna ao passo **3** do fluxo principal.
 
 ###3. Regras de Negócio
 1. [RN01] - **Validação de informações**
