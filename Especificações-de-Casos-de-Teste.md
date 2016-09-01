@@ -5,6 +5,7 @@
 |    Data    |  Versão  |          Descrição          |     Autor     |
 |:----------:|:--------:|:---------------------------:|:-------------:|
 | 31/08/2016 |   0.1    |      Início do Documento  |  Roger Lenke  |
+| 31/08/2016 | 0.2| Registrar Elemento | Roger Lenke |
 
 ----
 
