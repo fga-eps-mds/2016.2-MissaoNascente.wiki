@@ -2,7 +2,7 @@
 ####1. Descrição
 <p align = "justify">Este caso de uso é destinado ao usuário que deseja acessar seu almanaque, que irá conter todos os seus elementos que foram registrados durante a exploração na trilha.
 ####2. Atores
-<p align = "justify">Usuário.
+<p align = "justify">Explorador.
 ###2. Fluxo de Eventos
 ####1. Fluxo Principal
 <p align = "justify">Este fluxo se inicia no Menu Principal do jogo, onde o usuário toca o botão para acessar o almanaque.
