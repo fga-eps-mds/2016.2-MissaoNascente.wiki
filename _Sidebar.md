@@ -21,3 +21,4 @@
 2. [Documento de Arquitetura](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Documento-de-Arquitetura)
 3. [Especificações de Casos de Uso](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Especifica%C3%A7%C3%B5es-de-Casos-de-Uso)
 4. [Especificações de Casos de Teste](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Especifica%C3%A7%C3%B5es-de-Casos-de-Teste)
+5. [Especificação Suplementar](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Especificação-Suplementar)
