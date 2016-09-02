@@ -3,7 +3,7 @@
 <p align = "justify">Este caso de uso permite ao usuário ler o _QR Code_ do elemento com a câmera do celular e receber as informações correspondentes ao processamento do registro.
 
 ####2. Atores
-<p align = "justify">Usuário.
+<p align = "justify">Explorador.
 
 ###2. Fluxo de Eventos
 ####1. Fluxo Principal
