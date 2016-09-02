@@ -49,7 +49,7 @@ _DAO_, ou _Data Access Object_, é o padrão que será utilizado para a execuç�
 <br>
 ### 4. Visão de Casos de Uso
 ####4.1 Atores
-Usuário: Este ator tem o poder de realizar a maior parte dos casos de uso do aplicativo, podendo registrar os elementos da Trilha da Nascente do Córrego Cabeça de Veado, fotografar momentos interessantes, realizar o Modo Aventura entre outras funções.
+Explorador: Referente aos visitantes do JBB que exploram a área e realizam a Trilha da Nascente do Córrego Cabeça de Veado. Este ator tem o poder de realizar a maior parte dos casos de uso do aplicativo, podendo registrar os elementos da trilha, fotografar momentos interessantes, realizar o Modo Aventura entre outras funções.
 ####4.2 Diagrama de casos de uso
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/UseCase.jpg)
 
