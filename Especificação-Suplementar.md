@@ -8,6 +8,7 @@
 | 01/09/2016 |   0.4    |    Adicionando Restrições de Design  |  Allan Jefrey |
 | 01/09/2016 |   0.5    |   Adicionando Interfaces  |  Hugo Alves |
 | 01/09/2016 | 0.6 | Adicionando Requisitos de Licenciamento | Roger Lenke |
+| 01/09/2016 | 0.7 | Adicionando Introdução | Igor Gabriel |
 
 ----
 [1. Introdução](#1-introdução)  
@@ -21,6 +22,26 @@
 --------
 
 ### 1. Introdução
+####1.1. Finalidade
+<p align ="justify">A finalidade deste documento é listar os requisitos do (NOME DO APP) que não estão explicitamente expostos no Documento de Arquitetura ou no Documento de Especificação de Casos de Uso.
+
+####1.2. Escopo
+
+<p align ="justify">Os requisitos não funcionais aqui descritos são referentes ao (NOME DO APP), no qual tem como objetivo aumentar a interação dos visitantes da Trilha da Nascente do Córrego Cabeça de Veado com o ambiente ao seu redor, promovendo a transmissão de conhecimento sobre o cerrado e competição saudável entre os usuários.
+
+####1.3. Definições, Acrônimos e Abreviações
+ * <p align ="justify">**Almanaque**: Palavra utilizada para se referir a coleção de elementos registrados pelo usuário.
+ * <p align ="justify">**JBB**: Sigla para Jardim Botânico de Brasília.
+ * <p align ="justify">**Elemento**: Localizações, plantas, rios, animais, objetos específicos, entre outros.
+ * <p align ="justify">**_QR Code_**: É uma imagem em forma de código que significa _Quick Response Code_. 
+ * <p align ="justify">**Explorador**: Visitante do Jardim Botânico de Brasília que irá visitar a Trilha da Nascente do Córrego Cabeça de Veado.
+
+####1.4. Referências
+* <p align ="justify">Documento de visão
+* <p align ="justify">Especificação de casos de uso
+
+####1.5 Visão Geral
+<p align ="justify">O documento de Especificação Suplementar está dividido da seguinte maneira: em cada secção são apresentados os aspectos de usabilidade, confiabilidade e suportabilidade, assim como os requisitos relacionados à cada um e sua descrição.
 
 <br>
 ### 2. Usabilidade
