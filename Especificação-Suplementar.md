@@ -7,6 +7,7 @@
 | 01/09/2016 |   0.3    |    Adicionando Suportabilidade  |  Ronyell Henrique |
 | 01/09/2016 |   0.4    |    Adicionando Restrições de Design  |  Allan Jefrey |
 | 01/09/2016 |   0.5    |   Adicionando Interfaces  |  Hugo Alves |
+| 01/09/2016 | 0.6 | Adicionando Requisitos de Licenciamento | Roger Lenke |
 
 ----
 [1. Introdução](#1-introdução)  
@@ -78,3 +79,4 @@
 
 <br>
 ### 6. Requisitos de Licenciamento
+<p align = "justify">A funcionalidade do (NOME DO APP) é garantida apenas para os exploradores, sendo a exploração reduzida a área do Jardim Botânico de Brasília. O uso deste para outros fins não é assegurado pelos desenvolvedores.
