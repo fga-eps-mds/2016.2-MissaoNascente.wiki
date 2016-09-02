@@ -2,7 +2,7 @@
 ####1. Descrição
 <p align = "justify">Este caso de uso é destinado aos usuários que desejam usufruir das funcionalidades do (NOME DO APP). Para tal, estes terão que acessar o aplicativo com a conta que registraram, fornecendo _e-mail_ e senha.
 ####2. Atores
-<p align = "justify">Usuário.
+<p align = "justify">Explorador.
 ###2. Fluxo de Eventos
 ####1. Fluxo Principal
 <p align = "justify">Este fluxo é iniciado no momento em que o usuário abre o aplicativo. 
