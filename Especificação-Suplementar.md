@@ -6,6 +6,7 @@
 | 01/09/2016 |   0.2    |    Adicionando Usabilidade  |  João Paulo Nunes Soares|
 | 01/09/2016 |   0.3    |    Adicionando Suportabilidade  |  Ronyell Henrique |
 | 01/09/2016 |   0.4    |    Adicionando Restrições de Design  |  Allan Jefrey |
+| 01/09/2016 |   0.5    |   Adicionando Interfaces  |  Hugo Alves |
 
 ----
 [1. Introdução](#1-introdução)  
@@ -57,6 +58,23 @@
 
 <br>
 ### 5. Interfaces
+
+#### 5.1 Interfaces do usuário
+* Tela de registro
+* Tela de configurações
+* Tela de *login*
+* Menu Principal
+* Tela do Almanaque
+* Tela do Elemeno
+* Tela de leitura de *QR Code*
+
+#### 5.2 Interfaces de *hardware*
+* Smartphone
+* Tablet
+
+#### 5.3 Interfaces de *software*
+* Sistema *Android* 4.4(*Kit-Kat*) ou superior
+* *Android Studio*
 
 <br>
 ### 6. Requisitos de Licenciamento
