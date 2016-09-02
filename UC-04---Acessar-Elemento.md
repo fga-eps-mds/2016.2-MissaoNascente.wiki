@@ -3,7 +3,7 @@
  <p align = "justify">O acesso ao elemento está relacionado à  visualização das informações detalhadas do elemento.
 
 ####2. Atores
-  <p align = "justify">Usuário.
+  <p align = "justify">Explorador.
 
 ###2. Fluxo de Eventos
 ####1. Fluxo Principal
