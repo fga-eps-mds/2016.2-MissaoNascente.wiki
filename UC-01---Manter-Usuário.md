@@ -2,7 +2,7 @@
 ####1. Descrição
 Este caso de uso é destinado ao usuário que quer usufruir da aplicação. Ele o permite criar, excluir e/ou editar o próprio perfil.
 ####2. Atores
-Usuário.
+Explorador.
 ###2. Fluxo de Eventos
 ####1. Fluxo Principal
 
