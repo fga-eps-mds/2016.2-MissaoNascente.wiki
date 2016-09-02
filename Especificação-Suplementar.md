@@ -2,22 +2,25 @@
 
 |    Data    |  Versão  |          Descrição          |     Autor     |
 |:----------:|:--------:|:---------------------------:|:-------------:|
-| 20/08/2016 |   0.1    |      Início do documento    |  Roger Lenke  |
-| 20/08/2016 |   0.2    |    Adicionando Usabilidade  |  João Paulo Nunes Soares|
+| 01/09/2016 |   0.1    |      Início do documento    |  Roger Lenke  |
+| 01/09/2016 |   0.2    |    Adicionando Usabilidade  |  João Paulo Nunes Soares|
+| 01/09/2016 |   0.3    |    Adicionando Suportabilidade  |  Ronyell Henrique |
+| 01/09/2016 |   0.4    |    Adicionando Restrições de Design  |  Allan Jefrey |
 
 ----
 [1. Introdução](#1-introdução)  
-[2. Funcionalidade](#2-funcionalidade)  
-[3. Usabilidade](#3-usabilidade)  
-[4. Confiabilidade](#4-confiabilidade)  
-[5. Desempenho](#5-desempenho)  
-[6. Suportabilidade](#6-suportabilidade)  
-[7. Restrições de Design](#7-restrições-de-design)  
-[8. Interfaces](#8-interfaces)  
+[2. Usabilidade](#2-usabilidade)  
+[3. Suportabilidade](#3-suportabilidade)  
+[4. Restrições de Design](#4-restrições-de-design)  
+[5. Interfaces](#5-interfaces)  
+[6. Requisitos de Licenciamento](#6-funcionalidade)  
+
 
 --------
 
 ### 1. Introdução
+
+<br>
 ### 2. Usabilidade
 
 ####2.1 Mensagens de Erro
@@ -28,6 +31,7 @@
 
 <p align = "justify"> O aplicativo será intuitivo o suficiente para que possa ser utilizado sem nenhum tipo de treinamento especial. A interatividade da aplicação permite uma integração entre o tecnológico - celular - e o natural - elementos da trilha, de modo que o usuário possa usufruir e transitar facilmente entre esses dois extremos.  
 
+<br>
 ### 3. Suportabilidade
 #### 3.1 Suportabilidade para _Android_
 
@@ -37,6 +41,22 @@
 
 <p align = "justify">A aplicação terá boa parte de suas funcionalidades disponível de forma _offline_,  pelo fato das más condições de conectividade com a _internet_ na região do JBB. Isto possibilita ao explorador uma experiência sem preocupações com a conexão. A conexão com a rede será necessária apenas para criação da conta, realização de _login_ e atualização do perfil do usuário.
 
+<br>
 ### 4. Restrições de Design
+#### 4.1 Compatibilidade
+
+<p align = "justify">O _design_ do aplicativo deve ser feito de forma que seja compatível com o sistema operacional mínimo definido no documento de arquitetura.
+
+#### 4.2. Aparência Geral
+
+<p align = "justify">A aplicação deve possuir um _design_ sucinto e agradável, de modo que o explorador possa aproveitar tanto a rapidez das trocas de interface, como as experiências do ambiente que o cerca.
+
+#### 4.3. Economia de Recursos
+
+<p align = "justify">É de extrema importância que o _software_ tenha um _design_ que permita a utilização otimizada da bateria do dispositivo, devido, principalmente, ao tamanho e duração da trilha a ser percorrida, que é onde o aplicativo tem maior participação. Da mesma forma, o _design_ deve ser feito de modo que ocupe o menor espaço possível para melhor aproveitamento em outras funções da aplicação.
+
+<br>
 ### 5. Interfaces
+
+<br>
 ### 6. Requisitos de Licenciamento
