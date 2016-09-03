@@ -66,12 +66,12 @@ Ambos repositórios possuirão duas _branches_ principais: a _master_ e a _devel
 No repositório de desenvolvimento, as _branches_ serão criadas e nomeadas de acordo com os casos de uso (na metodologia tradicional) ou com as _issues_ (na metodologia ágil). Os padrões dos nomes dessas _branches_ estão descritas abaixo:
 
 O nome da _branch_, <b>na metodologia tradicional</b>, deve seguir o seguinte padrão:  
-UC < número do caso de uso conforme foram priorizados > - < Descrição breve composta pelo nome do caso de uso sempre iniciado com letra maiúscula >.   
-<b>Exemplo </b>: "UC 01 - Manter usuário".    
+UC< número do caso de uso conforme foram priorizados >-< Descrição breve composta pelo nome do caso de uso sempre iniciado com letra maiúscula e em inglês >.   
+<b>Exemplo </b>: "UC01-MaintainUser".    
  
 O nome da _branch_, <b> na metodologia ágil</b>, deve seguir o seguinte padrão:   
-Issue < número da história de usuário conforme foram priorizadas > - < Descrição breve composta pelo trecho da história de usuário que está entre "desejo" e "para" sempre iniciado com letra maiúscula >.   
-<b>Exemplo</b>: "Issue 01 - Iniciar aventura".  
+US< número da história de usuário conforme foram priorizadas >-< Descrição breve composta pelo trecho da história de usuário que está entre "desejo" e "para" sempre iniciado com letra maiúscula e em inglês >.   
+<b>Exemplo</b>: "US01-StartAdventure".  
 
 ##### 3.2.3 Uso das _issues_ na metodologia ágil
 
