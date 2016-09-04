@@ -4,7 +4,7 @@
 <p align = "justify">Testa se o cadastro do usuário foi realizado.
 
 #### 2. TC 01 - Pré-Condições
-<p align = "justify"> Preencher todos os campos de forma válida.
+<p align = "justify"> Preencher todos os campos de forma válida e ter conexão com a _internet_.
 
 #### 3. TC 01 - Pós-Condições
 <p align = "justify"> O usuário poderá visualizar seus dados, editá-los  e excluir sua conta.
@@ -20,7 +20,7 @@
 <p align = "justify">Testa se o cadastro não foi realizado com sucesso.
 
 #### 2. TC 02 - Pré-Condições
-<p align = "justify">Não preenchimento dos campos de forma válida, ou preencher os campos com dados de um usuário já cadastrado.
+<p align = "justify">Não preenchimento dos campos de forma válida, ou preencher os campos com dados de um usuário já cadastrado, ou falha na conexão com a _internet_.
 
 #### 3. TC 02 - Pós-Condições
 <p align = "justify"> Usuário receberá uma mensagem de erro.
@@ -33,10 +33,10 @@
 ### TC 03 - Dados editados com sucesso
 
 #### 1. TC 03 - Descrição
-<p align = "justify">Testa se os dados não foram alterados.
+<p align = "justify">Testa se os dados foram alterados com sucesso.
 
 #### 2. TC 03 - Pré-Condições
-<p align = "justify">Após logar-se e tentar editar o *nickname*, preencher a janela de forma válida.
+<p align = "justify">Após logar-se e tentar editar o *nickname*, preencher a janela de forma válida e ter conexão com a _internet_.
 
 #### 3. TC 03 - Pós-Condições
 <p align = "justify">O *nickname* do usuário deverá ter sido alterado.
@@ -52,7 +52,7 @@
 <p align = "justify">Testa se os dados não foram alterados.
 
 #### 2. TC 04 - Pré-Condições
-<p align = "justify">Após logar-se e tentar editar o *nickname*, preencher a janela de forma inválida ou *nickname* já presente no banco de dados.
+<p align = "justify">Após logar-se e tentar editar o *nickname*, preencher a janela de forma inválida ou *nickname* já presente no banco de dados ou falha na conexão com a _internet_.
 
 #### 3. TC 04 - Pós-Condições
 <p align = "justify">O sistema deve exibir um aviso informando ao usuário que a troca não foi realizada.
@@ -68,7 +68,7 @@
 <p align = "justify">Testa se a conta do usuário foi deletada.
 
 #### 2. TC 05 - Pré-Condições
-<p align = "justify">Após logar-se e tentar excluir a conta, tocar o botão de confirmação.
+<p align = "justify">Após logar-se e tentar excluir a conta, tocar o botão de confirmação e ter conexão com a _internet_.
 
 #### 3. TC 05 - Pós-Condições
 <p align = "justify">O sistema deve exibir um aviso informando ao usuário que a conta foi deletada, e redirecioná-lo para a tela inicial do aplicativo.
@@ -84,7 +84,7 @@
 <p align = "justify">Testa se a conta do usuário não pode ser deletada.
 
 #### 2. TC 06 - Pré-Condições
-<p align = "justify">Após logar-se e tentar excluir a conta, tocar o botão de excluir a conta, porém sem ter conexão com a internet.
+<p align = "justify">Após logar-se e tentar excluir a conta, tocar o botão de excluir a conta, porém sem ter conexão com a _internet_.
 
 #### 3. TC 06 - Pós-Condições
 <p align = "justify">O sistema deve exibir um aviso informando que a conta não foi excluída, e que não existe conexão. Além disso, o sistema deve redirecionar o usuário para a tela inicial do aplicativo.
