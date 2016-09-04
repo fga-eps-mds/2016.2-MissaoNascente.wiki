@@ -11,6 +11,7 @@
 | 31/08/2016 | 0.5| Manter Usuário | Allan Jefrey |
 | 31/08/2016 | 0.6| Manter Usuário | Hugo Alves |
 | 31/08/2016 | 0.7| Acessar Almanaque | Igor Gabriel |
+| 04/09/2016 | 0.8| Remoção de Registrar Elemento | Roger Lenke |
 
 -----
 ### Introdução
@@ -25,7 +26,6 @@
   UC 03 - [Acessar Almanaque](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC-UC-03:-Acessar-Almanaque)
 <br>  
   UC 04 - [Acessar Elemento](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC-UC-04:-Acessar-Elemento)
-<br> <br>
-  UC 05 - [Registrar Elemento](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/TC---UC-05:-Registrar-Elemento)  
+<br> 
 
 ----
