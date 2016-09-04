@@ -68,7 +68,7 @@
 <p align = "justify">Testa se a conta do usuário foi deletada.
 
 #### 2. TC 05 - Pré-Condições
-<p align = "justify">Após logar-se e tentar excluir a conta, tocar o botão de confirmação e ter conexão com a _internet_.
+<p align = "justify">Após logar-se e tentar excluir a conta, preencher o campo de confirmação de senha e ter conexão com a _internet_.
 
 #### 3. TC 05 - Pós-Condições
 <p align = "justify">O sistema deve exibir um aviso informando ao usuário que a conta foi deletada, e redirecioná-lo para a tela inicial do aplicativo.
@@ -84,10 +84,10 @@
 <p align = "justify">Testa se a conta do usuário não pode ser deletada.
 
 #### 2. TC 06 - Pré-Condições
-<p align = "justify">Após logar-se e tentar excluir a conta, tocar o botão de excluir a conta, porém sem ter conexão com a _internet_.
+<p align = "justify">Após logar-se e tentar excluir a conta, preencher o campo senha de maneira inválida ou não possuir conexão com a _internet_.
 
 #### 3. TC 06 - Pós-Condições
-<p align = "justify">O sistema deve exibir um aviso informando que a conta não foi excluída, e que não existe conexão. Além disso, o sistema deve redirecionar o usuário para a tela inicial do aplicativo.
+<p align = "justify">O sistema deve exibir um aviso informando que a conta não foi excluída, e que não existe conexão ou que a senha foi digitada incorretamente. Além disso, o sistema deve redirecionar o usuário para a tela inicial do aplicativo.
 
 #### 4. TC 06 - Dados Necessários
 <p align = "justify">Nenhum.
