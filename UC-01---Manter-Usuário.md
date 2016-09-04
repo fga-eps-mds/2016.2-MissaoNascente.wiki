@@ -29,8 +29,10 @@ Explorador.
 
  1. <p align = "justify">O Usuário toca o botão de configurações que o redirecionará para a tela de configurações.
  2. <p align = "justify">O Usuário toca no botão de excluir conta.
- 3. <p align = "justify">Uma tela de confirmação é aberta.
- 4. <p align = "justify">O usuário retorna a tela de escolha entre _Login_ e Cadastro.
+ 3. <p align = "justify">Uma tela exigindo confirmação da senha aparece.
+ 4. <p align = "justify">O usuário digita a senha.
+ 5. <p align = "justify">O sistema valida a senha digitada [RN01][FE04]
+ 6. <p align = "justify">O usuário retorna a tela de escolha entre _Login_ e Cadastro.
 
 <p align = "justify">[FA03] - Editar dados
 
@@ -38,7 +40,7 @@ Explorador.
  2. <p align = "justify">Na tela de configurações o usuário toca o botão de editar _nickname_.
  3. <p align = "justify">O sistema abre uma caixa de texto.
  4. <p align = "justify">O usuário escreve um novo _nickname_.
- 5. <p align = "justify">O sistema valida o _nickname_.[RN01][FE04]
+ 5. <p align = "justify">O sistema valida o _nickname_.[RN01][FE05]
 
 ####3. Fluxo de Exceção
 <p align = "justify">[FE01] - Validação de *e-mail*.
@@ -50,8 +52,11 @@ Explorador.
 <p align = "justify">[FE03] - Validação de *nickname*.
 * <p align = "justify">No passo 5 do fluxo principal, o usuário preenche o campo de *nickname* de maneira inválida. O sistema retorna ao passo 3.
 
-<p align = "justify">[FE04] - Validação de *nickname*.
-* <p align = "justify">No passo 5 do fluxo alternativo 03, o usuário preenche o campo de *nickname* de maneira inválida ou que conste no banco de dados. O sistema retorna ao passo 3 do fluxo alternativo 03.
+<p align = "justify">[FE04] - Validação de senha.
+* <p align = "justify">No passo 5 do fluxo alternativo **Excluir Conta**, o usuário preenche o campo de senha de maneira inválida. O sistema retorna ao passo 3 do mesmo fluxo.
+
+<p align = "justify">[FE05] - Validação de *nickname*.
+* <p align = "justify">No passo 5 do fluxo alternativo 03, o usuário preenche o campo de *nickname* de maneira inválida ou que conste no banco de dados. O sistema retorna ao passo 3 do fluxo alternativo 3.
 
 ###3. Regras de Negócio
  1. [RN01] - **Dados Cadastrais**
