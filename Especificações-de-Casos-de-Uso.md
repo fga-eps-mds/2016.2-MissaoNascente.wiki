@@ -9,6 +9,7 @@
 | 28/08/2016 |   0.5    |      Manter Usuário      |  Ronyell Henrique  |
 | 28/08/2016 |   0.6    |      Manter Usuário      | Hugo Alves  |
 | 01/09/2016 |   0.7    |      Atualização      | Allan Jefrey, Igor Gabriel, Hugo Alves, João Paulo, Roger Lenke, Ronyell Henrique |
+| 04/09/2016 | 0.8 | Remoção de Registrar Elemento | Roger Lenke |
 
 -----
 ### Introdução
@@ -24,6 +25,5 @@
 <br>
 [UC 04 - Acessar Elemento](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/UC-04---Acessar-Elemento)  
 <br>
-[UC 05 - Registrar Elemento](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/UC-05---Registrar-Elemento)  
 
 -----
