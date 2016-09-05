@@ -7,7 +7,7 @@
 | 23/08/2016 | 0.3 | Justificativa do Projeto e Riscos | João Vitor Araujo |
 | 24/08/2016 | 0.4 | Objetivo do Projeto e Resumo do Orçamento | João Vitor Araujo |
 | 26/08/2016 | 0.5 | Requisitos de alto nível | Sabryna Sousa |
-| 24/08/2016 | 0.6 | Atualizando Resumo do Orçamento e Justificativa do Projeto | João Vitor Araujo |
+| 28/08/2016 | 0.6 | Atualizando Resumo do Orçamento e Justificativa do Projeto | João Vitor Araujo |
 
 -----
 
@@ -69,7 +69,7 @@ O cronograma do projeto coincide com o da disciplina de Gerência de Projetos e 
 
 Os custos do projeto envolvem o custo da equipe de desenvolvimento, o custo da equipe de gerência, o custo da consultoria dos _coaches_ e o custo dos equipamentos utilizados. O projeto se estenderá ao longo de **15 semanas**, sendo **7 semanas** para a primeira _release_, executada utilizando o Processo Unificado e **8 semanas** para a segunda _release_, executada utilizando métodos ágeis (aproximadamente 3 meses e meio).
 
-De acordo com o [relatório de gestão da UnB de 2015](#13-referências-bibliográficas), o custo, por hora, de um aluno da UnB graduando em Engenharia de Software é de **R$ 15,30**. Esse valor foi obtido a partir do custo por ano de um aluno de Engenharia do Campus UnB Gama (R$ 11.020,00) dividido pelo tempo médio gasto por aluno, tendo em vista o número médio de créditos por ano (48 créditos x 15 horas por crédito). O trabalho semanal estimado em horas na primeira _release_ é de 15 horas por integrante da equipe de desenvolvimento e 12 horas por integrante da equipe de gerência, na segunda _release_ é de 10 horas por integrante da equipe de desenvolvimento e de gerência, em ambos os períodos de desenvolvimento, o trabalho semanal estimado é de 2 horas por _coach_ (tempo semanal estimado de uma monitoria da UnB).
+De acordo com o [relatório de gestão da UnB de 2015](#13-referências-bibliográficas), o custo, por hora, de um aluno da UnB graduando em Engenharia de Software é de **R$ 15,30**. Esse valor foi obtido a partir do custo por ano de um aluno de Engenharia do Campus UnB Gama (R$ 11.020,00) dividido pelo tempo médio gasto por aluno, tendo em vista o número médio de créditos por ano (48 créditos x 15 horas por crédito). O trabalho semanal estimado em horas na primeira _release_ é de 15 horas por integrante da equipe de desenvolvimento e 12 horas por integrante da equipe de gerência, na segunda _release_ é de 10 horas por integrante da equipe de desenvolvimento e de gerência. Em ambos os períodos de desenvolvimento, o trabalho semanal estimado é de 2 horas por _coach_ (tempo semanal estimado de uma monitoria da UnB).
 
 O custo dos equipamentos foi estimado em R$ 2.000,00 para cada computador pessoal da equipe capaz de executar as ferramentas de desenvolvimento - estas, gratuitas.
 
@@ -77,11 +77,13 @@ Assim sendo, os custos totais são apresentados na tabela abaixo.
 
 | Recursos | Preço Unitário | Quantidade | Preço Total |
 | --------------- | ----------------------- | ------------------ | ------------------- |
-| Integrante da Equipe de Desenvolvimento | R$ 229,50 / semana | 6 por 14 semanas | R$ 19.278,00 |  
-| Integrante da Equipe de Gerência | R$ 229,50 / semana | 4 por 14 semanas | R$ 12.568,00 |
-| _Coach_ | R$ 30,60 / semana | 2 por 14 semanas | R$ 856,80 |
+| Integrante da Equipe de Desenvolvimento no Processo Unificado | R$ 229,50 / semana | 6 por 7 semanas | R$ 9.639,00 |
+| Integrante da Equipe de Desenvolvimento no Método Ágil | R$ 153,00 / semana | 6 por 8 semanas | R$ 7.344,00 |  
+| Integrante da Equipe de Gerência no Processo Unificado | R$ 183,60 / semana | 4 por 7 semanas | R$ 5.140,80 |
+| Integrante da Equipe de Gerência no Método Ágil | R$ 153,00 / semana | 4 por 8 semanas | R$ 7.344,00 |
+| _Coach_ | R$ 30,60 / semana | 2 por 15 semanas | R$ 856,80 |
 | _Notebook_ com ferramentas de desenvolvimento | R$ 2.000,00 | 10 | R$ 20.000,00 |  
-| **Custo Total Estimado** | - | - | **R$ 52.702,80** |
+| **Custo Total Estimado** | - | - | **R$ 50.054,60** |
 
 ### 9. Lista das partes interessadas
 
