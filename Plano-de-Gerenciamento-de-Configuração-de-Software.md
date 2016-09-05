@@ -6,6 +6,7 @@
 |25/08/2016| 0.2 | Introdução | Renata Soares|
 |26/08/2016| 0.3 | Gerenciamento da Configuração de _Software_ e descrição/práticas das ferramentas _Git_/_Github_| Renata Soares|
 |29/08/2016| 0.4 | _Jenkins_, _deployment_, adição de imagem| Renata Soares|
+|05/09/2016| 0.5 | Revisão do Escopo| Renata Soares|
 
 -----
 
@@ -31,7 +32,7 @@ Este plano de gerência especificará todas as práticas e ferramentas que serã
 
 #### 1.2 Escopo
 
-A proposta do plano de gerência de configuração de _software_ consiste em realizar uma integração contínua e o _deployment_ do projeto. 
+O plano possui descrições sobre todas as práticas que serão usadas no gerenciamento de configuração de _software_ e quais políticas e ferramentas serão necessárias. 
 
 #### 1.3 Visão geral
 
