@@ -4,6 +4,7 @@
 |:----:|:------:|:---------:|:-----:|
 | 01/09/2016 | 0.1 | Estrutura de Tópicos | João Vitor Araujo |
 | 02/09/2016 | 0.2 | Iniciando Processos de Gerenciamento de Custo | João Vitor Araujo |
+| 06/09/2016 | 0.3 | Finalizando Processos de Gerenciamento de Custo | João Vitor Araujo |
 
 -----
 
@@ -27,9 +28,23 @@ Segundo o [PMBOK](#7-referências-bibliográficas), o gerenciamento de custo de 
 
 ### 2.1. Estimar Custos
 
+Os custos serão estimados tendo como base a escopo do projeto, o cronograma e o Plano de Recursos Humanos. Para a estimativa, serão utilizadas a opinião especializada (estimativa baseada na opinião de envolvidos em projetos afins), a estimativa análoga (baseada nos custos de projetos semelhantes anteriores) e a estimativa de três pontos.
+
+A opinião especializada será obtida de gestores e desenvolvedores com experiência em desenvolvimento Android. Nessa estimativa, a consultoria dos _coaches_ será utilizada. A estimativa análoga será obtida por meio da análise de custo de projetos que contenham as seguintes características: desenvolvimento Android, utilização correta do padrão MVC e ser um projeto das disciplinas de Gestão de Portfólio e Projeto / Métodos de Desenvolvimento de _Software_ da Faculdade UnB Gama. A estimativa de três pontos utilizará as estimativas levantadas nas duas outras técnicas para definir valores de custo prováveis, otimistas e pessimistas para cada atividade. O valor do custo estimado será dado pela seguinte fórmula:
+
+  ![equacao-estimativa-tres-pontos](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/equacao-estimativa-tres-pontos.png)
+
+As estimativas de custo serão apresentadas em um documento que define as estimativas de custos da atividades.
+
 ### 2.2. Determinar Orçamento
 
+O orçamento do projeto será determinado tendo como base a EAP, as estimativas de custo e os recursos necessários ao projeto. Para determinar o orçamento, será utilizada a opnião especializada, sob a ótica da experiência geral da equipe em relação ao desenvolvimento, bem como os recursos mínimos para garantir um fluxo de trabalho constante. Tal atividade terá como saída um documento contendo a linha de base de desempenho dos custos.
+
 ### 2.3. Controlar Custos
+
+O controle de custos terá como base o plano de gerenciamento de custos e informações coletadas acerca do desempenho do trabalho dos envolvidos no projeto. Esse controle será feito por meio do gerenciamento do valor agregado.
+
+As principais dimensões analisadas serão o valor planejado (VP), estimado pela gerência do projeto, o valor agregado (VA), que representa o valor do trabalho terminado e o custo real (CR), que expressa o quanto foi efetivamente gasto na execução do trabalho. Com tais valores obtidos, serão calculados e gerenciados a variação de prazos - VPR, definida pela diferença entre o valor agregado e o valor planejado - e a variação de custos - VC, definida pela diferença entre o valor agregado e o custo real. Essas taxas de variação serão convertidas em índices de desempenho de prazos e custos, detalhados posteriormente.
 
 ## 3. Unidades de Medida e Precisão
 

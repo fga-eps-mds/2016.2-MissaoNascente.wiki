@@ -33,11 +33,11 @@ Este documento entabula e delimita o projeto do Jardim Botânico Mobile, propici
 
 ### 2. Descrição do projeto
 
-O (NOME DO APLICATIVO) é um projeto de um aplicativo para o Jardim Botânico de Brasília, mais especificamente, para a Trilha da Nascente do Riacho Cabeça de Veado. A iniciativa consiste em uma aplicação mobile que proporcione a exploração dos principais elementos da trilha que remetem ao cerrado, bem como, a explicação de aspectos biológicos despercebidos por a maioria dos visitantes. 
+O (NOME DO APLICATIVO) é um projeto de um aplicativo para o Jardim Botânico de Brasília, mais especificamente, para a Trilha da Nascente do Riacho Cabeça de Veado. A iniciativa consiste em uma aplicação mobile que proporcione a exploração dos principais elementos da trilha que remetem ao cerrado, bem como, a explicação de aspectos biológicos despercebidos por a maioria dos visitantes.
 
 ### 3. Justificativa do projeto
 
-O Jardim Botânico de Brasília possui uma extensa e variada vegetação. Tal característica é responsável pela existência de diferentes trilhas com diferentes tipos de vegetação cada uma. As visitas a essas trilhas podem ocorrer de forma individual ou guiada. 
+O Jardim Botânico de Brasília possui uma extensa e variada vegetação. Tal característica é responsável pela existência de diferentes trilhas com diferentes tipos de vegetação cada uma. As visitas a essas trilhas podem ocorrer de forma individual ou guiada.
 
 As visitas guiadas contam com um funcionário do Jardim Botânico, que segue a trilha, junto aos visitantes, informando sobre as características dos elementos presentes na trilha. Entretanto, quando as visitas possuem um grande número de visitantes - como comumente acontece em frequentes visitas escolares, é difícil conseguir com que todos consigam escutar o guia (ou guias) de forma clara.
 
@@ -51,7 +51,7 @@ O objetivo do projeto é oferecer um jogo que estimule a visita à Trilha da Nas
 
 ### 5. Requisitos de alto nível
 
-O NOME DO JOGO será desenvolvido em uma plataforma mobile, a fim de que a maioria dos visitantes da trilha possam ter acesso ao aplicativo. Dadas as condições de mobilidade no Jardim Botânico, o jogo será feito para pessoas que usam aparelhos eletrônicos do tipo celular e _tablet_. Será um jogo com fins educativos, em que o usuário participará da trilha e ao decorrer do percurso ganhará informações sobre os elementos presentes. Terá recursos de um jogo como: _ranking_, conquistas e coleções com intuito de deixar o jogo mais interativo para o usuário. 
+O NOME DO JOGO será desenvolvido em uma plataforma mobile, a fim de que a maioria dos visitantes da trilha possam ter acesso ao aplicativo. Dadas as condições de mobilidade no Jardim Botânico, o jogo será feito para pessoas que usam aparelhos eletrônicos do tipo celular e _tablet_. Será um jogo com fins educativos, em que o usuário participará da trilha e ao decorrer do percurso ganhará informações sobre os elementos presentes. Terá recursos de um jogo como: _ranking_, conquistas e coleções com intuito de deixar o jogo mais interativo para o usuário.
 
 ### 6. Riscos
 
@@ -71,7 +71,7 @@ Os custos do projeto envolvem o custo da equipe de desenvolvimento, o custo da e
 
 De acordo com o [relatório de gestão da UnB de 2015](#13-referências-bibliográficas), o custo, por hora, de um aluno da UnB graduando em Engenharia de Software é de **R$ 15,30**. Esse valor foi obtido a partir do custo por ano de um aluno de Engenharia do Campus UnB Gama (R$ 11.020,00) dividido pelo tempo médio gasto por aluno, tendo em vista o número médio de créditos por ano (48 créditos x 15 horas por crédito). O trabalho semanal estimado em horas na primeira _release_ é de 15 horas por integrante da equipe de desenvolvimento e 12 horas por integrante da equipe de gerência, na segunda _release_ é de 10 horas por integrante da equipe de desenvolvimento e de gerência. Em ambos os períodos de desenvolvimento, o trabalho semanal estimado é de 2 horas por _coach_ (tempo semanal estimado de uma monitoria da UnB).
 
-O custo dos equipamentos foi estimado em R$ 2.000,00 para cada computador pessoal da equipe capaz de executar as ferramentas de desenvolvimento - estas, gratuitas.
+O custo dos equipamentos foi estimado em R$ 2.000,00 para cada computador pessoal da equipe capaz de executar as ferramentas de desenvolvimento - estas, gratuitas. O custo de internet foi estimado de acordo com um plano de Banda Larga de 15 Mb.
 
 Assim sendo, os custos totais são apresentados na tabela abaixo.
 
@@ -82,8 +82,9 @@ Assim sendo, os custos totais são apresentados na tabela abaixo.
 | Integrante da Equipe de Gerência no Processo Unificado | R$ 183,60 / semana | 4 por 7 semanas | R$ 5.140,80 |
 | Integrante da Equipe de Gerência no Método Ágil | R$ 153,00 / semana | 4 por 8 semanas | R$ 7.344,00 |
 | _Coach_ | R$ 30,60 / semana | 2 por 15 semanas | R$ 856,80 |
-| _Notebook_ com ferramentas de desenvolvimento | R$ 2.000,00 | 10 | R$ 20.000,00 |  
-| **Custo Total Estimado** | - | - | **R$ 50.054,60** |
+| _Notebook_ com ferramentas de desenvolvimento | R$ 2.000,00 | 10 | R$ 20.000,00 |
+| Plano de Internet Banda Larga | R$ 104,90 | 10 por 4 meses | R$ 4.196,00 |
+| **Custo Total Estimado** | - | - | **R$ 54.520,60** |
 
 ### 9. Lista das partes interessadas
 
@@ -94,7 +95,7 @@ Assim sendo, os custos totais são apresentados na tabela abaixo.
 |:-----------------------------:|:--------------------------:|   
 | Vânia Araújo Soares | Superintendente Técnico |   
 | Ana Luiza Rios Caldas| Gerente de Apoio Educacional|  
- 
+
 * **Visitantes da trilha**  
 O público que realiza a trilha geralmente são estudantes em visitas organizadas por instituições de ensino, e ocasionalmente alguns entusiastas do Jardim Botânico de Brasília.  
 
@@ -123,7 +124,7 @@ A equipe de desenvolvimento de _software_ é formada por alunos de graduação d
 ### 10. Requisitos para aprovação do projeto
 O projeto deve ser aprovado pela superintendência técnico científica do Jardim de Botânico (SUTEC).
 
-### 11. Gerência do projeto 
+### 11. Gerência do projeto
 A equipe de gerência do projeto é formada por alunos de graduação de Engenharia de _Software_ da Universidade de Brasília campus Gama que cursam a disciplina Gerência de Projetos e Portfólios de _Software_ que possuem a responsabilidade de monitorar, planejar, controlar e executar todo o processo envolvido no projeto.
 
 ### 12. Patrocinadores

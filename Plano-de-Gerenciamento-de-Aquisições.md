@@ -15,18 +15,18 @@
 [6. Gerenciamento de Aquisição](#6-gerenciamento-de-aquisição)  
 [7. Referências Bibliográficas](#7-referências-bibliográficas)    
 
------------------------------------- 
+------------------------------------
 
 ### 1. Introdução
 
 Segundo o [PMBOK](#7-referências-bibliográficas), o Plano de Gerenciamento das Aquisições é um plano que descreve como as aquisições do projeto serão gerenciadas desde o desenvolvimento dos documentos de aquisições até o fechamento do contrato. Ele tem como entradas a declaração do escopo, a EAP e a documentação dos requisitos, a fim de auxiliar no planejamento de quais aquisições serão necessárias ao projeto.
 
-Nesse documento, descreveremos os produtos e serviços externos a serem requisitados, as decisões unilaterais competentes à equipe de gerência e métricas de desempenho. Serão abordados, também, os gerenciamentos de mudanças e aquisição. 
+Nesse documento, descreveremos os produtos e serviços externos a serem requisitados, as decisões unilaterais competentes à equipe de gerência e métricas de desempenho. Serão abordados, também, os gerenciamentos de mudanças e aquisição.
 
 ### 2. Produtos, Serviços e Resultados Externos
 
 
-| Item a ser adquirido | Preço individual |Quantidade | Motivos para a compra | Fornecedores potenciais | Orçamento |
+| Item a ser adquirido | Preço Unitário |Quantidade | Motivos para a compra | Fornecedores potenciais | Orçamento |
 | --- | --- | --- | --- | --- | --- |
 | Notebooks com, no mínimo, 2 GB de RAM | R$ 2.000,00 | 10 | É um item necessário  para o desenvolvimento do software do projeto. | Dell, HP, Acer, Asus e Samsung | R$ 20.000,00 |
 | Plano de Internet Banda Larga | R$ 104,90 | 10 por 4 meses | Item necessário para pesquisa e o desenvolvimento integrado do aplicativo | Vivo, NET e Claro | R$ 4.196,00 |
