@@ -5,6 +5,9 @@
 | 01/09/2016 | 0.1 | Estrutura de Tópicos | João Vitor Araujo |
 | 02/09/2016 | 0.2 | Iniciando Processos de Gerenciamento de Custo | João Vitor Araujo |
 | 06/09/2016 | 0.3 | Finalizando Processos de Gerenciamento de Custo | João Vitor Araujo |
+| 06/09/2016 | 0.4 | Adicionando Unidades de Medida e Precisão | João Vitor Araujo |
+| 06/09/2016 | 0.6 | Adicionando Procedimentos Organizacionais Associados | João Vitor Araujo |
+
 
 -----
 
@@ -38,7 +41,7 @@ As estimativas de custo serão apresentadas em um documento que define as estima
 
 ### 2.2. Determinar Orçamento
 
-O orçamento do projeto será determinado tendo como base a EAP, as estimativas de custo e os recursos necessários ao projeto. Para determinar o orçamento, será utilizada a opnião especializada, sob a ótica da experiência geral da equipe em relação ao desenvolvimento, bem como os recursos mínimos para garantir um fluxo de trabalho constante. Tal atividade terá como saída um documento contendo a linha de base de desempenho dos custos.
+O orçamento do projeto será determinado tendo como base a estrutura analítica do projeto (EAP), as estimativas de custo e os recursos necessários ao projeto. Para determinar o orçamento, será utilizada a opnião especializada, sob a ótica da experiência geral da equipe em relação ao desenvolvimento, bem como os recursos mínimos para garantir um fluxo de trabalho constante. Tal atividade terá como saída um documento contendo a linha de base de desempenho dos custos.
 
 ### 2.3. Controlar Custos
 
@@ -48,11 +51,17 @@ As principais dimensões analisadas serão o valor planejado (VP), estimado pela
 
 ## 3. Unidades de Medida e Precisão
 
+As unidades de medida dos recursos a serem utilizadas e suas respectivas precisões esperadas estão descritas na tabela abaixo:
 
+| Recurso | Unidade de Medida | Cálculo | Precisão |
+| : --- : | : ------------- : | : --- : | : ---- : |
+| Integrante da Equipe de Desenvolvimento | Reais (R$) | (Tempo de Trabalho) x (Preço do Tempo de Trabalho) | Preço do tempo de trabalho em reais e tempo de trabalho em horas |
+| Integrante da Equipe de Gerência | Reais (R$) | (Tempo de Trabalho) x (Preço do Tempo de Trabalho) | Tempo de trabalho em horas e preço do tempo de trabalho em reais |
+| _Coaches_ | Reais (R$) | (Tempo de Trabalho) x (Preço do Tempo de Trabalho) | Tempo de trabalho em horas e preço do tempo de trabalho em reais |
 
 ## 4. Procedimentos Organizacionais Associados
 
-
+As estimativas de custo, definições de orçamento e controle de custo terão como base a EAP, a linha de base do escopo e o cronograma. Tais artefatos previamente produzidos servirão para estimar e comparar estimativas com resultados atuais, gerando consistência nessas atividades.
 
 ## 5. Regras de Medição de Desempenho
 
