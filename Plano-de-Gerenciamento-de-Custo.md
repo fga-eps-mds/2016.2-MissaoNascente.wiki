@@ -1,3 +1,5 @@
+
+***
 ### Histórico de Revisões
 
 | Data | Versão | Descrição | Autor |
@@ -16,8 +18,7 @@
 [3. Unidades de Medida e Precisão](#3-unidades-de-medida-e-precisão)  
 [4. Procedimentos Organizacionais Associados](#4-procedimentos-organizacionais-associados)  
 [5. Regras de Medição de Desempenho](#5-regras-de-medição-de-desempenho)   
-[6. Formatos de Relatório](#6-formatos-de-relatório)  
-[7. Referências Bibliográficas](#7-referências-bibliográficas)   
+[6. Referências Bibliográficas](#6-referências-bibliográficas)   
 
 ------------------------------------
 
@@ -66,11 +67,6 @@ As estimativas de custo, definições de orçamento e controle de custo terão c
 ## 5. Regras de Medição de Desempenho
 
 
-
-## 6. Formatos de Relatório
-
-
-
-## 7. Referências Bibliográficas
+## 6. Referências Bibliográficas
 
 * PMI (PROJECT MANAGEMENT INSTITUTE). Um Guia do Conhecimento em Gerenciamento de Projetos (Guia PMBOK®) – Quinta Edição. Newtown Square: Project Management Institute, 2009.
