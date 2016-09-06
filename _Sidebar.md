@@ -22,7 +22,7 @@
 
 :ballot_box_with_check:  [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
 
-:x: [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Riscos)
+:ballot_box_with_check:[Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Riscos)
 
 :x: [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Tempo)
 
