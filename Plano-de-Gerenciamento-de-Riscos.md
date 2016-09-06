@@ -2,7 +2,7 @@
 
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
-|22/08/2016 |  1.0   | Principais Riscos | Sabryna |
+|06/09/2016 |  0.5   | Principais Riscos e Análise Qualitativa | Sabryna |
 
 ### 1. Introdução
 
@@ -43,10 +43,32 @@
 
 #### 3.1 Probabilidade
 
+|Probabilidade (P)|Descrição|Intervalo|Peso|
+|-----------------|---------|---------|----|
+|Muito Baixa||0 <= P <=20%|1|
+|Baixa||20% < P <= 40%|2|
+|Moderada||40% < P <= 60%|3|
+|Alta||60% < P <= 80%|4|
+|Muito Alta||80% < P <= 100%|5|
+
 #### 3.2 Impacto
+
+|Impacto (I)|Descrição|Peso|
+|-----------|---------|----|
+|Muito Baixo||1|
+|Baixo||2|
+|Moderado||3|
+|Alto||4|
+|Muito Alto||5|
 
 #### 3.3 Probabilidade x Impacto
 
 #### 3.4 Prioridade
+
+| Prioridade | Intervalo  | Ação a ser tomada  |
+|------------|------------|--------------------|
+|Baixa|1-5|Aceitar|
+|Média|6-15|Mitigar|
+|Alta|16-25|Prevenir|
 
 ### 4. Riscos x Ações Potenciais
