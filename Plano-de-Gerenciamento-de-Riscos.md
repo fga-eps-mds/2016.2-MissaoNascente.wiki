@@ -3,14 +3,148 @@
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
 |06/09/2016 |  0.5   | Principais Riscos e Análise Qualitativa | Sabryna |
+|07/09/2016 |  1.0   | Restruturação do documento e adição dos tópicos |
 
 ### 1. Introdução
 
-### 2. Identificação dos Riscos
+Segundo o PMBOK, o Plano de Gerenciamento de Riscos descreve como as atividades de gerenciamento dos riscos serão estruturadas e executadas. Isso porque, em um projeto existem diversos riscos, podendo ser tanto riscos negativos quanto positivos, que afetam diretamente escopo, cronograma, custo e qualidade. Assim sendo, este documento tem como objetivo de definir como será mantido os riscos, para em sequência identificá-los e propor ações contra ou a favor.
 
-#### 2.1 EAR
+### 2. Processo de Gerenciamento dos Riscos
 
-#### 2.2 Riscos Negativos
+Apesar de não fazer parte essencial deste documento, o processo de gerenciamento de riscos dá a visão do que será realizado com relação aos riscos. Ele encontra-se demonstrado na imagem abaixo, com as atividades que o circunda:
+
+![processo-risco](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/processo-risco.png)
+
+* **Identificar riscos:** Consiste em elencar os riscos que podem afetar o desenvolver do projeto. Além de listá-los procura-se entender algumas de suas características para que sejam analisadas posteriormente.
+* **Analisar qualitativamente:** Nesta etapa são aplicadas métricas de impacto e probabilidade aos riscos a fim de obter uma compreensão maior sobre eles.
+* **Analisar quantitativamente:** Consiste em analisar de forma numérica os riscos para investigar melhor as métricas definidas no processo anterior.
+* **Planejar respostas:** Com base na análise feita, é estipulado um conjunto de ações a serem tomadas de acordo com cada risco.
+Monitorar: Consiste em controlar os riscos durante o projeto, avaliando as suas causas. Uma prática que pode ser adotada nesta atividade é atribuir pessoas responsáveis por realizar o monitoramento.
+
+### 3.Metodologia
+
+A forma de definir o gerenciamento os riscos terá como base a experiência de outras pessoas que já passaram pela disciplina. Estes, tem bons relatos do que pode dar certo ou errado. Tais informações podem ser retiradas dos post mortem elaborados pelos grupos e auxiliar na identificação dos riscos.
+
+Além do mais será adotada a técnica da análise de forças, fraquezas, oportunidades e ameças (_swot_) e a Estrutura Analítica de Riscos, apresentada mais abaixo neste documento para contribuir na visão dos riscos que podem ser enfrentados.
+
+### 4. Papéis e responsabilidades
+
+Os principais responsáveis pelos riscos do projeto são os membros Mateus Manuel e Sabryna Sousa, designados pela equipe de gerência do projeto a identificar os riscos e analisá-los.
+Entretanto todos ficam indiretamente responsáveis pelo acontecimento dos riscos. Já o monitoramento dos riscos foi divido entre a equipe de gerência de projeto, para que se consiga ter um maior controle sobre os riscos.
+
+
+### 5. Frequência de avaliação
+
+Os riscos identificados serão avaliados semanalmente durante a Reunião de Alinhamento dos Grupos, conforme previsto no Plano de Comunicações, ou em caso da identificação de riscos que comprometam o projeto, serão avaliados imediatamente pelos gerentes do projeto.
+
+### 6. Categoria dos riscos  
+
+Categorizar os riscos auxilia no agrupamento das causas, proporcionando uma melhor distinção dos efeitos e das ações a serem tomadas. Uma ferramenta que proporciona isso é a EAR (Estrutura Analítica de Riscos), que representa hierarquicamente as naturezas dos riscos.
+
+![EAR](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/ear.png)
+
+### 7. Definições de probabilidade e impacto dos riscos
+
+Para que seja possível qualificar os riscos é necessário definir critérios de probabilidade e impacto em diferentes níveis. Os pesos estipulados em cada um auxilia na confecção da matriz de probabilidade e impacto.
+
+#### 7.1 Probabilidade
+
+|Probabilidade (P)| Intervalo | Peso |
+|-----------------|---------|----|
+|Muito Baixa| 0 <= P <=20%|1|
+|Baixa| 20% < P <= 40%|2|
+|Moderada| 40% < P <= 60%|3|
+|Alta| 60% < P <= 80%|4|
+|Muito Alta| 80% < P <= 100%|5|
+
+#### 7.2 Impacto
+
+|Impacto (I)|Descrição|Peso|
+|-----------|---------|----|
+|Muito Baixo|Quase que imperceptível ao projeto|1|
+|Baixo|Pouca influência no desenvolvimento do projeto|2|
+|Moderado|Notável ao projeto, mas sem grandes consequências|3|
+|Alto|Dificulta o desenvolvimento do projeto|4|
+|Muito Alto|Impossibilita o prosseguimento do projeto|5|
+
+### 8. Matriz de probabilidade e impacto
+
+Abaixo é apresentado o resultado da intersecção entre os pesoas atribuídos para a probabilidade e o impacto.
+
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:0px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:0px;overflow:hidden;word-break:normal;}
+.tg .tg-pfso{color:#cb0000;vertical-align:top}
+.tg .tg-3fqx{color:#fffe65;vertical-align:top}
+.tg .tg-yw4l{vertical-align:top}
+.tg .tg-5ex6{color:#009901;vertical-align:top}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-031e">P\I<br></th>
+    <th class="tg-031e">Muito Baixo<br></th>
+    <th class="tg-031e">Baixo</th>
+    <th class="tg-yw4l">Moderado</th>
+    <th class="tg-yw4l">Alto</th>
+    <th class="tg-yw4l">Muito Alto</th>
+  </tr>
+  <tr>
+    <th class="tg-yw4l">Muito Baixa</td>
+    <td class="tg-5ex6">1</td>
+    <td class="tg-5ex6">2</td>
+    <td class="tg-5ex6">3</td>
+    <td class="tg-5ex6">4</td>
+    <td class="tg-5ex6">5</td>
+  </tr>
+  <tr>
+    <th class="tg-yw4l">Baixa</td>
+    <td class="tg-5ex6">2</td>
+    <td class="tg-5ex6">4</td>
+    <td class="tg-3fqx">6</td>
+    <td class="tg-3fqx">8</td>
+    <td class="tg-3fqx">10</td>
+  </tr>
+  <tr>
+    <th class="tg-yw4l">Moderada</td>
+    <td class="tg-5ex6">3</td>
+    <td class="tg-3fqx">6</td>
+    <td class="tg-3fqx">9</td>
+    <td class="tg-3fqx">12</td>
+    <td class="tg-3fqx">15</td>
+  </tr>
+  <tr>
+    <th class="tg-yw4l">Alta</td>
+    <td class="tg-5ex6">4</td>
+    <td class="tg-3fqx">8</td>
+    <td class="tg-3fqx">12</td>
+    <td class="tg-pfso">16</td>
+    <td class="tg-pfso">20</td>
+  </tr>
+  <tr>
+    <th class="tg-yw4l">Muito Alta</td>
+    <td class="tg-5ex6">5</td>
+    <td class="tg-3fqx">10</td>
+    <td class="tg-3fqx">15</td>
+    <td class="tg-pfso">20</td>
+    <td class="tg-pfso">25<br></td>
+  </tr>
+</table>
+
+#### 8.2 Prioridade
+
+Com base na matriz apresentada é possível determina o nível de prioridade de cada risco como consequência dos intervalos definidos.
+
+| Prioridade | Intervalo  |
+|------------|------------|
+|Baixa|1-5|
+|Média|6-15|
+|Alta|16-25|
+
+
+#### 9. Registro dos Riscos
+
+#### 9.1 Riscos negativos
 
 |Causa   | Risco | Descrição  |  Impacto |
 |--------|-------|------------|----------|
@@ -24,51 +158,46 @@
 |Desmotivação|R08|Baixo rendimento de membros|Atraso no cronograma|
 |Falha no planejamento|R09|Não concluir o escopo do projeto|Cliente insatisfeito e o grupo pode ser penalizado com a nota do trabalho|
 |Falha na comunicação com o cliente e na  elicitação dos requisitos|R10|Produto não atender as expectativas do cliente|Produto não ser utilizado pelo cliente|
-|Falta de recursos|R11|Não confeccionar os QR Codes|Impossibilidade de usar o produto|
+|Falta de recursos|R11|Não confeccionar os _QRCodes_|Impossibilidade de usar o produto|
 |Baixa qualidade no desenvolvimento do produto|R12|Aplicativo não ter um bom desempenho|Baixa usabilidade|
 |Professores e/ou técnicos insatisfeitos|R13|Greve na universidade|Mudança no planejamento e interrupção do projeto|
-|Período grande de chuvas|R14|Trilha|Impossibilidade de realizar testes reais do aplicativo e da captura de imagens dos elementos do cerrado|
+|Período grande de chuvas ou acidentes climáticos na área da trilha|R14|Trilha inacessível|Impossibilidade de realizar testes reais do aplicativo e da captura de imagens dos elementos do cerrado|
 |Funcionários insatisfeitos|R15|Fechamento do Jardim Botânico de Brasília|Impossibilidade de realizar testes reais do aplicativo e da captura de imagens dos elementos do cerrado|
 
-#### 2.3 Riscos Positivos
+#### 9.2 Riscos positivos
 
 |Causa   | Risco | Descrição  |  Impacto |
 |--------|-------|------------|----------|
-|Motivação com o projeto desenvolvido|RP1|Interesse do cliente evoluir o projeto|Continuidade do projeto|
-|Visão de mercado para o produto|RP2|Investimento financeiro no aplicativo |Desenvolvimento de novas funcionalidades|
-|Falha no planejamento ou alta produtividade da equipe|RP3|Entregas antes do previsto|Tempo extra para revisar artefatos, melhorar código|
+|Motivação com o projeto desenvolvido|RP01|Interesse do cliente evoluir o projeto|Continuidade do projeto|
+|Visão de mercado para o produto|RP02|Investimento financeiro no aplicativo |Desenvolvimento de novas funcionalidades|
+|Falha no planejamento ou alta produtividade da equipe|RP03|Entregas antes do previsto|Tempo extra para revisar artefatos, melhorar código|
 
+### 10. Análise e resposta aos riscos
 
-### 3. Análise Qualitativa dos Riscos
+#### 10.1 Riscos Negativos
 
-#### 3.1 Probabilidade
+|Risco|Probab.|Impacto|Prior.|Ação|Responsável|
+|-|-|-|-|-|-|
+|R01|Muito Alta - 5|Muito Alto - 5|Alta - 25|Prevenir - Realizar treinamentos em equipe|João Vitor|
+|R02|Moderada - 3|Alto - 4|Média - 12|Mitigar - Fixar dia da reunião|Sabryna
+|R03|Moderada - 3|Moderado - 3|Média  - 9|Mitigar - Refazer planejamento|Renata|
+|R04|Moderada - 3|Alto - 4|Média  - 12|Mitigar - Refazer cronograma e validar escopo com o cliente|Mateus|
+|R05|Moderada - 3|Alto - 4|Média  - 12|Mitigar - Cobrar entregas um dia antes e replanejar cronograma|João Vitor|
+|R06|Baixa - 2|Muito Alto - 5|Média - 10|Mitigar - Redefinir escopo e atividades entre os membros|Sabryna|
+|R07|Baixa - 2|Muito Alto - 5|Média - 10|Mitigar - Usar técnicas de elicitação de requisitos para extrair ao máximo informações do cliente|Renata|
+|R08|Baixa - 2|Alto - 4|Média - 8|Mitigar - Usar técnicas para motivá-los|Mateus|
+|R09|Baixa - 2|Alto - 4|Média  - 8|Mitigar - Fazer um bom planejamento, buscar opiniões de pessoas mais experientes|João Vitor|
+|R10|Baixa - 2|Muito Alto - 5|Média - 10|Mitigar - Validar produto desenvolvido a cada iteração|Sabryna|
+|R11|Baixa - 2|Alto - 4|Média - 8|Mitigar - Confeccionar _QRCodes_ próximos do real|Renata|
+|R12|Moderada - 3|Alto - 4|Média  - 12|Mitigar - Executar testes de desempenho|Mateus|
+|R13|Muito Baixa - 1|Muito Alto - 5|Baixa - 5|Prevenir - Conversar com o cliente e refazer o planejamento|João Vitor|
+|R14|Muito Baixa - 1|Muito Alto - 5|Baixa - 5|Prevenir - Buscar outra forma de simular a trilha|Sabryna|
+|R15|Muito Baixa - 1|Muito Alto - 5|Baixa - 5|Prevenir -  Buscar outra forma de simular a trilha|Renata|
 
-|Probabilidade (P)|Descrição|Intervalo|Peso|
-|-----------------|---------|---------|----|
-|Muito Baixa||0 <= P <=20%|1|
-|Baixa||20% < P <= 40%|2|
-|Moderada||40% < P <= 60%|3|
-|Alta||60% < P <= 80%|4|
-|Muito Alta||80% < P <= 100%|5|
+#### 10.2 Riscos Positivos
 
-#### 3.2 Impacto
-
-|Impacto (I)|Descrição|Peso|
-|-----------|---------|----|
-|Muito Baixo||1|
-|Baixo||2|
-|Moderado||3|
-|Alto||4|
-|Muito Alto||5|
-
-#### 3.3 Probabilidade x Impacto
-
-#### 3.4 Prioridade
-
-| Prioridade | Intervalo  | Ação a ser tomada  |
-|------------|------------|--------------------|
-|Baixa|1-5|Aceitar|
-|Média|6-15|Mitigar|
-|Alta|16-25|Prevenir|
-
-### 4. Riscos x Ações Potenciais
+|Risco|Probab.|Impacto|Prior.|Ação|Responsável|
+|-|-|-|-|-|-|
+|RP01|Alta - 4|Alto - 4|Alta  - 16|Explorar - Conferir com os membros o interessente em continuar|Mateus|
+|RP02|Moderada - 3|Alto - 4|Média - 12|Aceitar - Verificar aonde serão melhor aplicados|João Vitor|
+|RP03|Baixa - 2|Moderado - 3|Média - 6|Melhorar - Fazer um planejamento baseado no desempenho dos integrantes ao decorrer do projeto|Sabryna|
