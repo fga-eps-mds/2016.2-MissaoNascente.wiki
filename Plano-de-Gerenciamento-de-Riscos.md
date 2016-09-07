@@ -4,12 +4,50 @@
 |:---------:|:------:|:-------------:|:-------:|
 |06/09/2016 |  0.5   | Principais Riscos e Análise Qualitativa | Sabryna |
 |07/09/2016 |  1.0   | Restruturação do documento e adição dos tópicos | Mateus Manuel |
+|07/09/2016 |  1.1   | Análise _SWOT_ | Sabryna Sousa
+
+-----
+
+[1. Introdução](#1-introdução)  
+
+[2. Processo de gerenciamento dos riscos](#2-processo-de-gerenciamento-dos-riscos)
+
+[3. Metodologia](#3-metodologia)
+
+[4. Papéis e responsabilidades](#4-papéis-e-responsabilidades)
+
+[5. Frequência de avaliação](#5-frequência-de-avaliação)
+
+[6. Categoria dos riscos](#6-categoria-dos-riscos)
+
+[7. Definições de probabilidade e impacto dos riscos](#7-definições-de-probabilidade-e-impacto-dos-riscos)
+
+* [7.1 Probabilidade](#71-probabilidade)
+* [7.2 Impacto](#72-impacto)
+
+[8. Matriz de probabilidade e impacto](#8-matriz-de-probabilidade-e-impacto)
+
+* [8.1 Prioridade](#81-prioridade)
+
+[9. Registro dos Riscos](#9-registro-dos-riscos)
+
+* [9.1 Riscos negativos](#91-riscos-negativos)
+* [9.2 Riscos positivos](#92-riscos-positivos)
+
+[10. Análise e resposta aos riscos](#10-análise-e-resposta-aos-riscos)
+
+* [10.1 Riscos Negativos](#101-riscos-negativos)
+* [10.2 Riscos Positivos](#102-riscos-positivos)
+
+[11. Referências Bibliográficas](#11-referências-bibliográficas)
+
+-----
 
 ### 1. Introdução
 
 Segundo o PMBOK, o Plano de Gerenciamento de Riscos descreve como as atividades de gerenciamento dos riscos serão estruturadas e executadas. Isso porque, em um projeto existem diversos riscos, podendo ser tanto riscos negativos quanto positivos, que afetam diretamente escopo, cronograma, custo e qualidade. Assim sendo, este documento tem como objetivo de definir como será mantido os riscos, para em sequência identificá-los e propor ações contra ou a favor.
 
-### 2. Processo de Gerenciamento dos Riscos
+### 2. Processo de gerenciamento dos riscos
 
 Apesar de não fazer parte essencial deste documento, o processo de gerenciamento de riscos dá a visão do que será realizado com relação aos riscos. Ele encontra-se demonstrado na imagem abaixo, com as atividades que o circunda:
 
@@ -21,11 +59,13 @@ Apesar de não fazer parte essencial deste documento, o processo de gerenciament
 * **Planejar respostas:** Com base na análise feita, é estipulado um conjunto de ações a serem tomadas de acordo com cada risco.
 Monitorar: Consiste em controlar os riscos durante o projeto, avaliando as suas causas. Uma prática que pode ser adotada nesta atividade é atribuir pessoas responsáveis por realizar o monitoramento.
 
-### 3.Metodologia
+### 3. Metodologia
 
 A forma de definir o gerenciamento os riscos terá como base a experiência de outras pessoas que já passaram pela disciplina. Estes, tem bons relatos do que pode dar certo ou errado. Tais informações podem ser retiradas dos post mortem elaborados pelos grupos e auxiliar na identificação dos riscos.
 
-Além do mais será adotada a técnica da análise de forças, fraquezas, oportunidades e ameças (_swot_) e a Estrutura Analítica de Riscos, apresentada mais abaixo neste documento para contribuir na visão dos riscos que podem ser enfrentados.
+Além do mais será adotada a técnica da análise de forças, fraquezas, oportunidades e ameças (_SWOT_) e a Estrutura Analítica de Riscos, apresentada mais abaixo neste documento para contribuir na visão dos riscos que podem ser enfrentados.
+
+![SWOT](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/SWOT-Trilha.png)
 
 ### 4. Papéis e responsabilidades
 
@@ -69,7 +109,7 @@ Para que seja possível qualificar os riscos é necessário definir critérios d
 
 ### 8. Matriz de probabilidade e impacto
 
-Abaixo é apresentado o resultado da intersecção entre os pesoas atribuídos para a probabilidade e o impacto.
+Abaixo é apresentado o resultado da intersecção entre os pesos atribuídos para a probabilidade e o impacto.
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
@@ -131,7 +171,7 @@ Abaixo é apresentado o resultado da intersecção entre os pesoas atribuídos p
   </tr>
 </table>
 
-#### 8.2 Prioridade
+#### 8.1 Prioridade
 
 Com base na matriz apresentada é possível determina o nível de prioridade de cada risco como consequência dos intervalos definidos.
 
@@ -170,7 +210,7 @@ Com base na matriz apresentada é possível determina o nível de prioridade de 
 |--------|-------|------------|----------|
 |Motivação com o projeto desenvolvido|RP01|Interesse do cliente evoluir o projeto|Continuidade do projeto|
 |Visão de mercado para o produto|RP02|Investimento financeiro no aplicativo |Desenvolvimento de novas funcionalidades|
-|Falha no planejamento ou alta produtividade da equipe|RP03|Entregas antes do previsto|Tempo extra para revisar artefatos, melhorar código|
+|Alta produtividade da equipe|RP03|Entregas antes do previsto|Tempo extra para revisar artefatos, melhorar código|
 
 ### 10. Análise e resposta aos riscos
 
@@ -178,26 +218,30 @@ Com base na matriz apresentada é possível determina o nível de prioridade de 
 
 |Risco|Probab.|Impacto|Prior.|Ação|Responsável|
 |-----|-------|-------|------|----|-----------|
-|R01|Muito Alta - 5|Muito Alto - 5|Alta - 25|Prevenir - Realizar treinamentos em equipe|João Vitor|
-|R02|Moderada - 3|Alto - 4|Média - 12|Mitigar - Fixar dia da reunião|Sabryna
-|R03|Moderada - 3|Moderado - 3|Média  - 9|Mitigar - Refazer planejamento|Renata|
-|R04|Moderada - 3|Alto - 4|Média  - 12|Mitigar - Refazer cronograma e validar escopo com o cliente|Mateus|
-|R05|Moderada - 3|Alto - 4|Média  - 12|Mitigar - Cobrar entregas um dia antes e replanejar cronograma|João Vitor|
-|R06|Baixa - 2|Muito Alto - 5|Média - 10|Mitigar - Redefinir escopo e atividades entre os membros|Sabryna|
-|R07|Baixa - 2|Muito Alto - 5|Média - 10|Mitigar - Usar técnicas de elicitação de requisitos para extrair ao máximo informações do cliente|Renata|
-|R08|Baixa - 2|Alto - 4|Média - 8|Mitigar - Usar técnicas para motivá-los|Mateus|
-|R09|Baixa - 2|Alto - 4|Média  - 8|Mitigar - Fazer um bom planejamento, buscar opiniões de pessoas mais experientes|João Vitor|
-|R10|Baixa - 2|Muito Alto - 5|Média - 10|Mitigar - Validar produto desenvolvido a cada iteração|Sabryna|
-|R11|Baixa - 2|Alto - 4|Média - 8|Mitigar - Confeccionar _QRCodes_ próximos do real|Renata|
-|R12|Moderada - 3|Alto - 4|Média  - 12|Mitigar - Executar testes de desempenho|Mateus|
-|R13|Muito Baixa - 1|Muito Alto - 5|Baixa - 5|Prevenir - Conversar com o cliente e refazer o planejamento|João Vitor|
-|R14|Muito Baixa - 1|Muito Alto - 5|Baixa - 5|Prevenir - Buscar outra forma de simular a trilha|Sabryna|
-|R15|Muito Baixa - 1|Muito Alto - 5|Baixa - 5|Prevenir -  Buscar outra forma de simular a trilha|Renata|
+|R01|Muito Alta |Muito Alto |Alta |Prevenir - Realizar treinamentos em equipe|João Vitor|
+|R02|Moderada |Alto |Média |Mitigar - Fixar dia da reunião|Sabryna
+|R03|Moderada  |Moderado |Média |Mitigar - Refazer planejamento|Renata|
+|R04|Moderada |Alto |Média  |Mitigar - Refazer cronograma e validar escopo com o cliente|Mateus|
+|R05|Moderada |Alto |Média|Mitigar - Cobrar entregas um dia antes e replanejar cronograma|João Vitor|
+|R06|Baixa |Muito Alto |Média |Mitigar - Redefinir escopo e atividades entre os membros|Sabryna|
+|R07|Baixa |Muito Alto |Média |Mitigar - Usar técnicas de elicitação de requisitos para extrair ao máximo informações do cliente|Renata|
+|R08|Baixa |Alto |Média |Mitigar - Usar técnicas para motivá-los|Mateus|
+|R09|Baixa|Alto |Média |Mitigar - Fazer um bom planejamento, buscar opiniões de pessoas mais experientes|João Vitor|
+|R10|Baixa |Muito Alto |Média |Mitigar - Validar produto desenvolvido a cada iteração|Sabryna|
+|R11|Baixa |Alto |Média |Mitigar - Confeccionar _QRCodes_ próximos do real|Renata|
+|R12|Moderada |Alto |Média|Mitigar - Executar testes de desempenho|Mateus|
+|R13|Muito Baixa |Muito Alto |Baixa |Prevenir - Conversar com o cliente e refazer o planejamento|João Vitor|
+|R14|Muito Baixa |Muito Alto |Baixa |Prevenir - Buscar outra forma de simular a trilha|Sabryna|
+|R15|Muito Baixa |Muito Alto |Baixa |Prevenir -  Buscar outra forma de simular a trilha|Renata|
 
 #### 10.2 Riscos Positivos
 
 |Risco|Probab.|Impacto|Prior.|Ação|Responsável|
 |-----|-------|-------|------|----|-----------|
-|RP01|Alta - 4|Alto - 4|Alta  - 16|Explorar - Conferir com os membros o interessente em continuar|Mateus|
-|RP02|Moderada - 3|Alto - 4|Média - 12|Aceitar - Verificar aonde serão melhor aplicados|João Vitor|
-|RP03|Baixa - 2|Moderado - 3|Média - 6|Melhorar - Fazer um planejamento baseado no desempenho dos integrantes ao decorrer do projeto|Sabryna|
+|RP01|Alta |Alto |Alta  |Explorar - Conferir com os membros o interessente em continuar|Mateus|
+|RP02|Moderada|Alto |Média |Aceitar - Verificar aonde serão melhor aplicados|João Vitor|
+|RP03|Baixa |Moderado|Média |Melhorar - Fazer um planejamento baseado no desempenho dos integrantes ao decorrer do projeto|Sabryna|
+
+### 11. Referências Bibliográficas
+
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: _Project Management Institute_, 2013.
