@@ -10,7 +10,6 @@
 -----
 
 [1. Introdução](#1-introdução)   
-[1. Introdução](#1-introdução)   
 * [1.1 Propósito](#11-propósito) 
 * [1.2 Escopo](#12-escopo)
 * [1.3 Referências bibliográficas](#13-referências-bibliográficas)   
