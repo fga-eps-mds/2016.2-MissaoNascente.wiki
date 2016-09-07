@@ -4,7 +4,7 @@
 |:---------:|:------:|:-------------:|:-------:|
 |06/09/2016 |  0.5   | Principais Riscos e Análise Qualitativa | Sabryna |
 |07/09/2016 |  1.0   | Restruturação do documento e adição dos tópicos | Mateus Manuel |
-|07/09/2016 |  1.1   | Análise _SWOT_ | Sabryna Sousa
+|07/09/2016 |  1.1   | Análise _SWOT_ | Sabryna 
 
 -----
 
