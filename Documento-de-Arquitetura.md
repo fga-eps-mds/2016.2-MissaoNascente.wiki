@@ -85,14 +85,14 @@ A seguir são apresentadas as descrições dos casos de uso:
 
 <br>
 ### 5. Visão Lógica
-### 5.1 Diagrama de Pacotes
+#### 5.1 Diagrama de Pacotes
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/packageDiagram.jpg)
 
-### 5.2 Diagrama de Classes
+#### 5.2 Diagrama de Classes
 (...)
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/classDiagram.jpg)
 
-### 5.3 Banco de Dados
+#### 5.3 Banco de Dados
 (...)
 
 <br>
