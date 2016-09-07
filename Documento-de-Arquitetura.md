@@ -9,6 +9,7 @@
 | 26/08/2016 |   0.5    |      Descrição dos Casos de Uso  | Igor Gabriel  |
 | 26/08/2016 |   0.6    |      Tamanho e Desempenho  | Allan Jefrey  |
 | 26/08/2016 |   0.7    |            Qualidade       | Hugo Alves |
+| 07/09/2016 | 0.8 | Diagrama de Classes, Pacotes e de Arquitetura | Roger Lenke |
 -----
 
 [1. Introdução](#1-introdução)  
@@ -29,10 +30,12 @@
 
 <br>
 ### 2. Representação da Arquitetura
+
 <p align = "justify">A arquitetura utilizada no (NOME DO APP) será o _MVC_ com algumas modificações. Além das camadas clássicas existentes neste (_model, view, controller_), será utilizada uma estrutura extra, denominada _DAO_.<br>
 Nesta arquitetura, a _view_ corresponde a interface que o aplicativo terá. Esta é responsável por mostrar as informações presentes na _model_, e também por receber entradas. A _model_ é a camada que armazena os dados de recursos do aplicativo, além de conter suas validações. As entradas recebidas são manipuladas pela _controller_, que faz a comunicação entre os dois níveis anteriores.<br>
 _DAO_, ou _Data Access Object_, é o padrão que será utilizado para a execução de comandos do banco de dados _SQLite_ e acesso à informações que nele estiverem, como as informações do usuário.
 
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/StructuralDiagram.jpg)
 <br>
 ### 3. Restrições e Metas Arquiteturais
 <p align = "justify">O (NOME DO APP) tem como o objetivo promover a interação dos visitantes do Jardim Botânico de Brasília com o bioma cerrado, especialmente na Trilha da Nascente do Córrego Cabeça de Veado.
@@ -82,6 +85,15 @@ A seguir são apresentadas as descrições dos casos de uso:
 
 <br>
 ### 5. Visão Lógica
+### 5.1 Diagrama de Pacotes
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/packageDiagram.jpg)
+
+### 5.2 Diagrama de Classes
+(...)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/classDiagram.jpg)
+
+### 5.3 Banco de Dados
+(...)
 
 <br>
 ### 6. Tamanho e Desempenho
