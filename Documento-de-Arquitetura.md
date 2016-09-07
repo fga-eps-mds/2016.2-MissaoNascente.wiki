@@ -9,7 +9,7 @@
 | 26/08/2016 |   0.5    |      Descrição dos Casos de Uso  | Igor Gabriel  |
 | 26/08/2016 |   0.6    |      Tamanho e Desempenho  | Allan Jefrey  |
 | 26/08/2016 |   0.7    |            Qualidade       | Hugo Alves |
-| 07/09/2016 | 0.8 | Diagrama de Classes, Pacotes e de Arquitetura | Roger Lenke |
+| 07/09/2016 | 0.8 | Diagrama de Classes, Pacotes e de Arquitetura | Roger Lenke, Allan Jefrey |
 -----
 
 [1. Introdução](#1-introdução)  
