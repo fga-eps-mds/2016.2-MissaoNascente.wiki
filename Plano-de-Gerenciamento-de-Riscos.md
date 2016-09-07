@@ -41,7 +41,7 @@ Os riscos identificados serão avaliados semanalmente durante a Reunião de Alin
 
 Categorizar os riscos auxilia no agrupamento das causas, proporcionando uma melhor distinção dos efeitos e das ações a serem tomadas. Uma ferramenta que proporciona isso é a EAR (Estrutura Analítica de Riscos), que representa hierarquicamente as naturezas dos riscos.
 
-![EAR](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/ear.png)
+![EAR](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/EAR.png)
 
 ### 7. Definições de probabilidade e impacto dos riscos
 
