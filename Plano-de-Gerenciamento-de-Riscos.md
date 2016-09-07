@@ -3,7 +3,7 @@
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
 |06/09/2016 |  0.5   | Principais Riscos e Análise Qualitativa | Sabryna |
-|07/09/2016 |  1.0   | Restruturação do documento e adição dos tópicos |
+|07/09/2016 |  1.0   | Restruturação do documento e adição dos tópicos | Mateus Manuel |
 
 ### 1. Introdução
 
@@ -177,7 +177,7 @@ Com base na matriz apresentada é possível determina o nível de prioridade de 
 #### 10.1 Riscos Negativos
 
 |Risco|Probab.|Impacto|Prior.|Ação|Responsável|
-|-|-|-|-|-|-|
+|-----|-------|-------|------|----|-----------|
 |R01|Muito Alta - 5|Muito Alto - 5|Alta - 25|Prevenir - Realizar treinamentos em equipe|João Vitor|
 |R02|Moderada - 3|Alto - 4|Média - 12|Mitigar - Fixar dia da reunião|Sabryna
 |R03|Moderada - 3|Moderado - 3|Média  - 9|Mitigar - Refazer planejamento|Renata|
@@ -197,7 +197,7 @@ Com base na matriz apresentada é possível determina o nível de prioridade de 
 #### 10.2 Riscos Positivos
 
 |Risco|Probab.|Impacto|Prior.|Ação|Responsável|
-|-|-|-|-|-|-|
+|-----|-------|-------|------|----|-----------|
 |RP01|Alta - 4|Alto - 4|Alta  - 16|Explorar - Conferir com os membros o interessente em continuar|Mateus|
 |RP02|Moderada - 3|Alto - 4|Média - 12|Aceitar - Verificar aonde serão melhor aplicados|João Vitor|
 |RP03|Baixa - 2|Moderado - 3|Média - 6|Melhorar - Fazer um planejamento baseado no desempenho dos integrantes ao decorrer do projeto|Sabryna|
