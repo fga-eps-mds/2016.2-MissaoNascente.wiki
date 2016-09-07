@@ -9,6 +9,7 @@
 | 06/09/2016 | 0.3 | Finalizando Processos de Gerenciamento de Custo | João Vitor Araujo |
 | 06/09/2016 | 0.4 | Adicionando Unidades de Medida e Precisão | João Vitor Araujo |
 | 06/09/2016 | 0.6 | Adicionando Procedimentos Organizacionais Associados | João Vitor Araujo |
+| 06/09/2016 | 1.0 | Adicionando Regras de Medição de Desempenho | João Vitor Araujo |
 
 
 -----
@@ -48,7 +49,7 @@ O orçamento do projeto será determinado tendo como base a estrutura analítica
 
 O controle de custos terá como base o plano de gerenciamento de custos e informações coletadas acerca do desempenho do trabalho dos envolvidos no projeto. Esse controle será feito por meio do gerenciamento do valor agregado.
 
-As principais dimensões analisadas serão o valor planejado (VP), estimado pela gerência do projeto, o valor agregado (VA), que representa o valor do trabalho terminado e o custo real (CR), que expressa o quanto foi efetivamente gasto na execução do trabalho. Com tais valores obtidos, serão calculados e gerenciados a variação de prazos - VPR, definida pela diferença entre o valor agregado e o valor planejado - e a variação de custos - VC, definida pela diferença entre o valor agregado e o custo real. Essas taxas de variação serão convertidas em índices de desempenho de prazos e custos, detalhados posteriormente.
+As principais dimensões analisadas serão o valor planejado (VP), estimado pela gerência do projeto, o valor agregado (VA), que representa o valor do trabalho terminado e o custo real (CR), que expressa o quanto foi efetivamente gasto na execução do trabalho. Com tais valores obtidos, serão calculados e gerenciados a variação de custos - VC, definida pela diferença entre o valor agregado e o custo real. Essa taxa de variação será convertida em índice de desempenho de custos. Ambos serão detalhados posteriormente.
 
 ## 3. Unidades de Medida e Precisão
 
@@ -66,6 +67,13 @@ As estimativas de custo, definições de orçamento e controle de custo terão c
 
 ## 5. Regras de Medição de Desempenho
 
+A medição de desempenho dos custos será dada pelo Gerenciamento do Valor Agregado (GVA). Esse gerenciamento será baseado na Variação do Custo e no Índice de Desempenho de Custo.
+
+A Variação do Custo (_Cost Variance_ ou CV) é calculada pela diferença entre o Valor Agregado (_Earned Value_ ou EV) e o Custo Real (_Actual Cost_ ou AC).
+<p align = "center" >CV = EV - AC
+
+O Índice de Desempenho de Prazos (_Cost Performance Index_ ou CPI) é calculado pela razão entre o Valor Agregado (_Earned Value_ ou EV) e o Custo Real (_Actual Cost_ ou AC).
+<p align = "center" >SPI = EV / AC
 
 ## 6. Referências Bibliográficas
 
