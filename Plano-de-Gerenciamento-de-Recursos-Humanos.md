@@ -4,6 +4,8 @@
 |:---------:|:------:|:-------------:|:-------:|
 | 30/08/2016 | 0.1 | Adicionando tópicos ao documento | Mateus Manuel |
 | 31/08/2016 | 0.2 | Definindo papéis e responsabilidades | Mateus Manuel |
+| 01/09/2016 | 0.3 | Adicionando treinamentos | Mateus Manuel |
+| 07/09/2016 | 0.4 | Estipulando reconhecimento e recompensas | Mateus Manuel |
 
 -----
 
@@ -34,6 +36,8 @@ O plano está dividido em duas partes principais. Uma que elenca os papéis e re
 
 #### 1.4 Referências bibliográficas
 * Plano Político Pedagógico da Engenharia de Software - UnB. Versão de 2011 com ênfases. Disponível em: [PPP Engenharia de Software](https://fga.unb.br/articles/0000/1608/ppp-esw-engenharia-de-software-versao-2011-com-enfases-.pdf). Acesso em 31 de agosto de 2016.
+
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: _Project Management Institute_, 2013.
 
 ### 2. Papéis e responsabilidades
 
@@ -97,5 +101,21 @@ Para analisar e determinar as competências necessárias de cada papel tomou-se 
 
 ### 3. Plano de gerenciamento de pessoal
 #### 3.1 Necessidade de treinamento
+A fim de de atingir as competências e nivelar toda a equipe de desenvolvimento em questão de tecnologias e metodologia foi definido um conjunto de treinamentos. Para tanto, foram elencados os seguintes dojôs:
+*  Metodologia RUP e MVC (Metodologias de desenvolvimento, Metodologias tradicionais, Gráfico de baleias, Disciplinas / Fases, Artefatos, Casos de Uso e _Model - View - Controller_);
+
+* GIT (Política de _branches_, _Init/Commit/Pull/Push_, _Merge/Rebase_, _Reset/Log_ e _Hands On_);
+
+* _Android_ - Parte 1 (Apresentação de uma aplicação simples, Dao/_model_/_controller_/res, Ciclo de Vida das _Activities_, _Intent/ Inflate_ e Introdução ao xml);
+
+* _Android_ - Parte 2 (_Hands On_);
+
+* Treinamento XML (Componentes _Android_, Animação e _Hands On_).
+
+* Teste (Teste unitário e _Hands On_)
 
 #### 3.2 Reconhecimento e recompensas
+
+O reconhecimento dos membros sempre será um princípio na relação da equipe de gerência com a de desenvolvimento. Para tanto estipulou-se que ao final de cada iteração em que se produza casos de uso será oferecido uma recompensa para aquele grupo ou pessoa ressponsável que mais contribui para o desenvolvimento do projeto. Tal aspecto será analisado com apoio na quantidade de _commits_ efetuados corretamente.
+
+Essa proposta foi embasada na análise do perfil dos desenvolvedores, pois notou-se uma motivação para produzirem quando estão em um ambiente lúdico. Portanto, como todos já se conhecem e tabalharam juntos em disciplinas anteriores, realizar essa atividade não proporciona nenhum ambiente de disputa que atrapalhe o andamento do projeto.
