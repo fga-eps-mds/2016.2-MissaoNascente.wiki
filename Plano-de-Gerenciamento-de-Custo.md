@@ -39,6 +39,8 @@ A opinião especializada será obtida de gestores e desenvolvedores com experiê
 
   ![equacao-estimativa-tres-pontos](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/equacao-estimativa-tres-pontos.png)
 
+Na fórmula, P é a previsão pessimista, M é a previsão média e O é a previsão otimista.
+
 As estimativas de custo serão apresentadas em um documento que define as estimativas de custos da atividades.
 
 ### 2.2. Determinar Orçamento
