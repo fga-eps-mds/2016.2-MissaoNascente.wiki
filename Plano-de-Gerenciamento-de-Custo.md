@@ -37,7 +37,7 @@ Os custos serão estimados tendo como base a escopo do projeto, o cronograma e o
 
 A opinião especializada será obtida de gestores e desenvolvedores com experiência em desenvolvimento Android. Nessa estimativa, a consultoria dos _coaches_ será utilizada. A estimativa análoga será obtida por meio da análise de custo de projetos que contenham as seguintes características: desenvolvimento Android, utilização correta do padrão MVC e ser um projeto das disciplinas de Gestão de Portfólio e Projeto / Métodos de Desenvolvimento de _Software_ da Faculdade UnB Gama. A estimativa de três pontos utilizará as estimativas levantadas nas duas outras técnicas para definir valores de custo prováveis, otimistas e pessimistas para cada atividade. O valor do custo estimado será dado pela seguinte fórmula:
 
-  ![equacao-estimativa-tres-pontos](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/equacao-estimativa-tres-pontos.png)
+<p align = "center" >![equacao-estimativa-tres-pontos](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/equacao-estimativa-tres-pontos.png)
 
 Na fórmula, P é a previsão pessimista, M é a previsão média e O é a previsão otimista.
 
