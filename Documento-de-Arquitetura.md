@@ -11,6 +11,7 @@
 | 26/08/2016 |   0.7    |            Qualidade       | Hugo Alves |
 | 07/09/2016 | 0.8 | Diagrama de Classes, Pacotes e de Arquitetura | Roger Lenke, Allan Jefrey |
 | 08/09/2016 | 0.9 | DER, Modelo Lógico | Ronyell Henrique, João Paulo, Igor Gabriel |
+| 08/09/2016 | 1.0 | Banco de dados | Hugo Alves |
 -----
 
 [1. Introdução](#1-introdução)  
@@ -94,7 +95,7 @@ A seguir são apresentadas as descrições dos casos de uso:
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/classDiagram.jpg)
 
 #### 5.3 Banco de Dados
-(...)
+<p align ="justify">Devido as restrições que o aplicativo tem em relação a Internet, o projeto conta com dois bancos de dados. O primeiro é *offline* e guarda os atributos dos livros, elementos, conquistas e questões, assim o usuário consegue realizar as ações do jogo enquanto percorre a trilha, já que a vegetação excessiva no local interfere no sinal de qualquer rede sem fio. O segundo banco é *online* e armazena os dados cadastrais do usuário, por esse motivo, para se cadastrar, fazer *login* pela primeira vez, editar dados e deletar a própria conta é necessário ter conexão com a Internet.
 
 #####5.3.1 DER
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/DER.jpg)
