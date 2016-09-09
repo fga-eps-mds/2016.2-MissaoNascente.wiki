@@ -5,6 +5,25 @@
 |07/09/2016 |  0.5   | Introdução e Processo de Qualidade | Sabryna |
 |07/09/2016 |  0.8  | Frequência de análise,  ferramentas e métricas | Mateus Manuel |
 
+-----
+
+[1. Introdução](#1-introdução)  
+
+[2. Processo de qualidade](#2-processo-de-qualidade)
+
+* [2.1 Qualidade dos artefatos](#21-qualidade-dos-artefatos)
+* [2.1 Qualidade do código](#21-qualidade-dos-artefatos)
+
+[3. Frequência da análise de qualidade](#3-frequência-da-análise-de-qualidade)
+
+[4. Ferramentas](#4-ferramentas)
+
+[5. Métricas](#5-métricas)
+
+[6. Referências Bibliográficas](#6-referências-bibliográficas)
+
+-----
+
 ### 1. Introdução
 
 Segundo o PMBOK, o gerenciamento de qualidade tem como objetivo conduzir um projeto de maneira que seja satisfeito às necessidades para a quais foi concebido. Assim sendo, a qualidade de um projeto é um fator primordial e por isso deve ser contínua. Logo, este documento tem por objetivo descrever o planejamento e gerenciamento de qualidade que irá ocorrer durante a execução do NOMEDOAPP.
@@ -13,7 +32,7 @@ Segundo o PMBOK, o gerenciamento de qualidade tem como objetivo conduzir um proj
 
 Para o presente projeto, a qualidade foi centrada em dois principais pilares: artefatos e o produto. Abaixo é definido o processo para cada um, demonstrando como é feito o acompanhamento de ambos para que se tenha a acurácia desejada.  
 
-#### 2.1 Qualidade dos Artefatos
+#### 2.1 Qualidade dos artefatos
 
 Para garantir qualidade dos artefatos produzidos durante o projeto, foram definidas a seguintes atividades:
 
@@ -25,9 +44,9 @@ Para garantir qualidade dos artefatos produzidos durante o projeto, foram defini
 
 **Propor Melhorias:** Após a verificação do estado dos artefatos, caso seja necessário, serão feitas propostas de melhorias para o que foi produzido.
 
-#### 2.2 Qualidade do Código
+#### 2.2 Qualidade do código
 
-A fim de garantir a qualidade no software produzido, foi elaborado o seguinte processo de validação:
+A fim de garantir a qualidade no _software_ produzido, foi elaborado o seguinte processo de validação:
 
 ![codigo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/Medicao.png)
 
@@ -45,18 +64,100 @@ A avaliação da qualidade dos artefatos será feita sempre que o documento esti
 
 ### 4. Ferramentas
 
-As principal ferramenta que vai auxiliar na inspeção da qualidade do código é o _Mezuro_, que por sua vez tem como suporta diversas métricas definidas por outros coletores de métricas, como o _Analizo_, o _CheckStyle_ e o _CVDAnalY_, que possuem medições precisas e consolidadas no meio da produção de software de qualidade. Além do mais, a escolha do _Mezuro_ foi feita pelo fato da facilidade de uso, sendo que as configurações necessárias para a coleta das métricas são simples.
+A principal ferramenta que vai auxiliar na inspeção da qualidade do código é o _Mezuro_, que por sua vez tem como suporte diversas métricas definidas por outros coletores, como o _Analizo_, o _CheckStyle_ e o _CVDAnalY_, que possuem medições precisas e consolidadas no meio da medição de _software_ de qualidade. Além do mais, a escolha do _Mezuro_ foi feita pelo fato da facilidade de uso, pois as configurações necessárias para a coleta das métricas são simples.
 
-Entretanto, a utilização de outras ferramentas não estão descartadas, já que qualidade de um bom produto de software não está limitada a um código de qualidade. Por isso, visa-se utilizar as próprias ferramentas de auxílio e _plugins_ da IDE utilizada, no caso, o _Android Studio_, para que seja feita uma análise além do código, analisando questões de linguagem, de execução dos testes que serão desenvolvidos, entre outras questões que melhorem a visão da qualidade no produto.
+Entretanto, a utilização de outras ferramentas não estão descartadas, já que qualidade de um bom produto de _software_ não está limitada a um código de qualidade. Por isso, visa-se utilizar as próprias ferramentas de auxílio e _plugins_ da IDE utilizada, no caso, o _Android Studio_, para que seja feita uma análise além do código, analisando questões de linguagem, de execução dos testes que serão desenvolvidos, entre outras questões que melhorem a visão da qualidade no produto.
 
 ### 4. Métricas
 
-As metas definidas para medição tem como base as que o próprio _Mezuro_ disponibilida para a linguagem _Java_. Os indicadores também foi retirado da ferramenta.
+A escolha das métricas tem como base as que o próprio _Mezuro_ disponibilida para a linguagem _Java_ e também na experiência relatada dos gerentes que as estabelecerem como critério de medição que auxilie a manutenibilidade do código pelos desenvolvedores. Os indicadores também foram retirados da ferramenta, ao se observar que são níveis que vão garantir o objetivo estipulado de qualidade de código.
 
-| Métrica | Código | Descrição | Indicadores |
-|-----------------------------------------------------------------------------------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------|
-| Afferent Connections per Class  (Conexões aferentes de uma classe) | acc | ACC mede o nível de acoplamento de uma classe através do número de, outras classes que fazem referencia a ela, por meio da utilização de, algum método ou atributo. | Excelente - [0.0, 2.0[ Bom - [2.0, 7.0[ Regular - [7.0, 15.0[ Alarmante - [15.0, INF[ |
-| Average Cyclomatic Complexity per Method (Média de complexidade ciclomática por método) | accm | Complexidade ciclomática nada mais é do que o número de caminhos independen-tes que um software pode seguir em sua execução, calculado a partir da representação emgrafo das estruturas de controle. | Excelente - [0.0, 3.0[ Bom - [3.0, 5.0[ Regular - [5.0, 7.0[ Alarmante - [7.0, INF[ |
-| Average Method Lines of Code (Média de linhas de código por método) | amloc | AMLOC representa a média do número de linhas dos métodos de uma classe. | Excelente - [0.0, 8.0[ Bom - [8.0, 19.0[ Regular - [19.0, 37.0[ Alarmante - [37.0, INF[ |
-| Depth of Inheritance Tree (Profundidade na árvore de herança) | dit | DIT é uma métrica que mede a profundidade que uma classe se contra na,árvore de herança, e caso haja herança múltipla, DIT mede a distancia,máxima até o nó raiz da árvore de herança | Excelente - [0.0, 2.0[ Bom - [2.0, 4.0[ Regular - [4.0, 6.0[ Alarmante - [6.0, INF[ |
-| Number of Methods (Número de métodos) | nom | NOM é uma métrica de tamanho que conta o número de métodos de uma classe e também.  | Excelente - [0.0, 10.0[ Bom - [10.0, 17.0[ Regular - [17.0, 27.0[ Alarmante - [27.0, INF[ |
+<table>
+  <tr>
+    <th>Métrica</th>
+    <th>Código</th>
+    <th>Descrição</th>
+    <th>Indicadores<br></th>
+  </tr>
+  <tr>
+    <td rowspan="4">Afferent Connections per Class (Conexões aferentes de uma classe)</td>
+    <td rowspan="4">acc</td>
+    <td rowspan="4">ACC mede o nível de acoplamento de uma classe através do número de outras classes que fazem referência a ela, por meio da utilização de algum método ou atributo</td>
+    <td>Excelente [0.0, 2.0[</td>
+  </tr>
+  <tr>
+    <td>Bom [2.0, 7.0[</td>
+  </tr>
+  <tr>
+    <td>Regular [7.0, 15.0[</td>
+  </tr>
+  <tr>
+    <td>Alarmante [15.0, INF[<br></td>
+  </tr>
+  <tr>
+    <td rowspan="4">Average Cyclomatic Complexity per Method (Média de complexidade ciclomática por método)</td>
+    <td rowspan="4">accm</td>
+    <td rowspan="4">Complexidade ciclomática nada mais é do que o número de caminhos, independentes que um <i>software</i> pode seguir em sua execução, calculado a,partir da representação em grafo das estruturas de controle</td>
+    <td>Excelente [0.0, 3.0[</td>
+  </tr>
+  <tr>
+    <td>Bom [3.0, 5.0[</td>
+  </tr>
+  <tr>
+    <td>Regular [5.0, 7.0[</td>
+  </tr>
+  <tr>
+    <td>Alarmante [7.0, INF[</td>
+  </tr>
+  <tr>
+    <td rowspan="4">Average Method Lines of Code (Média de linhas de código por método)</td>
+    <td rowspan="4">amloc</td>
+    <td rowspan="4">AMLOC representa a média do número de linhas dos métodos de uma classe</td>
+    <td>Excelente [0.0, 8.0[</td>
+  </tr>
+  <tr>
+    <td>Bom [8.0, 19.0[</td>
+  </tr>
+  <tr>
+    <td>Regular [19.0, 37.0[</td>
+  </tr>
+  <tr>
+    <td>Alarmante[37.0, INF[</td>
+  </tr>
+  <tr>
+    <td rowspan="4">Depth of Inheritance Tree (Profundidade na árvore de herança)</td>
+    <td rowspan="4">dit<br></td>
+    <td rowspan="4">DIT é uma métrica que mede a profundidade que uma classe se encontra na árvore de herança, e caso haja herança múltipla, DIT mede a distância máxima até o nó raiz da árvore de herança</td>
+    <td>Excelente [0.0, 2.0[</td>
+  </tr>
+  <tr>
+    <td>Bom [2.0, 4.0[</td>
+  </tr>
+  <tr>
+    <td>Regular [4.0, 6.0[</td>
+  </tr>
+  <tr>
+    <td>Alarmante [6.0, INF[</td>
+  </tr>
+  <tr>
+    <td rowspan="4">Number of Methods (Número de métodos)</td>
+    <td rowspan="4">nom</td>
+    <td rowspan="4">NOM é uma métrica de tamanho que conta o número de métodos de uma classe</td>
+    <td>Excelente [0.0, 10.0[</td>
+  </tr>
+  <tr>
+    <td>Bom [10.0, 17.0[</td>
+  </tr>
+  <tr>
+    <td>Regular [17.0, 27.0[</td>
+  </tr>
+  <tr>
+    <td>Alarmante [27.0, INF[</td>
+  </tr>
+</table>
+
+### 6. Referências Bibliográficas
+
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: _Project Management Institute_, 2013.
+
+* JÚNIOR, Marcos Ronaldo Pereira. Estudo de métricas de código fonte no sistema Android e seus aplicativos. Disponível em: https://fga.unb.br/articles/0001/0528/marcos_ronaldo_090124511.pdf. Acesso em 07 de setembro de 2016.
