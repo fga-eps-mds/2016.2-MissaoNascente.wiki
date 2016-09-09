@@ -10,6 +10,7 @@
 | 26/08/2016 |   0.6    |      Tamanho e Desempenho  | Allan Jefrey  |
 | 26/08/2016 |   0.7    |            Qualidade       | Hugo Alves |
 | 07/09/2016 | 0.8 | Diagrama de Classes, Pacotes e de Arquitetura | Roger Lenke, Allan Jefrey |
+| 08/09/2016 | 0.9 | DER, Modelo Lógico | Ronyell Henrique, João Paulo, Igor Gabriel |
 -----
 
 [1. Introdução](#1-introdução)  
@@ -94,6 +95,12 @@ A seguir são apresentadas as descrições dos casos de uso:
 
 #### 5.3 Banco de Dados
 (...)
+
+#####5.3.1 DER
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/DER.jpg)
+
+#####5.3.2 Modelo Lógico
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/ModeloLogico.jpg)
 
 <br>
 ### 6. Tamanho e Desempenho
