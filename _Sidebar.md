@@ -30,7 +30,7 @@
 
 :white_check_mark: [Documento de Visão](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Documento-de-Vis%C3%A3o)
 
-:ballot_box_with_check: [Documento de Arquitetura](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Documento-de-Arquitetura)
+:white_check_mark: [Documento de Arquitetura](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Documento-de-Arquitetura)
 
 :white_check_mark: [Especificações de Casos de Uso](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Especifica%C3%A7%C3%B5es-de-Casos-de-Uso)
 
