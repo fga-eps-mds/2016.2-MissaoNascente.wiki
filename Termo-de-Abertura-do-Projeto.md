@@ -80,11 +80,11 @@ Assim sendo, os custos totais são apresentados na tabela abaixo.
 | Integrante da Equipe de Desenvolvimento no Processo Unificado | R$ 229,50 / semana | 6 por 7 semanas | R$ 9.639,00 |
 | Integrante da Equipe de Desenvolvimento no Método Ágil | R$ 153,00 / semana | 6 por 8 semanas | R$ 7.344,00 |  
 | Integrante da Equipe de Gerência no Processo Unificado | R$ 183,60 / semana | 4 por 7 semanas | R$ 5.140,80 |
-| Integrante da Equipe de Gerência no Método Ágil | R$ 153,00 / semana | 4 por 8 semanas | R$ 7.344,00 |
+| Integrante da Equipe de Gerência no Método Ágil | R$ 153,00 / semana | 4 por 8 semanas | R$ 4.896,00 |
 | _Coach_ | R$ 30,60 / semana | 2 por 15 semanas | R$ 856,80 |
 | _Notebook_ com ferramentas de desenvolvimento | R$ 2.000,00 | 10 | R$ 20.000,00 |
 | Plano de Internet Banda Larga | R$ 104,90 | 10 por 4 meses | R$ 4.196,00 |
-| **Custo Total Estimado** | - | - | **R$ 54.520,60** |
+| **Custo Total Estimado** | - | - | **R$ 52.072,60** |
 
 ### 9. Lista das partes interessadas
 
