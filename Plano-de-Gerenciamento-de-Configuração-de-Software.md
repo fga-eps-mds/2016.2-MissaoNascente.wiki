@@ -7,7 +7,7 @@
 |26/08/2016| 0.3 | Gerenciamento da Configuração de _Software_ e descrição/práticas das ferramentas _Git_/_Github_| Renata Soares|
 |29/08/2016| 0.4 | _Jenkins_, _deployment_, adição de imagem| Renata Soares|
 |05/09/2016| 0.5 | Revisão do Escopo| Renata Soares|
-|13/09/2016| 0.6 | Revisão |
+|13/09/2016| 0.6 | Revisão | Sabryna Sousa|
 
 -----
 
