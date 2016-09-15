@@ -17,10 +17,19 @@
 [8. Linha de Base do Escopo](#8-linha-de-base-do-escopo)   
 [9. Linha de Base do Cronograma](#9-linha-de-base-do-cronograma)   
 [10. Linha de Base de Custo](#10-linha-de-base-de-custo)   
-[11. Referências Bibliográficas](#6-referências-bibliográficas)   
-[12. Referências Bibliográficas](#6-referências-bibliográficas)   
-[13. Referências Bibliográficas](#6-referências-bibliográficas)
-[13. Referências Bibliográficas](#6-referências-bibliográficas)
-[13. Referências Bibliográficas](#6-referências-bibliográficas)   
+[11. Plano de Gerenciamento de Escopo](#11-plano-de-gerenciamento-de-escopo)   
+[12. Plano de Gerenciamento de Tempo](#12-plano-de-gerenciamento-de-tempo)   
+[13. Plano de Gerenciamento de Custo](#13-plano-de-gerenciamento-de-custo)
+[14. Plano de Gerenciamento de Comunicação](#14-plano-de-gerenciamento-de-comunicação) 
+[15. Plano de Gerenciamento de Riscos](#15-plano-de-gerenciamento-de-riscos) 
+[16. Plano de Gerenciamento das Partes Interessadas](#16-plano-de-gerenciamento-das-partes-interessadas)
+[17. Plano de Gerenciamento da Integração do Projeto](#17-plano-de-gerenciamento-de-integração-do-projeto)
+[18. Plano de Gerenciamento de Qualidade](#18-plano-de-gerenciamento-de-qualidade)
+[19. Plano de Gerenciamento de Configuração de _Software_](#19-plano-de-gerenciamento-de-configuração-de-software)
+[20. Plano de Gerenciamento de Recursos Humanos](#20-plano-de-gerenciamento-de-recursos-humanos) 
+[21. Plano de Gerenciamento de Aquisições](#21-plano-de-gerenciamento-de-aquisições)
+[22. Referências Bibliográficas](#22-referências-bibliográficas) 
+  
+
 
 ------------------------------------
