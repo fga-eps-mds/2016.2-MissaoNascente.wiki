@@ -8,7 +8,7 @@
 
 :white_check_mark: [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Estrutura-Anal%C3%ADtica-do-Projeto)
 
-:x: [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Projeto)
+:x: [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-do-Projeto)
 
 :white_check_mark: [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
 
@@ -32,8 +32,6 @@
 :x: [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
 
 :x: [Plano de Gerenciamento da Integração do Projeto](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-da-Integra%C3%A7%C3%A3o-do-Projeto)
-
-:x: [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-do-Projeto)
 
 **Desenvolvimento do Software**
 
