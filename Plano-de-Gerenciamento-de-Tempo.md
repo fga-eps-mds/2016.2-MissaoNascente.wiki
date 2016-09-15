@@ -2,8 +2,9 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 06/09/2016 | 0.5 | Processo para o gerenciamento do cronograma do projeto e processo para a manutenção do cronograma | Renata Soares |
-| 06/09/2016 | 1.0 | Adicionando Introdução e Tópicos 3, 4 e 6 | Renata Soares |
+| 06/09/2016 | 1.0 | Processo para o gerenciamento do cronograma do projeto e processo para a manutenção do cronograma | Renata Soares |
+| 06/09/2016 | 2.0 | Adicionando Introdução e Tópicos 3, 4 e 6 | João Vitor |
+| 15/09/2016 | 3.0 | Revisão | Renata Soares |
 
 -----
 
@@ -13,7 +14,8 @@
 [4. Procedimentos Organizacionais Associados](#4-procedimentos-organizacionais-associados)  
 [5. Processo para a Manutenção do Cronograma](#5-processo-para-a-manutenção-do-cronograma)  
 [6. Regras para a Medição de Desempenho](#6-regras-para-a-medição-de-desempenho)  
-[7. Referências Bibliográficas](#7-referências-bibliográficas)    
+[7. Cronograma do projeto](#7-cronograma-do-projeto)    
+[8. Referências Bibliográficas](#8-referências-bibliográficas)    
 
 ------------------------------------
 
@@ -33,7 +35,7 @@ O processo e suas atividades para o gerenciamento do cronograma do projeto está
 
 * <b>Estimar os recursos das atividades</b>: A equipe de gerência deve estimar quais são os recursos necessários para cada atividade, como por exemplo, quantas pessoas serão necessárias para executar a atividade. Após estimar os recursos, deve-se atribuir os recursos á responsáveis que podem ser tanto da equipe de desenvolvimento como da equipe de gerência dependendo do escopo da atividade.
 
-* <b>Estimar as durações das atividades</b>: A equipe de gerência deve estimar as durações das atividades baseando-se na opinião especializada e na duração das atividades de projetos semelhantes que foram realizados anteriormente e definir datas para as atividades.
+* <b>Estimar as durações das atividades</b>: A equipe de gerência deve estimar as durações das atividades baseando-se na opinião especializada, na duração das atividades de projetos semelhantes que foram realizados anteriormente e na análise PERT que define a duração através da média ponderada das durações otimistas, pessimistas e esperadas. Após a definição das durações, devem ser definidas datas para as atividades.
 
 * <b>Desenvolver o cronograma</b>: A partir de todas as informações coletadas nas atividades anteriormente, deve-se construir o cronograma em uma ferramenta.
 
@@ -75,6 +77,10 @@ A Variação do Cronograma (_Schedule Variance_ ou SV) é calculada pela diferen
 O Índice de Desempenho de Prazos (_Schedule Performance Index_ ou SPI) é calculado pela razão entre o Valor Agregado (_Earned Value_ ou EV) e o Valor Planejado (_Planned Value_ ou PV).
 <p align = "center" >SPI = EV / PV
 
-### 7. Referências Bibliográficas
+### 7. Cronograma do Projeto
+
+O cronograma do projeto foi construído na ferramenta _gantter_ que proporciona funcionalidades para construção de cronogramas de projetos baseada em nuvem e está disponível neste [_link_](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0B20CQGeW227jYlZ3SUh3X084Mnc#).  
+
+### 8. Referências Bibliográficas
 
 * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: _Project Management Institute_, 2013.

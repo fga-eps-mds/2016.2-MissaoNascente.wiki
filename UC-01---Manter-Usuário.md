@@ -13,7 +13,8 @@ Explorador.
  3. <p align = "justify">Na tela de registro, serão requisitados o _e-mail_, senha e um _nickname_ para o usuário.
  4. <p align = "justify">O usuário preenche todos os campos.
  5. <p align = "justify">O sistema valida os campos. [FE01][FE02][FE03]
- 6. <p align = "justify">O caso de uso é encerrado.
+ 6. <p align = "justify"> O sistema redireciona o usuário para a tela de Menu Principal.
+ 7. <p align = "justify">O caso de uso é encerrado.
 
 ####2. Fluxos Alternativos
 
@@ -33,14 +34,16 @@ Explorador.
  4. <p align = "justify">O usuário digita a senha.
  5. <p align = "justify">O sistema valida a senha digitada [RN01][FE04]
  6. <p align = "justify">O usuário retorna a tela de escolha entre _Login_ e Cadastro.
+ 7. <p align = "justify"> O caso de uso é encerrado.
 
 <p align = "justify">[FA03] - Editar dados
 
  1. <p align = "justify">Usuário toca o botão de configurações que o redirecionará para  a tela de configurações.
  2. <p align = "justify">Na tela de configurações o usuário toca o botão de editar _nickname_.
  3. <p align = "justify">O sistema abre uma caixa de texto.
- 4. <p align = "justify">O usuário escreve um novo _nickname_.
+ 4. <p align = "justify">O usuário escreve um novo _nickname_ e pressiona o botão _OK_.
  5. <p align = "justify">O sistema valida o _nickname_.[RN01][FE05]
+ 6. <p align = "justify">O caso de uso é encerrado.
 
 ####3. Fluxo de Exceção
 <p align = "justify">[FE01] - Validação de *e-mail*.
