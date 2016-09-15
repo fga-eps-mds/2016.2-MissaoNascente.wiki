@@ -10,11 +10,11 @@
 
 :x: [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-do-Projeto)
 
-:white_check_mark: [Plano de Gerenciamento de Custo](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Custo)
-
 :white_check_mark: [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Escopo)
 
 :white_check_mark: [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Tempo)
+
+:white_check_mark: [Plano de Gerenciamento de Custo](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Custo)
 
 :white_check_mark: [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
 
