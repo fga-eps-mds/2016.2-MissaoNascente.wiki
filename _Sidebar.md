@@ -8,7 +8,7 @@
 
 :white_check_mark: [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Estrutura-Anal%C3%ADtica-do-Projeto)
 
-:x: [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-do-Projeto)
+:ballot_box_with_check: [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-do-Projeto)
 
 :white_check_mark: [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Escopo)
 
