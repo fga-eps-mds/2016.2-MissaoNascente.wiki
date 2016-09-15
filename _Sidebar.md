@@ -26,6 +26,13 @@
 
 :white_check_mark: [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Tempo)
 
+
+:x: [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
+
+:x: [Plano de Gerenciamento da Integração do Projeto](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-da-Integra%C3%A7%C3%A3o-do-Projeto)
+
+:x: [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-do-Projeto)
+
 **Desenvolvimento do Software**
 
 :white_check_mark: [Documento de Visão](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Documento-de-Vis%C3%A3o)
@@ -37,9 +44,3 @@
 :white_check_mark: [Especificações de Casos de Teste](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Especifica%C3%A7%C3%B5es-de-Casos-de-Teste)
 
 :white_check_mark: [Especificação Suplementar](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Especificação-Suplementar)
-
-:x: [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
-
-:x: [Plano de Gerenciamento da Integração do Projeto](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-da-Integra%C3%A7%C3%A3o-do-Projeto)
-
-:x: [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-do-Projeto)
