@@ -4,6 +4,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 | 15/09/2016 | 0.1 | Estrutura de Tópicos | João Vitor Araujo |
+| 16/09/2016 | 0.2 | Linha de Base do Tempo | Sabryna Sousa |
 
 -----
 
@@ -17,20 +18,8 @@
 [8. Linha de Base do Escopo](#8-linha-de-base-do-escopo)   
 [9. Linha de Base do Tempo](#9-linha-de-base-do-tempo)   
 [10. Linha de Base de Custo](#10-linha-de-base-de-custo)   
-[11. Plano de Gerenciamento de Escopo](#11-plano-de-gerenciamento-de-escopo)   
-[12. Plano de Gerenciamento de Tempo](#12-plano-de-gerenciamento-de-tempo)   
-[13. Plano de Gerenciamento de Custo](#13-plano-de-gerenciamento-de-custo)   
-[14. Plano de Gerenciamento de Comunicação](#14-plano-de-gerenciamento-de-comunicação)   
-[15. Plano de Gerenciamento de Riscos](#15-plano-de-gerenciamento-de-riscos)   
-[16. Plano de Gerenciamento das Partes Interessadas](#16-plano-de-gerenciamento-das-partes-interessadas)   
-[17. Plano de Gerenciamento da Integração do Projeto](#17-plano-de-gerenciamento-de-integração-do-projeto)   
-[18. Plano de Gerenciamento de Qualidade](#18-plano-de-gerenciamento-de-qualidade)   
-[19. Plano de Gerenciamento de Configuração de _Software_](#19-plano-de-gerenciamento-de-configuração-de-software)   
-[20. Plano de Gerenciamento de Recursos Humanos](#20-plano-de-gerenciamento-de-recursos-humanos)   
-[21. Plano de Gerenciamento de Aquisições](#21-plano-de-gerenciamento-de-aquisições)   
-[22. Referências Bibliográficas](#22-referências-bibliográficas)   
-  
-
+[11. Planos de Gerenciamento](#11-planos-de-gerenciamento)   
+[12. Referências Bibliográficas](#22-referências-bibliográficas)   
 
 ------------------------------------
 
@@ -52,50 +41,36 @@
 
 ## 9. Linha de Base do Tempo
 
+A linha de base do tempo corresponde ao cronograma aprovado pelos envolvidos, com datas de início e fim, para que se tenha um controle do que foi planejado e das mudanças que podem ocorrer ao decorrer do projeto. Logo abaixo, encontra-se o cronograma:
+
+![Cronograma](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/Cronograma-JBB.png)
+
 ## 10. Linha de Base de Custo
 
-## 11. Plano de Gerenciamento de Escopo
+## 11. Planos de Gerenciamento
 
-Disponível em [https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Escopo](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Escopo).
+Planos que foram feitos para execução, monitoramento e controle do NOMEDOAPP:
 
-## 12. Plano de Gerenciamento de Tempo
+* [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Escopo)
 
-Disponível em [https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Tempo](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Tempo).
+* [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Tempo)
 
-## 13. Plano de Gerenciamento de Custo
+* [Plano de Gerenciamento de Custo](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Custo).
 
-Disponível em [https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Custo](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Custo).
+* [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o).
 
-## 14. Plano de Gerenciamento de Comunicação
+* [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Riscos).
 
-Disponível em [https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o).
+* [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas).
 
-## 15. Plano de Gerenciamento de Riscos
+* [Plano de Gerenciamento da Integração do Projeto](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-da-Integra%C3%A7%C3%A3o-do-Projeto).
 
-Disponível em [https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Riscos](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Riscos).
+* [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Qualidade).
 
-## 16. Plano de Gerenciamento das Partes Interessadas
+* [Plano de Gerenciamento de Configuração de _Software_](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software).
 
-Disponível em [https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas).
+* [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos).
 
-## 17. Plano de Gerenciamento da Integração do Projeto
+* [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es).
 
-Disponível em [https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-da-Integra%C3%A7%C3%A3o-do-Projeto](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-da-Integra%C3%A7%C3%A3o-do-Projeto).
-
-## 18. Plano de Gerenciamento de Qualidade
-
-Disponível em [https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Qualidade](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Qualidade).
-
-## 19. Plano de Gerenciamento de Configuração de _Software_
-
-Disponível em [https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software).
-
-## 20. Plano de Gerenciamento de Recursos Humanos
-
-Disponível em [https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos).
-
-## 21. Plano de Gerenciamento de Aquisições
-
-Disponível em [https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es).
-
-## 22. Referências Bibliográficas
+## 12. Referências Bibliográficas
