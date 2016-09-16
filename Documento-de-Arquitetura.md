@@ -13,7 +13,7 @@
 | 08/09/2016 | 0.9 | DER, Modelo Lógico | Ronyell Henrique, João Paulo, Igor Gabriel |
 | 08/09/2016 | 1.0 | Banco de dados | Hugo Alves |
 | 08/09/2016 | 1.1 | Visão Lógica | Allan Jefrey |
-| 15/09/2016 | 1.3 | DER,Modelo Lógico | Ronyell Henrique |
+| 15/09/2016 | 1.2 | DER,Modelo Lógico | Ronyell Henrique |
 -----
 
 [1. Introdução](#1-introdução)  
