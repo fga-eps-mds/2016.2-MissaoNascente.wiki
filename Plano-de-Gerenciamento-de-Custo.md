@@ -74,8 +74,8 @@ A medição de desempenho dos custos será dada pelo Gerenciamento do Valor Agre
 A Variação do Custo (_Cost Variance_ ou CV) é calculada pela diferença entre o Valor Agregado (_Earned Value_ ou EV) e o Custo Real (_Actual Cost_ ou AC).
 <p align = "center" >CV = EV - AC
 
-O Índice de Desempenho de Prazos (_Cost Performance Index_ ou CPI) é calculado pela razão entre o Valor Agregado (_Earned Value_ ou EV) e o Custo Real (_Actual Cost_ ou AC).
-<p align = "center" >SPI = EV / AC
+O Índice de Desempenho de Custo (_Cost Performance Index_ ou CPI) é calculado pela razão entre o Valor Agregado (_Earned Value_ ou EV) e o Custo Real (_Actual Cost_ ou AC).
+<p align = "center" >CPI = EV / AC
 
 ## 6. Referências Bibliográficas
 
