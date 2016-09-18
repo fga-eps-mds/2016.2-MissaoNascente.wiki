@@ -70,7 +70,27 @@ Na matriz, está representado a prioridade definida entre os casos de uso, sendo
 | ID       | Necessidade                         | Descrição                                                                                                                                                      |
 |----------|-------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **N1.1** | Educação Ambiental                  | O Jardim Botânico de Brasília realiza visitas orientadas com a pretensão de  educar biologicamente os visitantes.                                              |
-| **N1.2** | Incentivo ao retorno dos visitantes | Atualmente, o retorno dos visitantes à trilha é escasso, fazendo com que ele perca informações aderentes á outros períodos sazionais diferentes de sua visita. |
+| **N1.2** | Incentivo ao retorno dos visitantes | Atualmente, o retorno dos visitantes à trilha é escasso, fazendo com que ele perca informações aderentes á outros períodos sazionais diferentes de sua visita. |   
+
+| ID         | Característica             | Descrição                                                                                                                                                                             |
+|------------|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **C1.1.1** | Exploração das informações | A exploração das informações disponibilizará um detalhamento de todas as informações acerca dos elementos da trilha de forma que o visitante não obtenha um conhecimento superficial. |
+| **C1.1.2** | Instrução para o visitante | Orientação para o visitante promovendo um apoio constante de forma que o mesmo não fique perdido.                                                                                     |
+| **C1.1.3** | Interação com o ambiente   | Interação física com o ambiente para aprimorar a exploração dos elementos da trilha.                                                                                                  |
+| **C1.2.1** | Identificar visitante      | Atribuir dados ao visitante possibilitando um controle de suas ações. Em seu retorno, seus dados serão incrementados.                                                                 |
+| **C1.2.2** | Divisão sazonal            | Divisão de um ano em períodos com diferentes informações relevantes dos elementos da trilha.                      
+
+| ID           | Requisito                         | Descrição                                                                                                                                                                                        |
+|--------------|-----------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **R1.1.1.1** | Detalhar informações              | O sistema deve detalhar as informações dos elementos da trilha para aprimorar o conhecimento do visitante.                                                                                       |
+| **R1.1.2.1** | Orientar visita a trilha          | O sistema deve guiar o visitante na trilha, mostrando a ordem dos elementos a serem explorados para orientar o visitante em sua trajetória.                                                      |
+| **R1.1.2.2** | Guiar navegabilidade              | O sistema deve guiar o usuário em seu primeiro acesso no aplicativo, explicando como deve ser usado para que não seja gasto tempo com o aprendizado acerca da navegabilidade do Missão Nascente. |
+| **R1.1.3.1** | Limitar acesso à camêra           | O sistema deve limitar o acesso à camêra para que o visitante não fique focado somente no aparelho eletrônico durante a visita à trilha.                                                         |
+| **R1.1.3.2** | Catalogar elementos               | O sistema deve catalogar os elementos para que o usuário possa acessar suas informações sempre que desejar.                                                                                      |
+| **R1.2.1.1** | Autenticar visitante              | O sistema deve autenticar o visitante e reconhecer os dados inerentes à ele se houver para o uso do aplicativo.                                                                                  |
+| **R1.2.1.2** | Atribuir recompensas ao visitante | O sistema deve recompensar o visitante para incentivar o uso do aplicativo.                                                                                                                      |
+| **R1.2.2.1** | Categorizar elementos             | O sistema deve categorizar os elementos de acordo com o seu período sazonal para diferenciar as diferentes informações dos diferentes períodos.                                                  |
+| **R1.2.2.2** | Alerta de novo período            | O sistema deve alertar sempre que um período sazonal mudar para que o visitante retorne à trilha.                                                                                                |                                                                    |
 
 ### 6. Referências bibliográficas
 
