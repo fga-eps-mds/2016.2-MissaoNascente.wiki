@@ -1,6 +1,6 @@
 ![Missão Nascente](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/missao.png)
 
-Missão Nascente é um aplicativo para a Trilha da Nacente
+Missão Nascente é um projeto de um aplicativo para tornar a visita à Trilha da Nascente do Riacho Cabeça de Veado, localizada no Jardim Botânico de Brasília, mais divertida e completa. 
 
 # Equipe
 
