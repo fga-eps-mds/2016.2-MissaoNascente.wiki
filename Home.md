@@ -1,3 +1,7 @@
+![Missão Nascente](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/missao.png)
+
+Missão Nascente é um aplicativo para a Trilha da Nacente
+
 # Equipe
 
 ## Equipe de Gerência
