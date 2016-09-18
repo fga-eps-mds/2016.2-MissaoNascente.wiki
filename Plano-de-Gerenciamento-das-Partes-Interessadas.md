@@ -2,7 +2,7 @@
 
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
-|17/09/2016| 1.0 | Adicionando tópicos | Renata Soares | 
+|17/09/2016| 1.0 | Adicionando tópicos | Renata Soares |
 |18/09/2016| 2.0 | Introdução, registro das partes interessadas, análise e avaliação das partes interessadas, requisitos de comunicação das partes interessadas, inter-relações e hierarquia entre parte interessadas e processo de gerenciamento das partes interessadas | Renata Soares |
 
 -----
@@ -46,7 +46,7 @@ As partes interessadas do projeto é constituída por quatro tipos: a equipe de 
 
 ### 3. Análise e Avaliação das Partes Interessadas
 
-A análise e avaliação das partes interessadas é realizada pela obtenção da média da importância deste membro para o projeto. A média da importância é a média aritmética das seguintes características: 
+A análise e avaliação das partes interessadas é realizada pela obtenção da média da importância deste membro para o projeto. A média da importância é a média aritmética das seguintes características:
 * **Interesse**: representa a preocupação em relação aos objetivos do projeto.
 * **Poder**: representa o nível de autoridade no projeto.
 * **Influência**: representa o engajamento ativo (efetuação dos serviços ou atividades com empenho) no projeto.
@@ -73,7 +73,7 @@ Todos esses valores possuem um intervalo limite de 0 á 10. A análise e avalia�
 | **15** | 10        | 3     | 10         | 6       | 7.25                  |
 | **16** | 10        | 10     | 10         | 10       | 10.00                  |
 
-### 4. Requisitos de Comunicação das Partes Interessadas 
+### 4. Requisitos de Comunicação das Partes Interessadas
 
 Todos as comunicações possuem as seguintes informações:
 
@@ -124,7 +124,7 @@ A relação entre as partes interessadas é representada por um tabela onde o n�
 As relações entre as organizações e a hierarquia dentro das mesmas estão ilustradas abaixo. Para facilitar a ilustração, as partes interessadas foram representadas como:
 
 * **JBB**: Representa a organização JBB (Jardim Botânico de Brasília) que engloba as partes interessadas com números identificadores de 1 á 2.
-* **UnB**: Representa a organização UnB (Universidade de Brasília) que engloba as partes interessadas com números identificadores de 4 á 15.
+* **UnB**: Representa a organização UnB (Universidade de Brasília) que engloba as partes interessadas com números identificadores de 4 á 16.
 * **Visitantes**: Representa os visitantes que são a parte interessada com número identificador 3.
 * **_Coaches_**: Representa os assessores do projeto que são as partes interessadas com números identificadores 4 e 5.
 * **GPP**: Representa a equipe de gerência do projeto que são as partes interessadas com número identificadores de 6 á 9.
