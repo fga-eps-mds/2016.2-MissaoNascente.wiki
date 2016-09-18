@@ -2,8 +2,8 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 05/09/2016 | 0.5 | Introdução e Tópicos 2 e 3 | João Vitor Araujo |
-| 05/09/2016 | 1.0 | Tópicos 4, 5 e 6 | Renata Soares |
+| 05/09/2016 | 1.0 | Introdução e Tópicos 2 e 3 | João Vitor Araujo |
+| 05/09/2016 | 2.0 | Métricas de desempenho de fornecedores, gerenciamento de mudanças e gerenciamento de aquisição  | Renata Soares |
 
 -----
 
