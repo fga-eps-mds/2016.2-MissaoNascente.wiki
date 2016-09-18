@@ -29,10 +29,10 @@
 Este documento tem como finalidade estabelecer a visão necessária para a organização e gerenciamento da equipe do projeto. A importância de ser concretizado advém do fato de que os membros da equipe são o principal recurso que agregam valor ao projeto por serem os responsáveis pelo desenvolvimento do aplicativo.
 
 #### 1.2 Escopo
-O plano de gerenciamento de recursos humanos está limitado ao projeto do NOME_DO_APP, e aos respectivos membros previamente determinados. Assim sendo, a proposta do documento se restringe a conseguir estabelecer papéis e responsabilidades e ao mesmo tempo garantir a interação entre todos.
+O plano de gerenciamento de recursos humanos está limitado ao projeto do Missão Nascente, e aos respectivos membros previamente determinados. Assim sendo, a proposta do documento se restringe a conseguir estabelecer papéis e responsabilidades e ao mesmo tempo garantir a interação entre todos.
 
 #### 1.3 Visão geral
-O plano está dividido em duas partes principais. Uma que elenca os papéis e responsabilidades, e outra que define melhor o gerenciamento de pessoal. Nessa última, embora se tenha diversos aspectos a serem planejados, para o escopo do projeto, apenas a necessidade de treinamento e a parte de reconhecimento e recompensas seram abordadados.
+O plano está dividido em duas partes principais. Uma que elenca os papéis e responsabilidades, e outra que define melhor o gerenciamento de pessoal. Nessa última, embora se tenha diversos aspectos a serem planejados, para o escopo do projeto, apenas a necessidade de treinamento e a parte de reconhecimento e recompensas serão abordados.
 
 #### 1.4 Referências bibliográficas
 * Plano Político Pedagógico da Engenharia de Software - UnB. Versão de 2011 com ênfases. Disponível em: [PPP Engenharia de Software](https://fga.unb.br/articles/0000/1608/ppp-esw-engenharia-de-software-versao-2011-com-enfases-.pdf). Acesso em 31 de agosto de 2016.
