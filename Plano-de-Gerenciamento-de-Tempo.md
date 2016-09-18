@@ -5,6 +5,8 @@
 | 06/09/2016 | 1.0 | Processo para o gerenciamento do cronograma do projeto e processo para a manutenção do cronograma | Renata Soares |
 | 06/09/2016 | 2.0 | Adicionando Introdução e Tópicos 3, 4 e 6 | João Vitor |
 | 15/09/2016 | 3.0 | Revisão | Renata Soares |
+| 18/05/09 | 4.0 | Arrumando o link do cronograma | Renata Soares|
+
 
 -----
 
@@ -79,7 +81,7 @@ O Índice de Desempenho de Prazos (_Schedule Performance Index_ ou SPI) é calcu
 
 ### 7. Cronograma do Projeto
 
-O cronograma do projeto foi construído na ferramenta _gantter_ que proporciona funcionalidades para construção de cronogramas de projetos baseada em nuvem e está disponível neste [_link_](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0B20CQGeW227jYlZ3SUh3X084Mnc#).  
+O cronograma do projeto foi construído na ferramenta _gantter_ que proporciona funcionalidades para construção de cronogramas de projetos baseada em nuvem e está disponível neste [_link_](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/Cronograma-JBB.png).  
 
 ### 8. Referências Bibliográficas
 
