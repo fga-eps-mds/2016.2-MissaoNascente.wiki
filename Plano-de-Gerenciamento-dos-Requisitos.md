@@ -9,14 +9,11 @@
 -----
 
 [1. Introdução](#1-introdução)  
-
 [2. Processo de coleta e de documentação dos requisitos](#2-processo-de-coleta-e-de-documentação-dos-requisitos)
-
 [3. Gerenciamento de priorização e configuração dos requisitos](#3-gerenciamento-de-priorização-e-configuração-dos-requisitos)
-
 [4. Matriz de rastreabilidade](#4-matriz-de-rastreabilidade)
-
-[5. Referências bibliográficas](#5-referências-bibliográficas)
+[5. Descrição dos problemas, necessidades, características, requisitos e casos de uso](#5-descrição-dos-problemas-necessidades-caractéristicas-requisitos-e-casos-de-uso]
+[6. Referências bibliográficas](#6-referências-bibliográficas)
 
 -----
 
@@ -65,7 +62,17 @@ git
 
 Na matriz, está representado a prioridade definida entre os casos de uso, sendo o [UC01] o primeiro a ser executado e o [UC12] o último.
 
-### 5. Referências bibliográficas
+### 5. Descrição dos problemas, necessidades, características, requisitos e casos de uso   
+| ID      | Problema | Descrição                                                                                                                                                                                                                                                                                                                                                     |
+|---------|----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **P1** | Ausência de Ludicidade na trilha | Esse problema representa a ausência de técnicas lúdicas como jogos na educação ambiental realizada na visita orientada à trilha do Jardim Botânico de Brasília. Atualmente, a visita é guiada por biólogos que relatam a ineficiência do compartilhamento de informações de forma verbal devido ao numeroso grupo de visitantes e a acústica ruim do local.   |
+
+| ID       | Necessidade                         | Descrição                                                                                                                                                      |
+|----------|-------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **N1.1** | Educação Ambiental                  | O Jardim Botânico de Brasília realiza visitas orientadas com a pretensão de  educar biologicamente os visitantes.                                              |
+| **N1.2** | Incentivo ao retorno dos visitantes | Atualmente, o retorno dos visitantes à trilha é escasso, fazendo com que ele perca informações aderentes á outros períodos sazionais diferentes de sua visita. |
+
+### 6. Referências bibliográficas
 
 * RUP. Conceitos: Rastreabilidade. Disponível em: http://www.funpar.ufpr.br:8080/rup/process/workflow/requirem/co_trace.htm. Acesso em 18 de setembro de 2016.
 
