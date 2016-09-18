@@ -2,18 +2,18 @@
 
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
-| 17/09/2016 | 1.0 | Adicionando Tópicos | Mateus Manuel |
+| 17/09/2016 | 1.0 | Adicionando Tópicos | Mateus Manuel |   
 | 18/09/2016 | 2.0 | Introdução, processo de coleta e de documentação dos requisitos, gerenciamento de priorização e configuração dos requisitos e matriz de rastreabilidade | Mateus Manuel |
 | 18/09/2016 | 3.0 | Revisão e descrição | Renata Soares |
 
 -----
 
-[1. Introdução](#1-introdução)  
-[2. Processo de coleta e de documentação dos requisitos](#2-processo-de-coleta-e-de-documentação-dos-requisitos)
-[3. Gerenciamento de priorização e configuração dos requisitos](#3-gerenciamento-de-priorização-e-configuração-dos-requisitos)
-[4. Matriz de rastreabilidade](#4-matriz-de-rastreabilidade)
-[5. Descrição dos problemas, necessidades, características, requisitos e casos de uso](#5-descrição-dos-problemas-necessidades-caractéristicas-requisitos-e-casos-de-uso]
-[6. Referências bibliográficas](#6-referências-bibliográficas)
+[1. Introdução](#1-introdução)   
+[2. Processo de coleta e de documentação dos requisitos](#2-processo-de-coleta-e-de-documentação-dos-requisitos)   
+[3. Gerenciamento de priorização e configuração dos requisitos](#3-gerenciamento-de-priorização-e-configuração-dos-requisitos)   
+[4. Matriz de rastreabilidade](#4-matriz-de-rastreabilidade)   
+[5. Descrição dos Elementos da Matriz](#5-descrição-dos-elementos-da-matriz]   
+[6. Referências bibliográficas](#6-referências-bibliográficas)   
 
 -----
 
@@ -62,7 +62,7 @@ git
 
 Na matriz, está representado a prioridade definida entre os casos de uso, sendo o [UC01] o primeiro a ser executado e o [UC12] o último.
 
-### 5. Descrição dos problemas, necessidades, características, requisitos e casos de uso   
+### 5. Descrição dos elementos da matriz
 
 Nas tabelas abaixo, estão descritas as informações (ID e descrição) de todos os problemas, necessidades, características, requisitos e casos de uso que estão na matriz de rastreabilidade de requisitos:
 
