@@ -3,22 +3,25 @@
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
 |17/09/2016| 1.0 | Adicionando tópicos | Renata Soares | 
+|18/09/2016| 2.0 | Introdução, registro das partes interessadas, análise e avaliação das partes interessadas, requisitos de comunicação das partes interessadas, inter-relações e hierarquia entre parte interessadas e processo de gerenciamento das partes interessadas | Renata Soares |
 
 -----
 
 [1. Introdução](#1-introdução)   
-[2. Registro das partes interessadas](#2-registro-das-partes-interessadas)    
-[3. Análise e avaliação das partes interessadas](#3-análise-e-avaliação-das-partes-interessadas)      
+[2. Registro das Partes Interessadas](#2-registro-das-partes-interessadas)    
+[3. Análise e Avaliação das Partes Interessadas](#3-análise-e-avaliação-das-partes-interessadas)      
 [4. Requisitos de comunicação das Partes Interessadas](#4-requisitos-de-comunicação-das-partes-interessadas)   
-[5. Inter-relações e sobreposições entre Partes Interessadas](#5-inter-relações-e-sobreposições-entre-partes-interessadas)   
-[6. Procedimentos organizacionais relacionados](#6-procedimentos-organizacionais-relacionados)   
-[7. Processos relacionados à estratégia para gerenciamento das Partes Interessadas](#7-processo-relacionados-à-estratégia-para-gerenciamento-das-partes-interessadas)   
-[8. Referências bibliográficas](#8-referências-bibliográficas)   
+[5. Inter-relações e Hierarquia entre Partes Interessadas](#5-inter-relações-e-hierarquia-entre-partes-interessadas)   
+[6. Processo de Gerenciamento das Partes Interessadas](#6-processo-de-gerenciamento-das-partes-interessadas)   
+[7. Referências Bibliográficas](#7-referências-bibliográficas)   
 
 -----
 
 ### 1. Introdução
-### 2. Registro das partes interessadas
+
+As partes interessadas do projeto são pessoas envolvidas direta ou indiretamente no projeto. Todas as informações e os planejamentos acerca das parte interessadas do projeto do aplicativo Missão Nascente estão neste documento.
+
+### 2. Registro das Partes Interessadas
 
 As partes interessadas do projeto é constituída por quatro tipos: a equipe de gerência do projeto, os clientes, os assessores, os visitantes da trilha e a equipe de desenvolvimento de _software_. No total, o projeto possui 16 partes interessadas, sendo quatro integrantes da equipe de gerência, dois clientes, dois assessores, um registro representando os visitantes da trilha do Jardim Botânico de Brasília, seis integrantes da equipe de desenvolvimento de _software_ e uma orientadora do projeto. O registro agrupa informações relevantes de cada membro (parte interessada) do projeto. As informações são o ID que é um número identificar do membro, o tipo que pode ser classificado como interno ou externo á organização onde é realizado o projeto, o nome do membro, o nome da organização a qual ele pertence, a posição dele nesta organização, o principal papel no projeto, a principal responsabilidade no projeto e o _e-mail_ para contato. Essas informações estão descritas para cada membro na tabela abaixo:
 
@@ -41,7 +44,7 @@ As partes interessadas do projeto é constituída por quatro tipos: a equipe de 
 | **15** | Interno | Ronyell Henrique dos Santos       | Universidade de Brasília    | Estudante                    | Desenvolvedor              | Produzir produtos de projeto relacionados ao desenvolvimento de _software_.                                                                                        | ronyellhenrique@gmail.com   |
 | **16** | Interno | Carla Silva Rocha Aguiar   | Universidade de Brasília    | Professora               | Orientadora            | Orientar todas as partes interessadas da Universidade de Brasília                              |  rocha.carla@gmail.com  |
 
-### 3. Análise e avaliação das Partes Interessadas
+### 3. Análise e Avaliação das Partes Interessadas
 
 A análise e avaliação das partes interessadas é realizada pela obtenção da média da importância deste membro para o projeto. A média da importância é a média aritmética das seguintes características: 
 * **Interesse**: representa a preocupação em relação aos objetivos do projeto.
@@ -70,7 +73,7 @@ Todos esses valores possuem um intervalo limite de 0 á 10. A análise e avalia�
 | **15** | 10        | 3     | 10         | 6       | 7.25                  |
 | **16** | 10        | 10     | 10         | 10       | 10.00                  |
 
-### 4. Requisitos de comunicação das Partes Interessadas 
+### 4. Requisitos de Comunicação das Partes Interessadas 
 
 Todos as comunicações possuem as seguintes informações:
 
@@ -116,9 +119,9 @@ A relação entre as partes interessadas é representada por um tabela onde o n�
 | **16** | **                                                                      | **                                | Acessa os arquivos.            | Acessa os arquivos.            | **                                | **                                | **                                | **                                |
 
 
-### 5. Inter-relações e sobreposições entre Partes Interessadas
+### 5. Inter-relações e Hierarquia entre Partes Interessadas
 
-As relações entre as organizações e a hierarquia dentro da mesma estão ilustradas abaixo. Para facilitar a ilustração, as partes interessadas foram representadas como:
+As relações entre as organizações e a hierarquia dentro das mesmas estão ilustradas abaixo. Para facilitar a ilustração, as partes interessadas foram representadas como:
 
 * **JBB**: Representa a organização JBB (Jardim Botânico de Brasília) que engloba as partes interessadas com números identificadores de 1 á 2.
 * **UnB**: Representa a organização UnB (Universidade de Brasília) que engloba as partes interessadas com números identificadores de 4 á 15.
@@ -135,8 +138,22 @@ O relacionamento direto entre as partes interessadas estão ilustradas abaixo, a
 
 ![Interrelacao](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/interrelacao.png)
 
+### 6. Processos de Gerenciamento das Partes Interessadas
 
-### 6. Procedimentos organizacionais relacionados
-### 7. Processos relacionados à estratégia para gerenciamento das Partes Interessadas
-### 8. Referências bibliográficas
+O processo de gerenciamento das partes interessadas está representado abaixo:
 
+![Processo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/ppi.png)
+
+Descrição das atividades do processo:
+
+* **Identificar as partes interessadas**: Nesta atividade, a equipe de gerência deve identificar todas as partes interessadas do projeto.   
+* **Registrar as partes interessadas**: Após identificar todas as partes interessadas, deve-se registrá-las de acordo com as informações explicitadas no tópico Registro das Partes Interessadas.   
+* **Analisar e Avaliar as partes interessadas**: Cada parte interessada deve ser avaliada de acordo com a sua média de importância no projeto. As informações necessárias para o cálculo e o cálculo estão explicitados no tópico Análise e avaliação das Partes Interessadas.   
+* **Planejar as comunicações entre as partes interessadas**: A equipe de gerência deve identificar todas as comunicações necessárias e relacioná-las com as partes interessadas.   
+* **Planejar engajamento**: A equipe de gerência deve planejar estratégias para engajamento das partes interessadas. Essas estratégias estão descritas no [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos).    
+* **Planejar estratégia para quebra de resistências**: A equipe de gerência deve planejar estratégias para a quebra de resistências do projeto. Todas as possíveis resistências (riscos) e ações para saná-las estão no [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Riscos)    
+* **Controlar**: Nessa atividade, a equipe de gerência deve monitorar o relacionamento, a comunicação e o engajamento das partes interessadas.
+
+### 7. Referências Bibliográficas
+
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: _Project Management Institute_, 2013.
