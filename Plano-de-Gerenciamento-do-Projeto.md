@@ -5,7 +5,7 @@
 |:----:|:------:|:---------:|:-----:|
 | 15/09/2016 | 1.0 | Estrutura de tópicos | João Vitor Araujo |
 | 16/09/2016 | 2.0 | Linha de base do tempo | Sabryna Sousa |
-| 18/09/2016 | 3.0 | Plano de gerenciamento de configuração, linha de base do escopo | Renata Soares |
+| 18/09/2016 | 3.0 | Plano de gerenciamento de configuração, linha de base do escopo e comunicação entre as partes interessadas | Renata Soares |
 
 -----
 
@@ -45,6 +45,8 @@ No código, será realizado um controle de versão de forma que todos os integra
 ## 6. Manutenção da Integridade das Linhas de Base
 
 ## 7. Comunicação entre as Partes Interessadas
+
+A comunicação entre as partes interessadas está descrita no [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas).
 
 ## 8. Linha de Base do Escopo
 
