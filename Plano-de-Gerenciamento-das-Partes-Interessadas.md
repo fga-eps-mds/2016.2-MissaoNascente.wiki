@@ -39,6 +39,7 @@ As partes interessadas do projeto é constituída por quatro tipos: a equipe de 
 | **13** | Interno | João Paulo Nunes Soares           | Universidade de Brasília    | Estudante                    | Desenvolvedor              | Produzir produtos de projeto relacionados ao desenvolvimento de _software_.                                                                                        | joaopaulo331.2@gmail.com    |
 | **14** | Interno | Roger da Silva Lenke              | Universidade de Brasília    | Estudante                    | Desenvolvedor              | Produzir produtos de projeto relacionados ao desenvolvimento de _software_.                                                                                        | rogerlenke@gmail.com        |
 | **15** | Interno | Ronyell Henrique dos Santos       | Universidade de Brasília    | Estudante                    | Desenvolvedor              | Produzir produtos de projeto relacionados ao desenvolvimento de _software_.                                                                                        | ronyellhenrique@gmail.com   |
+| **16** | Interno | Carla Silva Rocha Aguiar   | Universidade de Brasília    | Professora               | Orientadora            | Orientar todas as partes interessadas da Universidade de Brasília                              |    |
 
 ### 3. Análise e avaliação das Partes Interessadas
 
@@ -114,6 +115,16 @@ A relação entre as partes interessadas é representada por um tabela onde o n�
 
 
 ### 5. Inter-relações e sobreposições entre Partes Interessadas
+
+As relações entre as organizações e a hierarquia dentro da mesma estão ilustradas abaixo. Para facilitar a ilustração, as partes interessadas foram representadas como:
+
+* JBB: Representa a organização JBB (Jardim Botânico de Brasília) que engloba as partes interessadas com números identificadores de 1 á 2.
+* UnB: Representa a organização UnB (Universidade de Brasília) que engloba as partes interessadas com números identificadores de 4 á 15.
+* Visitantes: Representa os visitantes que são a parte interessada com número identificador 3.
+* _Coaches_: Representa os assessores do projeto que são as partes interessadas com números identificadores 4 e 5.
+* GPP: Representa a equipe de gerência do projeto que são as partes interessadas com número identificadores de 6 á 9.
+* MDS: Representa a equipe de desenvolvimento de _software_ que são as partes interessadas com número identificadores de 10 á 15.
+
 ### 6. Procedimentos organizacionais relacionados
 ### 7. Processos relacionados à estratégia para gerenciamento das Partes Interessadas
 ### 8. Referências bibliográficas
