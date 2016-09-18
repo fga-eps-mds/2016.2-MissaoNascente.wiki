@@ -39,7 +39,7 @@ As partes interessadas do projeto é constituída por quatro tipos: a equipe de 
 | **13** | Interno | João Paulo Nunes Soares           | Universidade de Brasília    | Estudante                    | Desenvolvedor              | Produzir produtos de projeto relacionados ao desenvolvimento de _software_.                                                                                        | joaopaulo331.2@gmail.com    |
 | **14** | Interno | Roger da Silva Lenke              | Universidade de Brasília    | Estudante                    | Desenvolvedor              | Produzir produtos de projeto relacionados ao desenvolvimento de _software_.                                                                                        | rogerlenke@gmail.com        |
 | **15** | Interno | Ronyell Henrique dos Santos       | Universidade de Brasília    | Estudante                    | Desenvolvedor              | Produzir produtos de projeto relacionados ao desenvolvimento de _software_.                                                                                        | ronyellhenrique@gmail.com   |
-| **16** | Interno | Carla Silva Rocha Aguiar   | Universidade de Brasília    | Professora               | Orientadora            | Orientar todas as partes interessadas da Universidade de Brasília                              |    |
+| **16** | Interno | Carla Silva Rocha Aguiar   | Universidade de Brasília    | Professora               | Orientadora            | Orientar todas as partes interessadas da Universidade de Brasília                              |  rocha.carla@gmail.com  |
 
 ### 3. Análise e avaliação das Partes Interessadas
 
@@ -125,7 +125,16 @@ As relações entre as organizações e a hierarquia dentro da mesma estão ilus
 * **Visitantes**: Representa os visitantes que são a parte interessada com número identificador 3.
 * **_Coaches_**: Representa os assessores do projeto que são as partes interessadas com números identificadores 4 e 5.
 * **GPP**: Representa a equipe de gerência do projeto que são as partes interessadas com número identificadores de 6 á 9.
-* **MDS**: Representa a equipe de desenvolvimento de _software_ que são as partes interessadas com número identificadores de 10 á 15.
+* **MDS**: Representa a equipe de desenvolvimento de _software_ que são as partes interessadas com número identificadores de 10 á 15.    
+
+As hierarquias das duas organizações participantes do projeto estão ilustradas abaixo:   
+
+![Hierarquia](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/hierarquia.png)
+
+O relacionamento direto entre as partes interessadas estão ilustradas abaixo, a parte interessada que está ligada com o fim da seta comunica-se diretamente com as partes interessadas ligadas com a ponta da seta. Todas as partes interessadas se comunicam indiretamente no projeto.
+
+![Interrelacao](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/interrelacao.png)
+
 
 ### 6. Procedimentos organizacionais relacionados
 ### 7. Processos relacionados à estratégia para gerenciamento das Partes Interessadas
