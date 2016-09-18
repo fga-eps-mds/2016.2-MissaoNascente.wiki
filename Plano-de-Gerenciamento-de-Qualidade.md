@@ -2,8 +2,8 @@
 
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
-|07/09/2016 |  0.5   | Introdução e Processo de Qualidade | Sabryna |
-|07/09/2016 |  0.8  | Frequência de análise,  ferramentas e métricas | Mateus Manuel |
+|07/09/2016 |  1.0   | Introdução e Processo de Qualidade | Sabryna Sousa |
+|07/09/2016 |  2.0 | Frequência de análise,  ferramentas e métricas | Mateus Manuel |
 
 -----
 
