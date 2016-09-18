@@ -2,13 +2,13 @@
 
 |    Data    |  Versão  |          Descrição          |     Autor     |
 |:----------:|:--------:|:---------------------------:|:-------------:|
-| 01/09/2016 |   0.1    |      Início do documento    |  Roger Lenke  |
-| 01/09/2016 |   0.2    |    Adicionando Usabilidade  |  João Paulo Nunes Soares|
-| 01/09/2016 |   0.3    |    Adicionando Suportabilidade  |  Ronyell Henrique |
-| 01/09/2016 |   0.4    |    Adicionando Restrições de Design  |  Allan Jefrey |
-| 01/09/2016 |   0.5    |   Adicionando Interfaces  |  Hugo Alves |
-| 01/09/2016 | 0.6 | Adicionando Requisitos de Licenciamento | Roger Lenke |
-| 01/09/2016 | 0.7 | Adicionando Introdução | Igor Gabriel |
+| 01/09/2016 |   1.0    |      Início do documento    |  Roger Lenke  |
+| 01/09/2016 |   2.0    |    Adicionando Usabilidade  |  João Paulo Nunes Soares|
+| 01/09/2016 |   3.0    |    Adicionando Suportabilidade  |  Ronyell Henrique |
+| 01/09/2016 |   4.0    |    Adicionando Restrições de Design  |  Allan Jefrey |
+| 01/09/2016 |   5.0    |   Adicionando Interfaces  |  Hugo Alves |
+| 01/09/2016 | 6.0 | Adicionando Requisitos de Licenciamento | Roger Lenke |
+| 01/09/2016 | 7.0 | Adicionando Introdução | Igor Gabriel |
 
 ----
 [1. Introdução](#1-introdução)  
@@ -23,11 +23,11 @@
 
 ### 1. Introdução
 ####1.1. Finalidade
-<p align ="justify">A finalidade deste documento é listar os requisitos do (NOME DO APP) que não estão explicitamente expostos no Documento de Arquitetura ou no Documento de Especificação de Casos de Uso.
+<p align ="justify">A finalidade deste documento é listar os requisitos do Missão Nascente que não estão explicitamente expostos no Documento de Arquitetura ou no Documento de Especificação de Casos de Uso.
 
 ####1.2. Escopo
 
-<p align ="justify">Os requisitos não funcionais aqui descritos são referentes ao (NOME DO APP), no qual tem como objetivo aumentar a interação dos visitantes da Trilha da Nascente do Córrego Cabeça de Veado com o ambiente ao seu redor, promovendo a transmissão de conhecimento sobre o cerrado e competição saudável entre os usuários.
+<p align ="justify">Os requisitos não funcionais aqui descritos são referentes ao Missão Nascente, no qual tem como objetivo aumentar a interação dos visitantes da Trilha da Nascente do Córrego Cabeça de Veado com o ambiente ao seu redor, promovendo a transmissão de conhecimento sobre o cerrado e competição saudável entre os usuários.
 
 ####1.3. Definições, Acrônimos e Abreviações
  * <p align ="justify">**Almanaque**: Palavra utilizada para se referir a coleção de elementos registrados pelo usuário.
@@ -100,4 +100,4 @@
 
 <br>
 ### 6. Requisitos de Licenciamento
-<p align = "justify">A funcionalidade do (NOME DO APP) é garantida apenas para os exploradores, sendo a exploração reduzida a área do Jardim Botânico de Brasília. O uso deste para outros fins não é assegurado pelos desenvolvedores.
+<p align = "justify">A funcionalidade do Missão Nascente é garantida apenas para os exploradores, sendo a exploração reduzida a área do Jardim Botânico de Brasília. O uso deste para outros fins não é assegurado pelos desenvolvedores.
