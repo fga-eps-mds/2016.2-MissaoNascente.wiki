@@ -84,7 +84,7 @@ Todos as comunicações possuem as seguintes informações:
 * **Periocidade**: frequência da realização da comunicação.
 * **Armazenamento**: como a comunicação é armazenada.
 
-As informações estão relacionadas com as comunicações na tabela abaixo:    
+As informações das comunicações estão representadas na tabela abaixo:    
 
 | ID    | Descrição                                          | Idioma           | Canal          | Periocidade | Recursos Alocados                                                                     | Armazenamento                       |
 |-------|----------------------------------------------------|------------------|----------------|-------------|---------------------------------------------------------------------------------------|-------------------------------------|
