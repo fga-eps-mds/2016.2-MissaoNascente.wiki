@@ -26,7 +26,7 @@
 
 ### 1. Introdução
 
-Segundo o PMBOK, o gerenciamento de qualidade tem como objetivo conduzir um projeto de maneira que seja satisfeito às necessidades para a quais foi concebido. Assim sendo, a qualidade de um projeto é um fator primordial e por isso deve ser contínua. Logo, este documento tem por objetivo descrever o planejamento e gerenciamento de qualidade que irá ocorrer durante a execução do NOMEDOAPP.
+Segundo o PMBOK, o gerenciamento de qualidade tem como objetivo conduzir um projeto de maneira que seja satisfeito às necessidades para a quais foi concebido. Assim sendo, a qualidade de um projeto é um fator primordial e por isso deve ser contínua. Logo, este documento tem por objetivo descrever o planejamento e gerenciamento de qualidade que irá ocorrer durante a execução do Missão Nascente.
 
 ### 2. Processo de qualidade
 
