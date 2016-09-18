@@ -1,6 +1,6 @@
 ### 1. Informações Principais
 ####1. Descrição
-<p align = "justify">Este caso de uso é destinado aos usuários que desejam usufruir das funcionalidades do (NOME DO APP). Para tal, estes terão que acessar o aplicativo com a conta que registraram, fornecendo _e-mail_ e senha.
+<p align = "justify">Este caso de uso é destinado aos usuários que desejam usufruir das funcionalidades do Missão Nascente. Para tal, estes terão que acessar o aplicativo com a conta que registraram, fornecendo _e-mail_ e senha.
 ####2. Atores
 <p align = "justify">Explorador.
 ###2. Fluxo de Eventos
