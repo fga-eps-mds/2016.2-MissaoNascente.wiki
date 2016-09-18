@@ -20,7 +20,7 @@
 ### 1. Introdução
 ### 2. Registro das partes interessadas
 
-As partes interessadas do projeto é constituída por quatro tipos: a equipe de gerência do projeto, os clientes, os assessores, os visitantes da trilha e a equipe de desenvolvimento de _software_. N0 total, o projeto possui 15 partes interessadas, sendo quatro integrantes da equipe de gerência, dois clientes, dois assessores, um registro representando os visitantes da trilha do Jardim Botânico de Brasília e seis integrantes da equipe de desenvolvimento de _software_. O registro agrupa informações relevantes de cada membro (parte interessada) do projeto. As informações são o ID que é um número identificar do membro, o tipo que pode ser classificado como interno ou externo á organização onde é realizado o projeto, o nome do membro, o nome da organização a qual ele pertence, a posição dele nesta organização, o principal papel no projeto, a principal responsabilidade no projeto e o _e-mail_ para contato. Essas informações estão descritas para cada membro na tabela abaixo:
+As partes interessadas do projeto é constituída por quatro tipos: a equipe de gerência do projeto, os clientes, os assessores, os visitantes da trilha e a equipe de desenvolvimento de _software_. No total, o projeto possui 16 partes interessadas, sendo quatro integrantes da equipe de gerência, dois clientes, dois assessores, um registro representando os visitantes da trilha do Jardim Botânico de Brasília, seis integrantes da equipe de desenvolvimento de _software_ e uma orientadora do projeto. O registro agrupa informações relevantes de cada membro (parte interessada) do projeto. As informações são o ID que é um número identificar do membro, o tipo que pode ser classificado como interno ou externo á organização onde é realizado o projeto, o nome do membro, o nome da organização a qual ele pertence, a posição dele nesta organização, o principal papel no projeto, a principal responsabilidade no projeto e o _e-mail_ para contato. Essas informações estão descritas para cada membro na tabela abaixo:
 
 | ID     | Tipo    | Nome                              |         Organização         | Posição na organização       | Principal papel no projeto | Principal responsabilidade no projeto                                                                                                                              | _E-mail_                    |
 |--------|---------|-----------------------------------|:---------------------------:|------------------------------|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------|
@@ -46,7 +46,7 @@ As partes interessadas do projeto é constituída por quatro tipos: a equipe de 
 A análise e avaliação das partes interessadas é realizada pela obtenção da média da importância deste membro para o projeto. A média da importância é a média aritmética das seguintes características: 
 * **Interesse**: representa a preocupação em relação aos objetivos do projeto.
 * **Poder**: representa o nível de autoridade no projeto.
-* **Influência**: representa o engajamento ativo (efetuação das atividades com empenho) no projeto.
+* **Influência**: representa o engajamento ativo (efetuação dos serviços ou atividades com empenho) no projeto.
 * **Impacto**: representa o nível do impacto nas decisões de mudanças no planejamento e/ou na execução do projeto.   
 
 Todos esses valores possuem um intervalo limite de 0 á 10. A análise e avaliação das partes interessadas do projeto estão descritas para cada membro na tabela abaixo:   
@@ -68,6 +68,7 @@ Todos esses valores possuem um intervalo limite de 0 á 10. A análise e avalia�
 | **13** | 10        | 3     | 10         | 6       | 7.25                  |
 | **14** | 10        | 3     | 10         | 6       | 7.25                  |
 | **15** | 10        | 3     | 10         | 6       | 7.25                  |
+| **16** | 10        | 10     | 10         | 10       | 10.00                  |
 
 ### 4. Requisitos de comunicação das Partes Interessadas 
 
@@ -112,18 +113,19 @@ A relação entre as partes interessadas é representada por um tabela onde o n�
 | **13** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | Possível participante da reunião. | Possível participante da reunião. | Possível participante da reunião. |
 | **14** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | Possível participante da reunião. | Possível participante da reunião. | Possível participante da reunião. |
 | **15** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | Possível participante da reunião. | Possível participante da reunião. | Possível participante da reunião. |
+| **16** | **                                                                      | **                                | Acessa os arquivos.            | Acessa os arquivos.            | **                                | **                                | **                                | **                                |
 
 
 ### 5. Inter-relações e sobreposições entre Partes Interessadas
 
 As relações entre as organizações e a hierarquia dentro da mesma estão ilustradas abaixo. Para facilitar a ilustração, as partes interessadas foram representadas como:
 
-* JBB: Representa a organização JBB (Jardim Botânico de Brasília) que engloba as partes interessadas com números identificadores de 1 á 2.
-* UnB: Representa a organização UnB (Universidade de Brasília) que engloba as partes interessadas com números identificadores de 4 á 15.
-* Visitantes: Representa os visitantes que são a parte interessada com número identificador 3.
-* _Coaches_: Representa os assessores do projeto que são as partes interessadas com números identificadores 4 e 5.
-* GPP: Representa a equipe de gerência do projeto que são as partes interessadas com número identificadores de 6 á 9.
-* MDS: Representa a equipe de desenvolvimento de _software_ que são as partes interessadas com número identificadores de 10 á 15.
+* **JBB**: Representa a organização JBB (Jardim Botânico de Brasília) que engloba as partes interessadas com números identificadores de 1 á 2.
+* **UnB**: Representa a organização UnB (Universidade de Brasília) que engloba as partes interessadas com números identificadores de 4 á 15.
+* **Visitantes**: Representa os visitantes que são a parte interessada com número identificador 3.
+* **_Coaches_**: Representa os assessores do projeto que são as partes interessadas com números identificadores 4 e 5.
+* **GPP**: Representa a equipe de gerência do projeto que são as partes interessadas com número identificadores de 6 á 9.
+* **MDS**: Representa a equipe de desenvolvimento de _software_ que são as partes interessadas com número identificadores de 10 á 15.
 
 ### 6. Procedimentos organizacionais relacionados
 ### 7. Processos relacionados à estratégia para gerenciamento das Partes Interessadas
