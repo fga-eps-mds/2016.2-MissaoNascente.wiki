@@ -6,11 +6,12 @@
 |29/08/2016| 2.0 |Adicionando as imagens| Renata Soares|
 |29/08/2016| 3.0 |Processo para definição do escopo do projeto, processo para criação, aprovação e manutenção da EAP, processo de aceitação das entregas e plano de gerenciamento de mudanças de escopo| Renata Soares|
 |29/08/2016| 4.0 |Introdução| Renata Soares|
+|19/08/2016| 5.0 | Revisão | Renata Soares |
 
 -----
 
 [1. Introdução](#1-introdução)   
-[2. Objetivos gerais e específicos do projeto](#2-objetivos-gerais-e-especificos-do-projeto)
+[2. Objetivos gerais e específicos do projeto](#2-objetivos-gerais-e-especificos-do-projeto)   
 [3. Processo para definição do escopo do projeto](#3-processo-para-definição-da-declaração-de-escopo-do-projeto)   
 [4. Processo para criação, aprovação e manutenção da EAP](#4-processos-para-criação-aprovação-e-manutenção-da-EAP)   
 [5. Processo de aceitação das entregas](#5-processos-de-aceitação-das-entregas)  
