@@ -22,9 +22,7 @@
 
 :white_check_mark: [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Riscos)
 
-:x: [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
-
-:x: [Plano de Gerenciamento da Integração do Projeto](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-da-Integra%C3%A7%C3%A3o-do-Projeto)
+:ballot_box_with_check: [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
 
 :white_check_mark: [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Qualidade)
 
