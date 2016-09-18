@@ -2,10 +2,10 @@
 
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
-|29/08/2016| 0.1 |Adicionando os tópicos ao documento| Renata Soares|
-|29/08/2016| 0.2 |Adicionando as imagens| Renata Soares|
-|29/08/2016| 0.3 |Processo para definição do escopo do projeto, processo para criação, aprovação e manutenção da EAP, processo de aceitação das entregas e plano de gerenciamento de mudanças de escopo| Renata Soares|
-|29/08/2016| 0.4 |Introdução| Renata Soares|
+|29/08/2016| 1.0 |Adicionando os tópicos ao documento| Renata Soares|
+|29/08/2016| 2.0 |Adicionando as imagens| Renata Soares|
+|29/08/2016| 3.0 |Processo para definição do escopo do projeto, processo para criação, aprovação e manutenção da EAP, processo de aceitação das entregas e plano de gerenciamento de mudanças de escopo| Renata Soares|
+|29/08/2016| 4.0 |Introdução| Renata Soares|
 
 -----
 
