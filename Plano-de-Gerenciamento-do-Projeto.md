@@ -3,9 +3,9 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 15/09/2016 | 1.0 | Estrutura de Tópicos | João Vitor Araujo |
-| 16/09/2016 | 2.0 | Linha de Base do Tempo | Sabryna Sousa |
-| 18/09/2016 | 3.0 | Plano de Gerenciamento de Configuração | Renata Soares |
+| 15/09/2016 | 1.0 | Estrutura de tópicos | João Vitor Araujo |
+| 16/09/2016 | 2.0 | Linha de base do tempo | Sabryna Sousa |
+| 18/09/2016 | 3.0 | Plano de gerenciamento de configuração, linha de base do escopo | Renata Soares |
 
 -----
 
@@ -47,6 +47,8 @@ No código, será realizado um controle de versão de forma que todos os integra
 ## 7. Comunicação entre as Partes Interessadas
 
 ## 8. Linha de Base do Escopo
+
+A declaração de escopo do projeto e os processos que o envolvem encontram-se no [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Escopo) e a listagem das tarefas do projeto organizadas de forma hierárquica encontra-se na [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Estrutura-Anal%C3%ADtica-do-Projeto).
 
 ## 9. Linha de Base do Tempo
 
