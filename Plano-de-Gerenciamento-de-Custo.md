@@ -25,7 +25,7 @@
 
 ## 1. Introdução
 
-Este documento tem como objetivo apresentar o Plano de Gerenciamento de Custo do desenvolvimento do aplicativo (NOME DO APP). Os tópicos abordados nesse plano são os processos de gerenciamento de custo, unidades de medidas e precisão, procedimentos organizacionais associados, regras de medição de desempenho e formatos de relatório.
+Este documento tem como objetivo apresentar o Plano de Gerenciamento de Custo do desenvolvimento do aplicativo Missão Nascente. Os tópicos abordados nesse plano são os processos de gerenciamento de custo, unidades de medidas e precisão, procedimentos organizacionais associados, regras de medição de desempenho e formatos de relatório.
 
 ## 2. Processos de Gerenciamento de Custo
 
