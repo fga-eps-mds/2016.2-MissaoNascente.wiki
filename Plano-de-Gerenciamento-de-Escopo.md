@@ -15,7 +15,7 @@
 [3. Processo para definição do escopo do projeto](#3-processo-para-definição-da-declaração-de-escopo-do-projeto)   
 [4. Processo para criação, aprovação e manutenção da EAP](#4-processos-para-criação-aprovação-e-manutenção-da-EAP)   
 [5. Processo de aceitação das entregas](#5-processos-de-aceitação-das-entregas)  
-[6. Plano de gerenciamento de mudanças de escopo](#6-plano-de-gerenciamento-de-mudanças-de-escopo)
+[6. Plano de gerenciamento de mudanças de escopo](#6-plano-de-gerenciamento-de-mudanças-de-escopo)   
 [7. Referências Bibliográficas](#7-referências-bibliográficas)
 
 -----
