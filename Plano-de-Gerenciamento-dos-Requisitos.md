@@ -2,7 +2,7 @@
 
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
-| 17/09/2016 | 0.1 | Adicionando Tópicos | Mateus Manuel |
+| 17/09/2016 | 1.0 | Adicionando Tópicos | Mateus Manuel |
 
 -----
 
