@@ -68,10 +68,10 @@ A seguir são apresentadas as descrições dos casos de uso:
 <p align = "justify">Este caso de uso permite ao usuário realizar o _login_ no sistema.
 * **UC03 - Acessar Almanaque**
 <p align = "justify">Este caso de uso permite ao usuário acessar seu almanaque, que irá conter todos os seus elementos registrados até o momento.
-* **UC04 - Registrar Elemento**
-<p align = "justify">Este caso de uso permite ao usuário registrar um elemento da Trilha da Nascente do Córrego Cabeça de Veado.
-* **UC05 - Acessar Elemento**
+* **UC04 - Acessar Elemento**
 <p align = "justify">Este caso de uso permite ao usuário acessar um elemento registrado específico, podendo assim ler suas informações.
+* **UC05 - Registrar Elemento**
+<p align = "justify">Este caso de uso permite ao usuário registrar um elemento da Trilha da Nascente do Córrego Cabeça de Veado.
 * **UC06 - Realizar Aventura**
 <p align = "justify">Este caso de uso permite ao usuário iniciar o percurso da Trilha da Nascente do Córrego Cabeça de Veado, guiado por professores virtuais.
 * **UC07 - Acessar _Ranking_**
