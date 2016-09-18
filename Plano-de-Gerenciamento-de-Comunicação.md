@@ -3,9 +3,9 @@
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
 |22/08/2016 |  1.0   | Versão Inicial| Sabryna |
-|23/08/2016 |  1.1   | Comunicação interna e externa, ferramentas de comunicação | Sabryna |
-|24/08/2016| 1.2 | Revisão| Renata|
-|31/08| 1.3 | Comunicação interna | Sabryna
+|23/08/2016 |  2.0   | Comunicação interna e externa, ferramentas de comunicação | Sabryna |
+|24/08/2016| 3.0 | Revisão| Renata Soares |
+|31/08/2016 | 4.0 | Comunicação interna | Sabryna
 
 -----
 
