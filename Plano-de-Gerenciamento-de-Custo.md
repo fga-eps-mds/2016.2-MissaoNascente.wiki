@@ -4,12 +4,12 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 01/09/2016 | 0.1 | Estrutura de Tópicos | João Vitor Araujo |
-| 02/09/2016 | 0.2 | Iniciando Processos de Gerenciamento de Custo | João Vitor Araujo |
-| 06/09/2016 | 0.3 | Finalizando Processos de Gerenciamento de Custo | João Vitor Araujo |
-| 06/09/2016 | 0.4 | Adicionando Unidades de Medida e Precisão | João Vitor Araujo |
-| 06/09/2016 | 0.6 | Adicionando Procedimentos Organizacionais Associados | João Vitor Araujo |
-| 06/09/2016 | 1.0 | Adicionando Regras de Medição de Desempenho | João Vitor Araujo |
+| 01/09/2016 | 1.0 | Estrutura de Tópicos | João Vitor Araujo |
+| 02/09/2016 | 2.0 | Processos de Gerenciamento de Custo | João Vitor Araujo |
+| 06/09/2016 | 3.0 | Processos de Gerenciamento de Custo | João Vitor Araujo |
+| 06/09/2016 | 4.0 | Unidades de Medida e Precisão | João Vitor Araujo |
+| 06/09/2016 | 5.0 | Procedimentos Organizacionais Associados | João Vitor Araujo |
+| 06/09/2016 | 6.0 | Regras de Medição de Desempenho | João Vitor Araujo |
 
 
 -----
