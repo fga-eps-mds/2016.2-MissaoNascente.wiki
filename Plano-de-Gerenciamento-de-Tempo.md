@@ -5,7 +5,7 @@
 | 06/09/2016 | 1.0 | Processo para o gerenciamento do cronograma do projeto e processo para a manutenção do cronograma | Renata Soares |
 | 06/09/2016 | 2.0 | Adicionando Introdução e Tópicos 3, 4 e 6 | João Vitor |
 | 15/09/2016 | 3.0 | Revisão | Renata Soares |
-| 18/05/09 | 4.0 | Arrumando o link do cronograma | Renata Soares|
+| 18/05/2016 | 4.0 | Arrumando o link do cronograma | Renata Soares|
 
 
 -----
