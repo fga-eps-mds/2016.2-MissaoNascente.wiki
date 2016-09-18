@@ -8,6 +8,7 @@
 | 24/08/2016 | 4.0 | Objetivo do Projeto e Resumo do Orçamento | João Vitor Araujo |
 | 26/08/2016 | 5.0 | Requisitos de alto nível | Sabryna Sousa |
 | 28/08/2016 | 6.0 | Atualizando Resumo do Orçamento e Justificativa do Projeto | João Vitor Araujo |
+| 18/05/2016 | 7.0 | Atualizando o nome do aplicativo | Renata Soares |
 
 -----
 
@@ -29,11 +30,11 @@
 
 ### 1. Introdução
 
-Este documento entabula e delimita o projeto do Jardim Botânico Mobile, propiciando uma visão de alto nível para embasar o desenvolvimento das atividades. Devido a isso, são relatadas as principais informações do projeto, um resumo sintético do gerenciamento e o corpo de pessoas envolvidas no mesmo.
+Este documento entabula e delimita o projeto do Jardim Botânico _Mobile_, propiciando uma visão de alto nível para embasar o desenvolvimento das atividades. Devido a isso, são relatadas as principais informações do projeto, um resumo sintético do gerenciamento e o corpo de pessoas envolvidas no mesmo.
 
 ### 2. Descrição do projeto
 
-O (NOME DO APLICATIVO) é um projeto de um aplicativo para o Jardim Botânico de Brasília, mais especificamente, para a Trilha da Nascente do Riacho Cabeça de Veado. A iniciativa consiste em uma aplicação mobile que proporcione a exploração dos principais elementos da trilha que remetem ao cerrado, bem como, a explicação de aspectos biológicos despercebidos por a maioria dos visitantes.
+O Missão Nascente é um projeto de um aplicativo para o Jardim Botânico de Brasília, mais especificamente, para a Trilha da Nascente do Riacho Cabeça de Veado. A iniciativa consiste em uma aplicação _mobile_ que proporcione a exploração dos principais elementos da trilha que remetem ao cerrado, bem como, a explicação de aspectos biológicos despercebidos por a maioria dos visitantes.
 
 ### 3. Justificativa do projeto
 
@@ -51,19 +52,19 @@ O objetivo do projeto é oferecer um jogo que estimule a visita à Trilha da Nas
 
 ### 5. Requisitos de alto nível
 
-O NOME DO JOGO será desenvolvido em uma plataforma mobile, a fim de que a maioria dos visitantes da trilha possam ter acesso ao aplicativo. Dadas as condições de mobilidade no Jardim Botânico, o jogo será feito para pessoas que usam aparelhos eletrônicos do tipo celular e _tablet_. Será um jogo com fins educativos, em que o usuário participará da trilha e ao decorrer do percurso ganhará informações sobre os elementos presentes. Terá recursos de um jogo como: _ranking_, conquistas e coleções com intuito de deixar o jogo mais interativo para o usuário.
+O Missão Nascente será desenvolvido em uma plataforma _mobile_, a fim de que a maioria dos visitantes da trilha possam ter acesso ao aplicativo. Dadas as condições de mobilidade no Jardim Botânico, o jogo será feito para pessoas que usam aparelhos eletrônicos do tipo celular e _tablet_. Será um jogo com fins educativos, em que o usuário participará da trilha e ao decorrer do percurso ganhará informações sobre os elementos presentes. Terá recursos de um jogo como: _ranking_, conquistas e coleções com intuito de deixar o jogo mais interativo para o usuário.
 
 ### 6. Riscos
 
 Os principais riscos do projeto envolvem recursos e capacitação tecnológica da equipe. Devido ao fato de o projeto estar inserido dentro do contexto de duas disciplinas de graduação, um risco notável é a possibilidade de algum membro da equipe desistir da disciplina por algum motivo específico. Outro risco relacionado ao contexto das disciplinas é a possibilidade de o software não ser entregue, já que o prazo final de entrega é fixo.
 
-Em relação a recursos externos ao desenvolvimento do aplicativo, há o risco de os recursos necessários para a confecção de dispositivos auxiliares ao projeto (tais como placas de QR Codes para a trilha) não serem disponibilizados, impossibilitando, assim, a utilização do aplicativo.
+Em relação a recursos externos ao desenvolvimento do aplicativo, há o risco de os recursos necessários para a confecção de dispositivos auxiliares ao projeto (tais como placas de _QR Codes_ para a trilha) não serem disponibilizados, impossibilitando, assim, a utilização do aplicativo.
 
-Outro risco está no fato de que o desenvolvimento para Android é algo novo para todos os membros da equipe, podendo trazer dificuldade à produção da aplicação.   
+Outro risco está no fato de que o desenvolvimento para _Android_ é algo novo para todos os membros da equipe, podendo trazer dificuldade à produção da aplicação.   
 
 ### 7. Resumo do cronograma de marcos
 
-O cronograma do projeto coincide com o da disciplina de Gerência de Projetos e Portfólios de Software. Dessa maneira tem seu início no dia 08 de agosto e fim no dia 29 de dezembro, quando se apresenta e entrega o produto derivado do projeto realizado. Entretanto, no dia 24 de setembro, devido aos requisitos da disciplina é apresentado uma versão funcional da aplicação. Assim, o cronograma pode ser dividido em dois períodos: o primeiro de 46 dias em que se estabelece uma visão tradicional sobre as atividades as serem realizadas, e o segundo de 64 dias em que se adota uma perspectiva ágil no desenvolver do projeto, totalizando 100 dias de projeto.
+O cronograma do projeto coincide com o da disciplina de Gerência de Projetos e Portfólios de _Software_. Dessa maneira tem seu início no dia 08 de agosto e fim no dia 29 de dezembro, quando se apresenta e entrega o produto derivado do projeto realizado. Entretanto, no dia 24 de setembro, devido aos requisitos da disciplina é apresentado uma versão funcional da aplicação. Assim, o cronograma pode ser dividido em dois períodos: o primeiro de 46 dias em que se estabelece uma visão tradicional sobre as atividades as serem realizadas, e o segundo de 64 dias em que se adota uma perspectiva ágil no desenvolver do projeto, totalizando 100 dias de projeto.
 
 ### 8. Resumo do orçamento
 
@@ -128,7 +129,7 @@ O projeto deve ser aprovado pela superintendência técnico científica do Jardi
 A equipe de gerência do projeto é formada por alunos de graduação de Engenharia de _Software_ da Universidade de Brasília campus Gama que cursam a disciplina Gerência de Projetos e Portfólios de _Software_ que possuem a responsabilidade de monitorar, planejar, controlar e executar todo o processo envolvido no projeto.
 
 ### 12. Patrocinadores
-O patrocinador do projeto é o Jardim Botânico de Brasília (JBB) que "é uma área protegida, vinculada à Secretaria de Meio Ambiente do Distrito Federal – SEMA/DF, cujas atividades são: a constituição e manutenção de Coleções de Plantas, Desenvolvimento de Pesquisa, Educação Ambiental e Lazer orientados para a conservação da Biodiversidade." (JBB, [201-?]).
+O patrocinador do projeto é o Jardim Botânico de Brasília (JBB) que "é uma área protegida, vinculada à Secretaria de Meio Ambiente do Distrito Federal – SEMA/DF, cujas atividades são: a constituição e manutenção de Coleções de Plantas, Desenvolvimento de Pesquisa, Educação Ambiental e Lazer orientados para a conservação da Biodiversidade." (JBB, [2012]).
 
 ### 13. Referências Bibliográficas
 * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: _Project Management Institute_, 2013.
