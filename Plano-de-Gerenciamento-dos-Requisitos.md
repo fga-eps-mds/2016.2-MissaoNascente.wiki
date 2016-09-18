@@ -4,7 +4,7 @@
 |:---------:|:------:|:-------------:|:-------:|
 | 17/09/2016 | 1.0 | Adicionando Tópicos | Mateus Manuel |
 | 18/09/2016 | 2.0 | Introdução, processo de coleta e de documentação dos requisitos, gerenciamento de priorização e configuração dos requisitos e matriz de rastreabilidade | Mateus Manuel |
-| 18/09/2016 | 3.0 | Revisão | Renata Soares |
+| 18/09/2016 | 3.0 | Revisão e descrição | Renata Soares |
 
 -----
 
@@ -63,6 +63,9 @@ git
 Na matriz, está representado a prioridade definida entre os casos de uso, sendo o [UC01] o primeiro a ser executado e o [UC12] o último.
 
 ### 5. Descrição dos problemas, necessidades, características, requisitos e casos de uso   
+
+Nas tabelas abaixo, estão descritas as informações (ID e descrição) de todos os problemas, necessidades, características, requisitos e casos de uso que estão na matriz de rastreabilidade de requisitos:
+
 | ID      | Problema | Descrição                                                                                                                                                                                                                                                                                                                                                     |
 |---------|----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **P1** | Ausência de Ludicidade na trilha | Esse problema representa a ausência de técnicas lúdicas como jogos na educação ambiental realizada na visita orientada à trilha do Jardim Botânico de Brasília. Atualmente, a visita é guiada por biólogos que relatam a ineficiência do compartilhamento de informações de forma verbal devido ao numeroso grupo de visitantes e a acústica ruim do local.   |
