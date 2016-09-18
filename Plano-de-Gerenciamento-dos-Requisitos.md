@@ -12,7 +12,7 @@
 [2. Processo de coleta e de documentação dos requisitos](#2-processo-de-coleta-e-de-documentação-dos-requisitos)   
 [3. Gerenciamento de priorização e configuração dos requisitos](#3-gerenciamento-de-priorização-e-configuração-dos-requisitos)   
 [4. Matriz de rastreabilidade](#4-matriz-de-rastreabilidade)   
-[5. Descrição dos Elementos da Matriz](#5-descrição-dos-elementos-da-matriz]   
+[5. Descrição dos Elementos da Matriz](#5-descrição-dos-elementos-da-matriz)      
 [6. Referências bibliográficas](#6-referências-bibliográficas)   
 
 -----
@@ -52,8 +52,8 @@ A priorização dos requisitos teve como suporte a experiência da equipe em ide
 
 A configuração dos requisitos está estritamente ligada ao processo anteriormente citado, pois o mesmo espelha bem a matriz de rastreabilidade concebida. Isso porque partindo de um nível de abstração mais elevado para um mais aceitável, definiu-se que a rastreabilidade será regida da seguinte maneira: _problema - necessidades - características - requisitos - casos de uso_. A inspiração para tal vem da forma de que o RUP organiza o quesito de gerenciamento de requisitos.
 
-Além do mais os índices de cada parte da matriz identifica e mantém a navegabilidade e a dependência entre os níveis superiores e inferiores de abstração. De modo que é possível saber que o requisito R1.1.1.1 tem ligação com a característica C1.1.1.
-git 
+Os índices de cada parte da matriz identifica e mantém a navegabilidade e a dependência entre os níveis superiores e inferiores de abstração. O índice iniciados com a letra 'P' são problemas, com a letra 'N' são necessidades, com a letra 'C' são características, com a letra 'R' são requisitos e com as letras 'UC' são casos de uso. Os números do índices são incrementais, por exemplo, o caso de uso UC1.1.1.1 possui uma ligação com o requisito R1.1.1.1 que possui uma ligação com a característica C1.1.1 que possui uma ligação com a necessidade N1.1 que possui uma ligação com problema P1. Após a letra, devem ser escritos números separados por pontos que ordenam elementos da mesma categoria. O uso do índice possibilita a rastreabilidade, pois pode-se aferir que o caso de uso UC1.1.1.1 tem dependência com o problema P1.
+
 ### 4. Matriz de rastreabilidade
 
 ![Matriz de Rastreabilidade](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/rastreabilidade2.png)
