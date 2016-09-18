@@ -4,18 +4,18 @@
 
 |    Data    |  Versão  |          Descrição          |     Autor     |
 |:----------:|:--------:|:---------------------------:|:-------------:|
-| 31/08/2016 |   0.1    |      Início do Documento  |  Roger Lenke  |
-| 31/08/2016 | 0.2| Registrar Elemento | Roger Lenke |
-| 31/08/2016 | 0.3| Acessar Elemento | João Paulo Nunes Soares|
-| 31/08/2016 | 0.4| Realizar Login | Ronyell Henrique |
-| 31/08/2016 | 0.5| Manter Usuário | Allan Jefrey |
-| 31/08/2016 | 0.6| Manter Usuário | Hugo Alves |
-| 31/08/2016 | 0.7| Acessar Almanaque | Igor Gabriel |
-| 04/09/2016 | 0.8| Remoção de Registrar Elemento | Roger Lenke |
+| 31/08/2016 |   1.0    |      Início do Documento  |  Roger Lenke  |
+| 31/08/2016 | 2.0 | Registrar Elemento | Roger Lenke |
+| 31/08/2016 | 3.0 | Acessar Elemento | João Paulo Nunes Soares|
+| 31/08/2016 | 4.0 | Realizar Login | Ronyell Henrique |
+| 31/08/2016 | 5.0 | Manter Usuário | Allan Jefrey |
+| 31/08/2016 | 6.0 | Manter Usuário | Hugo Alves |
+| 31/08/2016 | 7.0 | Acessar Almanaque | Igor Gabriel |
+| 04/09/2016 | 8.0 | Remoção de Registrar Elemento | Roger Lenke |
 
 -----
 ### Introdução
-<p align = "justify">Esse documento tem como objetivo expor formas para testar as funcionalidades oferecidas pelo (NOME DO APP), especificando qual funcionalidade é manipulada, o que deve ser feito para realizar o teste e quais são os resultados esperados da aplicação.
+<p align = "justify">Esse documento tem como objetivo expor formas para testar as funcionalidades oferecidas pelo Missão Nascente, especificando qual funcionalidade é manipulada, o que deve ser feito para realizar o teste e quais são os resultados esperados da aplicação.
 
 -----
 
