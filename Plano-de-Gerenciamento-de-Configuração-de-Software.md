@@ -2,12 +2,12 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|25/08/2016| 0.1 | Adicionando os tópicos do documento | Renata Soares|
-|25/08/2016| 0.2 | Introdução | Renata Soares|
-|26/08/2016| 0.3 | Gerenciamento da Configuração de _Software_ e descrição/práticas das ferramentas _Git_/_Github_| Renata Soares|
-|29/08/2016| 0.4 | _Jenkins_, _deployment_, adição de imagem| Renata Soares|
-|05/09/2016| 0.5 | Revisão do Escopo| Renata Soares|
-|13/09/2016| 0.6 | Revisão | Sabryna Sousa|
+|25/08/2016| 1.0 | Adicionando os tópicos do documento | Renata Soares|
+|25/08/2016| 2.0 | Introdução | Renata Soares|
+|26/08/2016| 3.0 | Gerenciamento da Configuração de _Software_ e descrição/práticas das ferramentas _Git_/_Github_| Renata Soares|
+|29/08/2016| 4.0 | _Jenkins_, _deployment_, adição de imagem| Renata Soares|
+|05/09/2016| 5.0 | Revisão do Escopo| Renata Soares|
+|13/09/2016| 6.0 | Revisão | Sabryna Sousa|
 
 -----
 
