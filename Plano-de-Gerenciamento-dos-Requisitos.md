@@ -56,12 +56,12 @@ A priorização dos requisitos teve como suporte a experiência da equipe em ide
 A configuração dos requisitos está estritamente ligada ao processo anteriormente citado, pois o mesmo espelha bem a matriz de rastreabilidade concebida. Isso porque partindo de um nível de abstração mais elevado para um mais aceitável, definiu-se que a rastreabilidade será regida da seguinte maneira: _problema - necessidades - características - requisitos - casos de uso_. A inspiração para tal vem da forma de que o RUP organiza o quesito de gerenciamento de requisitos.
 
 Além do mais os índices de cada parte da matriz identifica e mantém a navegabilidade e a dependência entre os níveis superiores e inferiores de abstração. De modo que é possível saber que o requisito R1.1.1.1 tem ligação com a característica C1.1.1.
-
+git 
 ### 4. Matriz de rastreabilidade
 
 ![Matriz de Rastreabilidade](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/rastreabilidade2.png)
 
-[Clique aqui para visualizar em modo de paisagem](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/rastreabilidade.png)
+[Clique aqui para visualizar em modo de paisagem](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/rastreabilidade.png)
 
 Na matriz, está representado a prioridade definida entre os casos de uso, sendo o [UC01] o primeiro a ser executado e o [UC12] o último.
 
