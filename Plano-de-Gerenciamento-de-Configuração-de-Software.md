@@ -8,6 +8,7 @@
 |29/08/2016| 4.0 | _Jenkins_, _deployment_, adição de imagem| Renata Soares|
 |05/09/2016| 5.0 | Revisão do Escopo| Renata Soares|
 |13/09/2016| 6.0 | Revisão | Sabryna Sousa|
+| 18/05/2016 | 7.0 | Atualizando o nome do aplicativo | Renata Soares |
 
 -----
 
@@ -29,7 +30,7 @@
 
 ### 1. Introdução
 #### 1.1 Propósito
-Este plano de gerência especificará todas as práticas e ferramentas que serão utilizadas na configuração do (NOME_DO_APP) visando a rastreabilidade da evolução do sistema, pois o desenvolvimento ocorrerá em múltiplas diretrizes, e a disponibilização do _software_ para se tornar acessível ao público.
+Este plano de gerência especificará todas as práticas e ferramentas que serão utilizadas na configuração do Missão Nascente visando a rastreabilidade da evolução do sistema, pois o desenvolvimento ocorrerá em múltiplas diretrizes, e a disponibilização do _software_ para se tornar acessível ao público.
 
 #### 1.2 Escopo
 
