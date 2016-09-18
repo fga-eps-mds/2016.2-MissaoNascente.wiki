@@ -2,10 +2,10 @@
 
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
-| 30/08/2016 | 0.1 | Adicionando tópicos ao documento | Mateus Manuel |
-| 31/08/2016 | 0.2 | Definindo papéis e responsabilidades | Mateus Manuel |
-| 01/09/2016 | 0.3 | Adicionando treinamentos | Mateus Manuel |
-| 07/09/2016 | 0.4 | Estipulando reconhecimento e recompensas | Mateus Manuel |
+| 30/08/2016 | 1.0 | Adicionando tópicos ao documento | Mateus Manuel |
+| 31/08/2016 | 2.0 | Definindo papéis e responsabilidades | Mateus Manuel |
+| 01/09/2016 | 3.0 | Adicionando treinamentos | Mateus Manuel |
+| 07/09/2016 | 4.0 | Estipulando reconhecimento e recompensas | Mateus Manuel |
 
 -----
 
