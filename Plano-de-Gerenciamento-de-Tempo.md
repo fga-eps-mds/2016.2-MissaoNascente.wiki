@@ -81,7 +81,7 @@ O Índice de Desempenho de Prazos (_Schedule Performance Index_ ou SPI) é calcu
 
 ### 7. Cronograma do Projeto
 
-O cronograma do projeto foi construído na ferramenta _gantter_ que proporciona funcionalidades para construção de cronogramas de projetos baseada em nuvem e está disponível neste [_link_](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/Cronograma-JBB.png).  
+[O cronograma do projeto](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/Cronograma-JBB.png) foi construído na ferramenta _gantter_ que proporciona funcionalidades para construção de cronogramas de projetos baseada em nuvem.  
 
 ### 8. Referências Bibliográficas
 
