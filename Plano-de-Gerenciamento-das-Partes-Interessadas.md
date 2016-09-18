@@ -2,7 +2,7 @@
 
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
-|17/09/16| 1.0 | Adicionando tópicos | Renata Soares | 
+|17/09/2016| 1.0 | Adicionando tópicos | Renata Soares | 
 
 -----
 
