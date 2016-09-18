@@ -3,8 +3,9 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 15/09/2016 | 0.1 | Estrutura de Tópicos | João Vitor Araujo |
-| 16/09/2016 | 0.2 | Linha de Base do Tempo | Sabryna Sousa |
+| 15/09/2016 | 1.0 | Estrutura de Tópicos | João Vitor Araujo |
+| 16/09/2016 | 2.0 | Linha de Base do Tempo | Sabryna Sousa |
+| 18/09/2016 | 3.0 | Plano de Gerenciamento de Configuração | Renata Soares |
 
 -----
 
@@ -32,6 +33,14 @@
 ## 4. Plano de Gerenciamento de Mudanças
 
 ## 5. Plano de Gerenciamento de Configuração
+
+O projeto possuirá dois tipos de produtos resultantes das atividades planejadas ([que estão listadas no cronograma](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/Cronograma-JBB.png)), que são documentos e o código do _software_. Nos documentos, haverá uma tabela contendo o histórico de revisões com as seguintes informações: a data, a versão, a descrição e o autor da revisão. A tabela deve ficar localizada no início do documento. O formato para esses campos são:   
+* **Data**: dia/mês/ano, o dia e o mês possuirão dois dígitos e o ano possuirá quatro dígitos.  
+* **Versão**: n.0, onde n é o número da versão que se inicia em 1. As versões devem ser colocadas em forma crescente. Exemplo de versões: 1.0, 2.0, 3.0.   
+* **Descrição**: texto indicando o que foi revisado no documento iniciado com letra maiúscula.   
+* **Autor**: nome do integrante do grupo que produziu aquela versão.  
+
+No código, será realizado um controle de versão de forma que todos os integrantes possam ter o histórico, a data, a descrição, os responsáveis e o escopo de cada versão e uma integração contínua. Todas as práticas, ferramentas e políticas que serão adotadas na configuração do _software_ está disponível no [Plano de Gerenciamento de Configuração de _Software_](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software).
 
 ## 6. Manutenção da Integridade das Linhas de Base
 
