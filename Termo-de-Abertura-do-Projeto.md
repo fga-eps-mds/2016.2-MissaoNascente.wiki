@@ -2,12 +2,12 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 21/08/2016 | 0.1 | Partes interessadas, Requisitos para a Aprovação, Gerência e Patrocinadores | Renata Soares |
-| 22/08/2016 | 0.2 | Introdução, Descrição do Projeto e Resumo do cronograma | Mateus Manuel |
-| 23/08/2016 | 0.3 | Justificativa do Projeto e Riscos | João Vitor Araujo |
-| 24/08/2016 | 0.4 | Objetivo do Projeto e Resumo do Orçamento | João Vitor Araujo |
-| 26/08/2016 | 0.5 | Requisitos de alto nível | Sabryna Sousa |
-| 28/08/2016 | 0.6 | Atualizando Resumo do Orçamento e Justificativa do Projeto | João Vitor Araujo |
+| 21/08/2016 | 1.0 | Partes interessadas, Requisitos para a Aprovação, Gerência e Patrocinadores | Renata Soares |
+| 22/08/2016 | 2.0 | Introdução, Descrição do Projeto e Resumo do cronograma | Mateus Manuel |
+| 23/08/2016 | 3.0 | Justificativa do Projeto e Riscos | João Vitor Araujo |
+| 24/08/2016 | 4.0 | Objetivo do Projeto e Resumo do Orçamento | João Vitor Araujo |
+| 26/08/2016 | 5.0 | Requisitos de alto nível | Sabryna Sousa |
+| 28/08/2016 | 6.0 | Atualizando Resumo do Orçamento e Justificativa do Projeto | João Vitor Araujo |
 
 -----
 
