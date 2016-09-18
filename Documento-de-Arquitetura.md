@@ -2,18 +2,18 @@
 
 |    Data    |  Versão  |          Descrição          |     Autor     |
 |:----------:|:--------:|:---------------------------:|:-------------:|
-| 22/08/2016 |   0.1    |      Início do documento    |  Roger Lenke  |
-| 26/08/2016 |   0.2    |      Introdução  e Representação da Arquitetura  | Roger Lenke |
-| 26/08/2016 |   0.3    |      Restrições e Metas de Arquitetura  | Ronyell Henrique |
-| 26/08/2016 |   0.4    |      Visões de Caso de Uso  | João Paulo Nunes Soares |
-| 26/08/2016 |   0.5    |      Descrição dos Casos de Uso  | Igor Gabriel  |
-| 26/08/2016 |   0.6    |      Tamanho e Desempenho  | Allan Jefrey  |
-| 26/08/2016 |   0.7    |            Qualidade       | Hugo Alves |
-| 07/09/2016 | 0.8 | Diagrama de Classes, Pacotes e de Arquitetura | Roger Lenke, Allan Jefrey |
-| 08/09/2016 | 0.9 | DER, Modelo Lógico | Ronyell Henrique, João Paulo, Igor Gabriel |
-| 08/09/2016 | 1.0 | Banco de dados | Hugo Alves |
-| 08/09/2016 | 1.1 | Visão Lógica | Allan Jefrey |
-| 15/09/2016 | 1.2 | DER,Modelo Lógico | Ronyell Henrique |
+| 22/08/2016 |   1.0    |      Início do documento    |  Roger Lenke  |
+| 26/08/2016 |   2.0    |      Introdução  e Representação da Arquitetura  | Roger Lenke |
+| 26/08/2016 |   3.0    |      Restrições e Metas de Arquitetura  | Ronyell Henrique |
+| 26/08/2016 |   4.0    |      Visões de Caso de Uso  | João Paulo Nunes Soares |
+| 26/08/2016 |   5.0    |      Descrição dos Casos de Uso  | Igor Gabriel  |
+| 26/08/2016 |   6.0    |      Tamanho e Desempenho  | Allan Jefrey  |
+| 26/08/2016 |   7.0    |            Qualidade       | Hugo Alves |
+| 07/09/2016 | 8.0 | Diagrama de Classes, Pacotes e de Arquitetura | Roger Lenke, Allan Jefrey |
+| 08/09/2016 | 9.0 | DER, Modelo Lógico | Ronyell Henrique, João Paulo, Igor Gabriel |
+| 08/09/2016 | 10.0 | Banco de dados | Hugo Alves |
+| 08/09/2016 | 11.0 | Visão Lógica | Allan Jefrey |
+| 15/09/2016 | 12.0 | DER,Modelo Lógico | Ronyell Henrique |
 -----
 
 [1. Introdução](#1-introdução)  
@@ -30,19 +30,19 @@
 #### 1.1 Finalidade
 <p align ="justify">Este documento tem como objetivo apresentar uma visão da arquitetura escolhida para o _software_. Para isso são utilizadas abordagens diversas em diferentes aspectos do sistema, de modo a explicitar as decisões arquiteturais que foram tomadas pela equipe durante a definição do escopo.
 #### 1.2 Escopo
-<p align = "justify">O documento explora a arquitetura do aplicativo (NOME DO APP), para sistemas _Android_, explicitando suas características, metas e restrições arquiteturais.
+<p align = "justify">O documento explora a arquitetura do aplicativo Missão Nascente, para sistemas _Android_, explicitando suas características, metas e restrições arquiteturais.
 
 <br>
 ### 2. Representação da Arquitetura
 
-<p align = "justify">A arquitetura utilizada no (NOME DO APP) será o _MVC_ com algumas modificações. Além das camadas clássicas existentes neste (_model, view, controller_), será utilizada uma estrutura extra, denominada _DAO_.<br>
+<p align = "justify">A arquitetura utilizada no Missão Nascente será o _MVC_ com algumas modificações. Além das camadas clássicas existentes neste (_model, view, controller_), será utilizada uma estrutura extra, denominada _DAO_.<br>
 Nesta arquitetura, a _view_ corresponde a interface que o aplicativo terá. Esta é responsável por mostrar as informações presentes na _model_, e também por receber entradas. A _model_ é a camada que armazena os dados de recursos do aplicativo, além de conter suas validações. As entradas recebidas são manipuladas pela _controller_, que faz a comunicação entre os dois níveis anteriores.<br>
 _DAO_, ou _Data Access Object_, é o padrão que será utilizado para a execução de comandos do banco de dados _SQLite_ e acesso à informações que nele estiverem, como as informações do usuário.
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/Structure Diagram.jpg)
 <br>
 ### 3. Restrições e Metas Arquiteturais
-<p align = "justify">O (NOME DO APP) tem como o objetivo promover a interação dos visitantes do Jardim Botânico de Brasília com o bioma cerrado, especialmente na Trilha da Nascente do Córrego Cabeça de Veado.
+<p align = "justify">O Missão Nascente tem como o objetivo promover a interação dos visitantes do Jardim Botânico de Brasília com o bioma cerrado, especialmente na Trilha da Nascente do Córrego Cabeça de Veado.
 * <p align = "justify">Arquitetura de _software_ no modelo _MVC_, _(Model-View-Controller)_, sendo este um padrão que facilita a atualização de aspectos da interface, com a utilização da camada externa _DAO_ para organizar as operações de banco de dados;
 * <p align = "justify">Aplicativo desenvolvido na linguagem _Java_, utilizando a versão 1.8.0-101 do _kit_ de desenvolvimento _(JDK)_ e o _kit_ de desenvolvimento específico para o sistema _mobile_ _Android_ , além de _XML_ como linguagem de marcação;
 * <p align = "justify">O uso de um banco de dados relacional, o _SQLite_.
@@ -116,9 +116,9 @@ As relações entre os pacotes podem ser observadas mais claramente na imagem ab
 
 <br>
 ### 6. Tamanho e Desempenho
-<p align ="justify">O tamanho da aplicação está condicionado a ser muito grande, por conta da quantidade de imagens que serão gravadas no decorrer do modo explorador e da aventura. Outro fator a ser considerado é o uso da bateria, já que a trilha a ser explorada possui cerca de 2 horas de duração e o (NOME DO APP) deve estar funcionando durante todo o tempo. É importante ressaltar o fato de que o desempenho real do aplicativo está diretamente ligado as condições dos _QR Codes_ instalados nas posições estratégicas da trilha, assim como as condições do ambiente no momento do registro.
+<p align ="justify">O tamanho da aplicação está condicionado a ser muito grande, por conta da quantidade de imagens que serão gravadas no decorrer do modo explorador e da aventura. Outro fator a ser considerado é o uso da bateria, já que a trilha a ser explorada possui cerca de 2 horas de duração e o Missão Nascente deve estar funcionando durante todo o tempo. É importante ressaltar o fato de que o desempenho real do aplicativo está diretamente ligado as condições dos _QR Codes_ instalados nas posições estratégicas da trilha, assim como as condições do ambiente no momento do registro.
 
 <br>
 ### 7. Qualidade  
-<p align ="justify"> A arquitetura utilizada no (NOME DO APP) permite uma maior consistência do sistema. O *MVC* possibilita a melhor visualização de onde cada aspecto do produto esta localizado, além de facilitar a rastreabilidade dos casos de uso.  
+<p align ="justify"> A arquitetura utilizada no Missão Nascente permite uma maior consistência do sistema. O *MVC* possibilita a melhor visualização de onde cada aspecto do produto esta localizado, além de facilitar a rastreabilidade dos casos de uso.  
 O uso de padrões da linguagem Java permite uma melhor leitura e interpretação do código-fonte. A utilização de um banco de dados interno possibilita ainda, que o aplicativo não necessite de uma conexão com rede ativa para ser utilizado continuamente, sendo esta necessária apenas no primeiro acesso.
