@@ -67,7 +67,52 @@ Todos esses valores possuem um intervalo limite de 0 á 10. A análise e avalia�
 | **13** | 10        | 3     | 10         | 6       | 7.25                  |
 | **14** | 10        | 3     | 10         | 6       | 7.25                  |
 | **15** | 10        | 3     | 10         | 6       | 7.25                  |
+
 ### 4. Requisitos de comunicação das Partes Interessadas 
+
+Todos as comunicações possuem as seguintes informações:
+
+* **ID**: letra identificadora da comunicação.
+* **Descrição**: descrição da informação.
+* **Idioma**: idioma que será utilizado na comunicação.
+* **Canal**: canal utilizado na comunicação.
+* **Periocidade**: frequência da realização da comunicação.
+* **Armazenamento**: como a comunicação é armazenada.
+
+As informações estão relacionadas com as comunicações na tabela abaixo:    
+
+| ID    | Descrição                                          | Idioma           | Canal          | Periocidade | Recursos Alocados                                                                     | Armazenamento                       |
+|-------|----------------------------------------------------|------------------|----------------|-------------|---------------------------------------------------------------------------------------|-------------------------------------|
+| **A** | Comunicação rápida entre integrantes               | Português        | _Telegram_     | Constante   | Instalação da ferramenta em dispositivos eletrônicos pessoais.                        | _Backup_ realizado pela ferramenta. |
+| **B** | Reunião não-presencial                             | Português        | _Hangouts_     | Semanal     | Instalação do _plugin_ da ferramenta em dispositivos eletrônicos pessoais.            | Não é armazenado.                   |
+| **C** | Compartilhamento e armazenamento de arquivos.      | Português        | _Google Drive_ | Constante   | Utilização do _e-mail_ para acesso aos arquivos.                                      | _Backup_ realizado pela ferramenta. |
+| **D** | Compartilhamento de artefatos e código.            | Português/Inglês | _GitHub_       | Constante   | Utilização do usuário cadastrado e instalação da ferramenta para acesso aos arquivos. | _Backup_ realizado pela ferramenta. |
+| **E** | Reunião gerencial                                  | Português        | **             | Semanal     | Transporte ao local da reunião.                                                       | Não é armazenado.                   |
+| **F** | Reunião de alinhamento dos grupos                  | Português        | **             | Semanal     | Transporte ao local da reunião.                                                       | Não é armazenado.                   |
+| **G** | Reunião da equipe de desenvolvimento de _software_ | Português        | **             | Semanal     | Transporte ao local da reunião.| Não é armazenado.|
+| **H** | Reunião com as clientes do projeto | Português | ** | Quinzenal | Transporte ao local da reunião. | Não é armazenado.|
+
+A relação entre as partes interessadas é representada por um tabela onde o número identificador (ID das partes interessadas) encontra-se na vertical e a letra identificadora (ID da comunicação) encontra-se na horizontal. Na tabela abaixo, os campos do relacionamento descrevem o papel que a parte interessada possui na comunicação, caso o membro não participe daquela comunicação é descrito como **.
+
+|        | **A**                                                                   | **B**                             | **C**                          | **D**                          | **E**                             | **F**                             | **G**                             | **H**                             |
+|--------|-------------------------------------------------------------------------|-----------------------------------|--------------------------------|--------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|
+| **01** | **                                                                      | **                                | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | **                                | **                                | Possível participante da reunião. |
+| **02** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | **                                | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | **                                | **                                | Possível participante da reunião. |
+| **03** | **                                                                      | **                                | **                             | **                             | **                                | **                                | **                                | **                                |
+| **04** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | Possível participante da reunião. | Possível participante da reunião. | **                                | Possível participante da reunião. |
+| **05** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | Possível participante da reunião. | Possível participante da reunião. | Possível participante da reunião. |
+| **06** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | Possível participante da reunião. | Possível participante da reunião. | **                                | Possível participante da reunião. |
+| **07** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | Possível participante da reunião. | Possível participante da reunião. | **                                | Possível participante da reunião. |
+| **08** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | Possível participante da reunião. | Possível participante da reunião. | **                                | Possível participante da reunião. |
+| **09** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | Possível participante da reunião. | Possível participante da reunião. | **                                | Possível participante da reunião. |
+| **10** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | Possível participante da reunião. | Possível participante da reunião. | Possível participante da reunião. |
+| **11** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | Possível participante da reunião. | Possível participante da reunião. | Possível participante da reunião. |
+| **12** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | Possível participante da reunião. | Possível participante da reunião. | Possível participante da reunião. |
+| **13** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | Possível participante da reunião. | Possível participante da reunião. | Possível participante da reunião. |
+| **14** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | Possível participante da reunião. | Possível participante da reunião. | Possível participante da reunião. |
+| **15** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | Possível participante da reunião. | Possível participante da reunião. | Possível participante da reunião. |
+
+
 ### 5. Inter-relações e sobreposições entre Partes Interessadas
 ### 6. Procedimentos organizacionais relacionados
 ### 7. Processos relacionados à estratégia para gerenciamento das Partes Interessadas
