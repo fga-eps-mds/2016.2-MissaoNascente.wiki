@@ -2,7 +2,8 @@
 
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
-| 17/09/2016 | 1.0 | Adicionando Tópicos | Mateus Manuel |
+| 17/09/2016 | 0.1 | Adicionando Tópicos | Mateus Manuel |
+| 18/09/2016 | 1.0 | Introdução, processo de coleta e de documentação dos requisitos, gerenciamento de priorização e configuração dos requisitos e matriz de rastreabilidade | Mateus Manuel |
 
 -----
 
@@ -12,16 +13,60 @@
 
 [3. Gerenciamento de priorização e configuração dos requisitos](#3-gerenciamento-de-priorização-e-configuração-dos-requisitos)
 
-[4. Referências bibliográficas](#4-referências-bibliográficas)
+[4. Matriz de rastreabilidade](#4-matriz-de-rastreabilidade)
+
+[5. Referências bibliográficas](#5-referências-bibliográficas)
 
 -----
 
 ### 1. Introdução
 
+Os requisitos são uma parte fundamental do projeto, pois relatam condições e capacidade que o produto, no caso o _software_, vai estar de acordo. Deste modo, o seguinte plano tem como objetivo descrever como os requisitos serão analisados, documentados e gerenciados.
+
 ### 2. Processo de coleta e de documentação dos requisitos
+
+Para que se consiga levantar os requisitos de forma eficaz será utilizado principalmente duas técnicas de interação com as partes envolvidas: a entrevista e o _brainstorming_.
+
+* **Entrevista**: A utlização dessa técnica se deve mais ao fato de que o cliente idealizador do projeto, o Jardim Botânico de Brasília, estar localizado distante da equipe de gerência e de desenvolvimento. Por isso, viu-se a necessidade da adoção de uma técnica que seja concisa com o propósito de delimitar, mas ao mesmo tempo enriquecer as informações. Um ponto importante a ser adotado é o mecanismo para controle da entrevista, para que não se perca o foco do que está sendo discutido ao passar do tempo. No caso, um roteiro com tópicos,
+onde esses tópicos conduzirão o andamento da entrevista.
+
+* **_Brainstorming_**: O principal benefício dessa técnica advém de um dos seus princípios, que é a produção de uma alta quantidade de ideias. Ela será primordial para a parte inicial da projeto em que ambos ainda não tem uma visão sobre o produto. Será mais adotado na interação entre as equipes de gerência e de desenvolvimento.  
+
+Dessa maneira, fazendo uso de tais técnicas será conduzido o processo de levantamento de requisitos da seguinte maneira.
+
+![Processo dos requisitos](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/processo-matriz.jpg)
+
+Descrição das atividades do processo:
+
+* **Analisar Problema**: Nesta atividade procura-se reconhecer qual é o principal aflito que será solucionado com o desenvolvimento do aplicativo.
+
+* **Identicar Necessidades**: A partir do problema identificado, levanta-se o que gera a carência de uma solução. Ou seja, verificar o que o cliente precisa, mas em uma visão holística.
+
+* **Coletar Características**: Visa-se nessa atividade coletar peculiaridades do domínio que está sendo explorado. Expandindo assim a visão sobre as necessidades.
+
+* **Definir Requisitos**: Com base nas atividades, nessa atividade é esclarecido as funcionalidades do sistema. Tanto que para o identificação dos requisitos costuma-se sempre questionar isso: o que o sistema deve fazer?
+
+* **Identificar Casos de Uso**: Essa atividade proporciona uma visão mais elaborada da interação dos atores com o sistema que está se analisando.
+
 
 ### 3. Gerenciamento de priorização e configuração dos requisitos
 
-### 4. Referências bibliográficas
+A priorização dos requisitos teve como suporte a experiência da equipe em identicar quais requisitos são mais facilmente implementados, bem como a premência da equipe do JBB em determinar o conteúdo que estará presente no aplicativo.
+
+A configuração dos requisitos está estritamente ligada ao processo anteriormente citado, pois o mesmo espelha bem a matriz de rastreabilidade concebida. Isso porque partindo de um nível de abstração mais elevado para um mais aceitável, definiu-se que a restreabilidade será regida da seguinte maneira: _problema - necessidades - características - requisitos - casos de uso_. A inspiração para tal vem da forma de que o RUP organiza o quesito de gerenciamento de requisitos.
+
+Além do mais os índices de cada parte da matriz identica e mantém a navegabilidade e a dependência entre os níveis superiores e inferiores de abstração. De modo que é possível saber que o requisito R1.1.1.1 tem ligação com a característica C1.1.1.
+
+### 4. Matriz de rastreabilidade
+
+![Matriz de Rastreabilidade](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/rastreabilidade2.png)
+
+[Clique aqui para visualizar em modo de paisagem](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/rastreabilidade.png)
+
+Na matriz está representando a prioridade definida entre os casos de uso, sendo o [UC01] será o primeiro a ser realizado e o [UC12] será o último.
+
+### 5. Referências bibliográficas
+
+* RUP. Conceitos: Rastreabilidade. Disponível em: http://www.funpar.ufpr.br:8080/rup/process/workflow/requirem/co_trace.htm. Acesso em 18 de setembro de 2016.
 
 * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: _Project Management Institute_, 2013.

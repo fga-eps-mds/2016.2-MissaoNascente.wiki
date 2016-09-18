@@ -5,6 +5,8 @@
 |06/09/2016 |  1.0   | Principais Riscos e Análise Qualitativa | Sabryna Sousa|
 |07/09/2016 |  2.0   | Restruturação do documento e adição dos tópicos | Mateus Manuel |
 |07/09/2016 |  3.0   | Análise _SWOT_ | Sabryna Sousa |
+|19/09/2016| 4.0 | Revisão | Mateus Manuel |
+
 
 -----
 
@@ -63,7 +65,7 @@ Monitorar: Consiste em controlar os riscos durante o projeto, avaliando as suas 
 
 A forma de definir o gerenciamento os riscos terá como base a experiência de outras pessoas que já passaram pela disciplina. Estes, tem bons relatos do que pode dar certo ou errado. Tais informações podem ser retiradas dos post mortem elaborados pelos grupos e auxiliar na identificação dos riscos.
 
-Além do mais será adotada a técnica da análise de forças, fraquezas, oportunidades e ameças (_SWOT_) e a Estrutura Analítica de Riscos, apresentada mais abaixo neste documento para contribuir na visão dos riscos que podem ser enfrentados.
+Além do mais será adotada a técnica da análise de forças, fraquezas, oportunidades e ameaças (_SWOT_) e a Estrutura Analítica de Riscos, apresentada mais abaixo neste documento para contribuir na visão dos riscos que podem ser enfrentados.
 
 ![SWOT](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/SWOT-Trilha.png)
 
@@ -85,7 +87,7 @@ Categorizar os riscos auxilia no agrupamento das causas, proporcionando uma melh
 
 ### 7. Definições de probabilidade e impacto dos riscos
 
-Para que seja possível qualificar os riscos é necessário definir critérios de probabilidade e impacto em diferentes níveis. Os pesos estipulados em cada um auxilia na confecção da matriz de probabilidade e impacto.
+Para que seja possível qualificar os riscos é necessário definir critérios de probabilidade e impacto em diferentes níveis. Os pesos estipulados em cada um auxiliam na confecção da matriz de probabilidade e impacto.
 
 #### 7.1 Probabilidade
 
@@ -238,7 +240,7 @@ Com base na matriz apresentada é possível determina o nível de prioridade de 
 
 |Risco|Probab.|Impacto|Prior.|Ação|Responsável|
 |-----|-------|-------|------|----|-----------|
-|RP01|Alta |Alto |Alta  |Explorar - Conferir com os membros o interessente em continuar|Mateus|
+|RP01|Alta |Alto |Alta  |Explorar - Conferir com os membros o interesse em continuar|Mateus|
 |RP02|Moderada|Alto |Média |Aceitar - Verificar aonde serão melhor aplicados|João Vitor|
 |RP03|Baixa |Moderado|Média |Melhorar - Fazer um planejamento baseado no desempenho dos integrantes ao decorrer do projeto|Sabryna|
 
