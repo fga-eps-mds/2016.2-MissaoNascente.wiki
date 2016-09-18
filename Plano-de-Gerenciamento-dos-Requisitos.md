@@ -92,6 +92,21 @@ Na matriz, está representado a prioridade definida entre os casos de uso, sendo
 | **R1.2.2.1** | Categorizar elementos             | O sistema deve categorizar os elementos de acordo com o seu período sazonal para diferenciar as diferentes informações dos diferentes períodos.                                                  |
 | **R1.2.2.2** | Alerta de novo período            | O sistema deve alertar sempre que um período sazonal mudar para que o visitante retorne à trilha.                                                                                                |                                                                    |
 
+| ID        | Caso de Uso            | Descrição                                                                                                                                         |
+|-----------|------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| **UC01** | Manter Usuário         | [Especificação de Manter Usuário](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/UC-01---Manter-Usu%C3%A1rio)                  |
+| **UC02** | Realizar _Login_       | [Especificação de Realizar _Login_](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/UC-02---Realizar-Login)                     |
+| **UC03** | Acessar Almanaque      | [Especificação de Acessar Almanaque](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/UC-03---Acessar-Almanaque)                 |
+| **UC04** | Acessar Elemento       | [Especificação de Acessar Elemento](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/UC-04---Acessar-Elemento)                   |
+| **UC05** | Registrar Elemento     | O usuário registra um elemento da trilha no aplicativo.                                                                                           |
+| **UC06** | Realizar Aventura      | O usuário é orientado pela trilha por professores virtuais.                                                                                       |
+| **UC07** | Acessar _Ranking_      | O usuário acessa o _ranking_ que ordena todos os usuários do aplicativo de acordo com a sua pontuação adquirida através do registro de elementos. |
+| **UC08** | Acessar Conquistas     | O usuário acessa as suas conquistas adquiridas através do uso do aplicativo.                                                                      |
+| **UC09** | Realizar Tutorial      | O usuário é orientado acerca da utilização do aplicativo.                                                                                         |
+| **UC10** | Responder Questões     | O usuário responde questões para obter mais energia possibilitando-o de registrar elementos.                                                      |
+| **UC11** | Fotografar Elemento    | O usuário fotografa o elemento após o registro.                                                                                                   |
+| **UC12** | Visualizar Notificação | O usuário visualiza a notificação de algum evento relevante.                                                                                      |
+
 ### 6. Referências bibliográficas
 
 * RUP. Conceitos: Rastreabilidade. Disponível em: http://www.funpar.ufpr.br:8080/rup/process/workflow/requirem/co_trace.htm. Acesso em 18 de setembro de 2016.
