@@ -4,7 +4,18 @@
 |:---------:|:------:|:-------------:|:-------:|
 |19/09/2016 |  1.0   | Versão Inicial| Sabryna Sousa |
 
-# Release Notes
+-----
+[1. Resumo](#1-introdução)
+
+[2. Resultados](#2-resultados)
+
+* [2.1 Escopo](#21-escopo)
+* [2.2 Tempo](#22-tempo)
+* [2.3 Custo](#23-custo)
+
+
+----
+
 
 ### 1. Resumo
 
@@ -14,6 +25,6 @@ A Missão Nascente foi modelada e construída durante a _Release_ 1, tendo seu i
 
 #### 2.1 Escopo
 
-#### 2.2 Custo 
+#### 2.2 Tempo 
 
-#### 2.3 Tempo
+#### 2.3 Custo
