@@ -43,3 +43,7 @@
 :white_check_mark: [Especificações de Casos de Teste](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Especifica%C3%A7%C3%B5es-de-Casos-de-Teste)
 
 :white_check_mark: [Especificação Suplementar](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Especificação-Suplementar)
+
+:x: [_Postmortem_](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Postmortem)
+
+:x: [_Release Notes_](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Release-Notes)
