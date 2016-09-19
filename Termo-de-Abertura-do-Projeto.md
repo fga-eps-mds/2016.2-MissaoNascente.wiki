@@ -34,7 +34,7 @@ Este documento entabula e delimita o projeto do Jardim Botânico _Mobile_, propi
 
 ### 2. Descrição do projeto
 
-O Missão Nascente é um projeto de um aplicativo para o Jardim Botânico de Brasília, mais especificamente, para a Trilha da Nascente do Riacho Cabeça de Veado. A iniciativa consiste em uma aplicação _mobile_ que proporcione a exploração dos principais elementos da trilha que remetem ao cerrado, bem como, a explicação de aspectos biológicos despercebidos por a maioria dos visitantes.
+A Missão Nascente é um projeto de um aplicativo para o Jardim Botânico de Brasília, mais especificamente, para a Trilha da Nascente do Riacho Cabeça de Veado. A iniciativa consiste em uma aplicação _mobile_ que proporcione a exploração dos principais elementos da trilha que remetem ao cerrado, bem como, a explicação de aspectos biológicos despercebidos por a maioria dos visitantes.
 
 ### 3. Justificativa do projeto
 
@@ -52,7 +52,7 @@ O objetivo do projeto é oferecer um jogo que estimule a visita à Trilha da Nas
 
 ### 5. Requisitos de alto nível
 
-O Missão Nascente será desenvolvido em uma plataforma _mobile_, a fim de que a maioria dos visitantes da trilha possam ter acesso ao aplicativo. Dadas as condições de mobilidade no Jardim Botânico, o jogo será feito para pessoas que usam aparelhos eletrônicos do tipo celular e _tablet_. Será um jogo com fins educativos, em que o usuário participará da trilha e ao decorrer do percurso ganhará informações sobre os elementos presentes. Terá recursos de um jogo como: _ranking_, conquistas e coleções com intuito de deixar o jogo mais interativo para o usuário.
+A Missão Nascente será desenvolvida em uma plataforma _mobile_, a fim de que a maioria dos visitantes da trilha possam ter acesso ao aplicativo. Dadas as condições de mobilidade no Jardim Botânico, o jogo será feito para pessoas que usam aparelhos eletrônicos do tipo celular e _tablet_. Será um jogo com fins educativos, em que o usuário participará da trilha e ao decorrer do percurso ganhará informações sobre os elementos presentes. Terá recursos de um jogo como: _ranking_, conquistas e coleções com intuito de deixar o jogo mais interativo para o usuário.
 
 ### 6. Riscos
 
