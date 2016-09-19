@@ -62,7 +62,7 @@ A linha de base do tempo corresponde ao cronograma aprovado pelos envolvidos, co
 
 ## 11. Planos de Gerenciamento
 
-Planos que foram feitos para execução, monitoramento e controle do NOMEDOAPP:
+Planos que foram feitos para a execução, monitoramento e controle da Missão Nascente:
 
 * [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Escopo)
 
