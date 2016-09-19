@@ -16,13 +16,13 @@
 
 :white_check_mark: [Plano de Gerenciamento de Custo](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Custo)
 
-:ballot_box_with_check: [Plano de Gerenciamento dos Requisitos](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-dos-Requisitos)
+:white_check_mark: [Plano de Gerenciamento dos Requisitos](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-dos-Requisitos)
 
 :white_check_mark: [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
 
 :white_check_mark: [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Riscos)
 
-:ballot_box_with_check: [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
+:white_check_mark: [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
 
 :white_check_mark: [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Qualidade)
 
@@ -31,6 +31,10 @@
 :white_check_mark: [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
 
 :white_check_mark: [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
+
+:ballot_box_with_check: [_Postmortem_](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Postmortem)
+
+:ballot_box_with_check: [_Release Notes_](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Release-Notes)
 
 **Desenvolvimento do Software**
 
@@ -43,3 +47,5 @@
 :white_check_mark: [Especificações de Casos de Teste](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Especifica%C3%A7%C3%B5es-de-Casos-de-Teste)
 
 :white_check_mark: [Especificação Suplementar](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Especificação-Suplementar)
+
+

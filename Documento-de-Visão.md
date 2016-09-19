@@ -1,15 +1,15 @@
 ### Histórico de Revisões
 |    Data    |  Versão  |          Descrição          |     Autor     |
 |:----------:|:--------:|:---------------------------:|:-------------:|
-| 20/08/2016 |   0.1    |      Início do documento    |  Roger Lenke  |
-| 21/08/2016 |   0.2    |        Introdução           |  Roger Lenke  |
-| 21/08/2016 |   0.3    |       Posicionamento        |  Ronyell Henrique|
-| 21/08/2016 |   0.4    |       Descrição dos Envolvidos e dos Usuários        |  Allan Jefrey|
-| 21/08/2016 |   0.5    |    Visão Geral do Produto   | Igor Gabriel|
-| 21/08/2016 |   0.6    |     Recursos do Programa    | Hugo Alves|
-| 21/08/2016 |   0.7    |        Restrições           | Hugo Alves|   
-| 21/08/2016 |   0.8    |     Intervalos de Qualidade | João Paulo Nunes |
-| 30/08/2016 |   0.9    |     Alterações nos Tópicos 6 e 7 | Allan Jefrey, Hugo Alves, Igor Gabriel, João Paulo, Roger Lenke, Ronyell Henrique |
+| 20/08/2016 |   1.0    |      Início do documento    |  Roger Lenke  |
+| 21/08/2016 |   2.0    |        Introdução           |  Roger Lenke  |
+| 21/08/2016 |   3.0    |       Posicionamento        |  Ronyell Henrique|
+| 21/08/2016 |   4.0    |       Descrição dos Envolvidos e dos Usuários        |  Allan Jefrey|
+| 21/08/2016 |   5.0    |    Visão Geral do Produto   | Igor Gabriel|
+| 21/08/2016 |   6.0    |     Recursos do Programa    | Hugo Alves|
+| 21/08/2016 |   7.0    |        Restrições           | Hugo Alves|   
+| 21/08/2016 |   8.0    |     Intervalos de Qualidade | João Paulo Nunes |
+| 30/08/2016 |   9.0    |     Alterações nos Tópicos 6 e 7 | Allan Jefrey, Hugo Alves, Igor Gabriel, João Paulo, Roger Lenke, Ronyell Henrique |
 -----
 [1. Introdução](#1-introdução)  
 [2. Posicionamento](#2-posicionamento)  
@@ -24,11 +24,11 @@
 ### 1. Introdução
 #### 1.1 Finalidade
 
-<p align="justify">Este documento tem a finalidade de estabelecer uma visão geral sobre o aplicativo (NOME DO APP), esclarecendo suas características e necessidades.
+<p align="justify">Este documento tem a finalidade de estabelecer uma visão geral sobre o aplicativo Missão Nascente, esclarecendo suas características e necessidades.
 
 #### 1.2 Escopo
 
-<p align="justify">O Jardim Botânico de Brasília, ou JBB, é a instituição que controla o espaço de mesmo nome, cujo as atividades são: desenvolver projetos de pesquisa, atividades de educação ambiental orientadas para a conservação da biodiversidade e preservar as coleções de plantas do cerrado. O (NOME DO APP) possibilita uma maior integração dos visitantes com o espaço do JBB, em especial a Trilha da Nascente do Córrego Cabeça de Veado, estimulando o maior interesse no aprendizado e o retorno periódico. Também é instigada uma competição entre os usuários com um sistema de *rankings* e coleções, onde o principal elemento colecionável é o conhecimento.
+<p align="justify">O Jardim Botânico de Brasília, ou JBB, é a instituição que controla o espaço de mesmo nome, cujo as atividades são: desenvolver projetos de pesquisa, atividades de educação ambiental orientadas para a conservação da biodiversidade e preservar as coleções de plantas do cerrado. O Missão Nascente possibilita uma maior integração dos visitantes com o espaço do JBB, em especial a Trilha da Nascente do Córrego Cabeça de Veado, estimulando o maior interesse no aprendizado e o retorno periódico. Também é instigada uma competição entre os usuários com um sistema de *rankings* e coleções, onde o principal elemento colecionável é o conhecimento.
 
 #### 1.3 Referências Bibliográficas
 
@@ -45,7 +45,7 @@ JARDIM BOTÂNICO DE BRASÍLIA. Quem somos. Disponível em: <http://www.jardimbot
 <p align="justify">É cada vez mais evidente que a população - principalmente os jovens estudantes - vivencia uma fase tecnologicamente intensa, 
 em que locais como o Jardim Botânico de Brasília, que é um espaço interessante para o aprendizado e para o envolvimento com a 
 biodiversidade, acabam perdendo o verdadeiro foco que deveriam ter, considerando a importância ecológica e didática que possuem. 
-Dessa forma, o (NOME DO APLICATIVO) visa auxiliar e motivar as pessoas durante visitas ao local, para maior absorção do conhecimento e interação 
+Dessa forma, o Missão Nascente visa auxiliar e motivar as pessoas durante visitas ao local, para maior absorção do conhecimento e interação 
 com a natureza.
 
 #### 2.2  Descrição do Problema
@@ -80,7 +80,7 @@ com a natureza.
   </tr>
   <tr>
     <td><b>o</b></td>
-    <td>(NOME DO APLICATIVO)</td> 
+    <td>Missão Nascente</td> 
   </tr>
    <tr>
     <td><b>que</b></td>
@@ -328,7 +328,7 @@ com a natureza.
 <p align="justify">Animações altamente elaboradas em _3D_ não podem ser utilizadas em grande escala no _software_, devido a diversos fatores relevantes, como: uso de bateria, conhecimento técnico dos desenvolvedores e uso excessivo memória do aparelho. Além disso, é um requisito do cliente que o aplicativo não retenha o usuário de forma continua durante o trajeto da trilha, para que este interaja com o ambiente.
 
 ####6.2 Restrições Externas
-<p align="justify">A leitura do _QR Code_, que é um fator determinante para o bom funcionamento da aplicação, é afetada diretamente por fatores externos, como: variações de luz e sombra no momento da leitura, possível estado do código por conta dos cuidados para com ele e acessibilidade. Além disso, é importante perceber que o (NOME DO APP) não irá funcionar em todo o território do Jardim Botânico de Brasília, por questões de segurança e de interesse pessoal do cliente.
+<p align="justify">A leitura do _QR Code_, que é um fator determinante para o bom funcionamento da aplicação, é afetada diretamente por fatores externos, como: variações de luz e sombra no momento da leitura, possível estado do código por conta dos cuidados para com ele e acessibilidade. Além disso, é importante perceber que o Missão Nascente não irá funcionar em todo o território do Jardim Botânico de Brasília, por questões de segurança e de interesse pessoal do cliente.
 
 ####6.3 Restrições de Implementação
 <p align="justify">O sistema será desenvolvido na linguagem _Java_, utilizando um kit de desenvolvimento _Android_. Além disso, o modelo arquitetural será o _MVC (Model - View - Controller)_. Outro fator delimitante é a, baixa perícia técnica da equipe de desenvolvedores.
@@ -336,7 +336,7 @@ com a natureza.
 <br>
 ### 7. Faixas de Qualidade
 ####7.1 Requisitos do Sistema
-<p align="justify">O _software_ deve ser acessado de forma eficiente e estável por qualquer dispositivo móvel que possua o sistema operacional _Android_ e com a versão 4.4(_KitKat_) ou superior. Sem prejudicar  outros processos e funcionalidades do celular durante a execução do (NOME DO APLICATIVO).
+<p align="justify">O _software_ deve ser acessado de forma eficiente e estável por qualquer dispositivo móvel que possua o sistema operacional _Android_ e com a versão 4.4(_KitKat_) ou superior. Sem prejudicar  outros processos e funcionalidades do celular durante a execução do Missão Nascente.
 
 ####7.2 Requisito de _Design_
 <p align="justify">O sistema deverá possuir um _design_ gráfico agradável e intuitivo para que possa ser utilizado por qualquer usuário interessado, de modo que as interfaces sejam fluidas e de fácil compreensão, não comprometendo, dessa forma, a usabilidade da aplicação por diversos usuários distintos.	 
@@ -345,7 +345,7 @@ com a natureza.
 <p align="justify">O sistema será  responsivo, podendo ser apresentado de forma robusta e tolerante a falhas de portabilidade em diversos aparelhos _Android_.
 
 ####7.4 Requisito de Confiabilidade
-<p align="justify">As informações transmitidas pela aplicação serão concretas e totalmente confiáveis, visto que o (NOME DO APLICATIVO) tem um objetivo didático bastante acentuado. Assim, a própria cliente, que é a principal detentora do conhecimento sobre as informações transmitidas, garante a robustez destes, reforçando a confiança no uso tolerante a falhas informativas relacionadas a aplicação. 
+<p align="justify">As informações transmitidas pela aplicação serão concretas e totalmente confiáveis, visto que o Missão Nascente tem um objetivo didático bastante acentuado. Assim, a própria cliente, que é a principal detentora do conhecimento sobre as informações transmitidas, garante a robustez destes, reforçando a confiança no uso tolerante a falhas informativas relacionadas a aplicação. 
 
 ####7.5 Requisito de Desempenho
 <p align="justify">O sistema deve obter as informações de um elemento da trilha em um tempo abaixo de cinco segundos, possibilitando ao usuário uma interação constante com o ambiente, ao mesmo tempo que conquista informações de modo eficiente e com a menor perda de tempo possível.

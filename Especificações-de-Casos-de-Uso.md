@@ -2,14 +2,14 @@
 
 |    Data    |  Versão  |          Descrição          |     Autor     |
 |:----------:|:--------:|:---------------------------:|:-------------:|
-| 27/08/2016 |   0.1    |      Início do documento  e Realizar Login  |  Roger Lenke  |
-| 27/08/2016 |   0.2    |      Acessar Almanaque      |  Igor Gabriel  |
-| 27/08/2016 |   0.3    |      Acessar Elemento      |  João Paulo Nunes Soares  |
-| 27/08/2016 |   0.4    |      Registrar Elemento      |  Allan Jefrey  |
-| 28/08/2016 |   0.5    |      Manter Usuário      |  Ronyell Henrique  |
-| 28/08/2016 |   0.6    |      Manter Usuário      | Hugo Alves  |
-| 01/09/2016 |   0.7    |      Atualização      | Allan Jefrey, Igor Gabriel, Hugo Alves, João Paulo, Roger Lenke, Ronyell Henrique |
-| 04/09/2016 | 0.8 | Remoção de Registrar Elemento | Roger Lenke |
+| 27/08/2016 |   1.0    |      Início do documento  e Realizar Login  |  Roger Lenke  |
+| 27/08/2016 |   2.0    |      Acessar Almanaque      |  Igor Gabriel  |
+| 27/08/2016 |   3.0    |      Acessar Elemento      |  João Paulo Nunes Soares  |
+| 27/08/2016 |   4.0    |      Registrar Elemento      |  Allan Jefrey  |
+| 28/08/2016 |   5.0    |      Manter Usuário      |  Ronyell Henrique  |
+| 28/08/2016 |   6.0    |      Manter Usuário      | Hugo Alves  |
+| 01/09/2016 |   7.0    |      Atualização      | Allan Jefrey, Igor Gabriel, Hugo Alves, João Paulo, Roger Lenke, Ronyell Henrique |
+| 04/09/2016 | 8.0 | Remoção de Registrar Elemento | Roger Lenke |
 
 -----
 ### Introdução
