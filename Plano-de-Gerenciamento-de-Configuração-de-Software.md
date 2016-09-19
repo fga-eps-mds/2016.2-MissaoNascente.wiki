@@ -9,50 +9,35 @@
 |05/09/2016| 5.0 | Revisão do Escopo| Renata Soares|
 |13/09/2016| 6.0 | Revisão | Sabryna Sousa|
 | 18/05/2016 | 7.0 | Atualizando o nome do aplicativo | Renata Soares |
+|19/05/2016| 8.0 | Atualizando ferramenta de integração contínua | Renata Soares |
 
 -----
 
-[1. Introdução](#1-introdução)   
-* [1.1 Propósito](#11-propósito) 
-* [1.2 Escopo](#12-escopo)
-* [1.3 Visão Geral](#13-visão-geral)   
-* [1.4 Referências bibliográficas](#14-referências-bibliográficas)   
-   
+[1. Introdução](#1-introdução)      
 [2. Gerenciamento da Configuração de _Software_](#2-gerenciamento-da-configuração-de-software)    
 [3. Ferramentas](#3-ferramentas)     
 
-* [3.1 _Jenkins_](#12-jenkins)   
+* [3.1 _Travis CI_](#12-travis-ci)   
 * [3.2 _Git/GitHub_](#12-git-github)     
 [4. _Deployment_](#4-deployment)    
-
+[5. Referências Bibliográficas](#5-referências-bibliográficas)      
 
 -----
 
 ### 1. Introdução
-#### 1.1 Propósito
-Este plano de gerência especificará todas as práticas e ferramentas que serão utilizadas na configuração do Missão Nascente visando a rastreabilidade da evolução do sistema, pois o desenvolvimento ocorrerá em múltiplas diretrizes, e a disponibilização do _software_ para se tornar acessível ao público.
 
-#### 1.2 Escopo
-
-O plano possui descrições sobre todas as práticas que serão usadas no gerenciamento de configuração de _software_ e quais políticas e ferramentas serão necessárias. 
-
-#### 1.3 Visão geral
-
-Primeiramente, serão apresentas as atividades planejadas para o gerenciamento, depois serão apresentadas as ferramentas utilizadas e as principais práticas relacionadas e uma descrição do planejamento do _deployment_ do projeto.
-
-#### 1.4 Referências bibliográficas
-* SANTOS, R. S.; PEREIRA, P. L. Git básico. Disponível em: [Git Básico](https://pt.wikiversity.org/wiki/Git_b%C3%A1sico). Acesso em: 26 de agosto de 2016.
+Este plano de gerência especificará todas as práticas e ferramentas que serão utilizadas na configuração do aplicativo Missão Nascente visando a rastreabilidade da evolução do sistema, pois o desenvolvimento ocorrerá em múltiplas diretrizes, e a disponibilização do _software_ para se tornar acessível ao público.
 
 ### 2. Gerenciamento da Configuração de _Software_
 
 O gerenciamento da configuração de _software_ adotará algumas práticas que serão apresentadas neste tópico baseadas na característica do projeto de obter vários desenvolvedores com múltiplas linhas de desenvolvimento e uma integração constante de entregas para evolução do sistema.  
-Será realizada uma integração contínua utilizando a ferramenta _Jenkins_ que irá garantir que toda vez que uma nova entrega for incluída ao sistema passe por todos os testes de forma a evitar erros no projeto.      
+Será realizada uma integração contínua utilizando a ferramenta _Travis CI_ que irá garantir que toda vez que uma nova entrega for incluída ao sistema, passe por todos os testes de forma a evitar erros no projeto.      
 Outra prática que será incorporada ao projeto é o controle de versão de forma que todos os integrantes possam ter o histórico, a data, a descrição, os responsáveis e o escopo de cada versão. Essa prática facilita a manutenção do _software_, o gerenciamento da equipe, a mesclagem das múltiplas diretrizes do projeto e a autonomia dos desenvolvedores, pois qualquer mudança que seja realizada no repositório local do desenvolvedor não interferirá sobre os demais repositórios (remotos e locais). 
 
 ### 3. Ferramentas   
-#### 3.1 _Jenkins_   
+#### 3.1 _Travis CI_   
 
-Será utilizado o _Jenkins_ como ferramenta para a integração contínua. Esta ferramenta automatiza várias atividades como o processo de _build_, _deploy_ e testes. Além de executar automaticamente essas atividades, possui um _feedback_ do projeto que demonstra se a integração contínua falhou ou foi executada com sucesso.
+O Travis CI é um ambiente _web_ que oferece a automatização da integração contínua de projetos de _software_ hospedados no _GitHub_.
 
 #### 3.2 _Git_/_GitHub_  
 
@@ -92,3 +77,7 @@ No repositório para desenvolvimento, todas as funcionalidades desenvolvidas nas
 ### 4. _Deployment_   
 
 O aplicativo ficará hospedado na _Google Play_ para se tornar acessível ao público. Para isso, o executável do aplicativo será comprimido em APK (Android Package) e cadastrado na _Google Play_.
+
+### 5. Referências bibliográficas
+
+* SANTOS, R. S.; PEREIRA, P. L. Git básico. Disponível em: [Git Básico](https://pt.wikiversity.org/wiki/Git_b%C3%A1sico). Acesso em: 26 de agosto de 2016.
