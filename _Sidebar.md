@@ -32,6 +32,10 @@
 
 :white_check_mark: [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
 
+:x: [_Postmortem_](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Postmortem)
+
+:x: [_Release Notes_](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Release-Notes)
+
 **Desenvolvimento do Software**
 
 :white_check_mark: [Documento de Visão](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Documento-de-Vis%C3%A3o)
@@ -44,6 +48,4 @@
 
 :white_check_mark: [Especificação Suplementar](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Especificação-Suplementar)
 
-:x: [_Postmortem_](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Postmortem)
 
-:x: [_Release Notes_](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Release-Notes)
