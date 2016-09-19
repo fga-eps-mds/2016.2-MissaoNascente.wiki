@@ -4,7 +4,7 @@
 |:---------:|:------:|:-------------:|:-------:|
 | 17/09/2016 | 1.0 | Adicionando Tópicos | Mateus Manuel |   
 | 18/09/2016 | 2.0 | Introdução, processo de coleta e de documentação dos requisitos, gerenciamento de priorização e configuração dos requisitos e matriz de rastreabilidade | Mateus Manuel |
-| 18/09/2016 | 3.0 | Revisão e descrição | Renata Soares |
+| 18/09/2016 | 3.0 | Revisão e descrição dos elementos da matriz | Renata Soares |
 
 -----
 
