@@ -59,7 +59,6 @@ No código, será realizado um controle de versão de forma que todos os integra
 
 ## 6. Manutenção da Integridade das Linhas de Base
 
-% Mateus
 
 ## 7. Comunicação entre as Partes Interessadas
 
