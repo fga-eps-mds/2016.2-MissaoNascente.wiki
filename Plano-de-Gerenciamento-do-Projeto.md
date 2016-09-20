@@ -28,9 +28,23 @@
 
 ## 2. Ciclo de Vida do Projeto
 
+Partindo a premissa de que o projeto se situa dentro de duas disciplinas do curso de Engenharia de Software, o mesmo tem um ciclo de vida um pouco peculiar. Isso porque tenta combinar as fases do processo unificado de desenvolvimento de _software_ com as fases de um projeto.
+
+Para tal alinhamento entre ciclos, é necessário entender que o RUP não será completamente executado, como a própria Estrutura Analítica do Projeto demonstra. Assim, serão realiazas iterações de iniciação, de elaboração e de contrução. Cada um com um objetivo em particular.
+
+A primeira fase com o intuito de estabelecer um visão comum sobre o produto que será desenvolvido. A de elaboração com a finalidade de delimitar a arquitetura sobre a qual o _software_ será desenvolvido e, desta forma, e implementar casos para verificar justamente a arquitetura. Por fim, a de construção para tornar a implementação mais maciçae e aplicar um volume de testes. Devido a mudança para a outra metodologia de desenvolvimento, a fase de contrução não será totalmente executada e a de transição nem será iniciada.
+
+De maneira semelhante o projeto passará por uma mutação na forma de ser gerenciado. Na primeira etapa ele seguirá o seguinte fluxo: _iniciação - planejamento - execução - monitoramento e controle - encerramento_. Tal visão é igual ao que o PMBOK detalha. Tanto que a primeira fase é marcada pelo o Termo de Abertura do Projeto, que proporciona um olhar de como o projeto será gerenciado. Na segunda fase, todo o projeto será planteado, definindo processos de geranciamento para as áreas do projeto, como riscos, escopo, tempo, custo, qualidade, recursos humanos, aquisições e partes interessadas. No monitoramento e controle e na execução será posto em prática o planejamento definido, já no encerramento será relatada as experiências vivenciadas no projeto.
+
 ## 3. Adequação do Modelo Proposto pelo PMBOK
 
+Grande parte do modelo sugerido pelo PMBOK será seguido, com exceção de algumas nuances. Como na fase de iniciação, que já se espera que era seja um pouco mais longa do que o normal, pois no início da disciplina é disperdiçado um certo tempo para montagem dos grupos de trabalhos e dos temas a serem explorados.
+
+Outro fator é o tempo para o planejamento e execução do projeto. Por ser um pouco restrito, ambas atividades serão executados em alguns momentos em paralelo, de modo que, o planejamento será afetado diretamente pelo decorrer do desenvolvimento do produto. Tal fato influência no monitoramento e controle. De qualquer maneira, a proposta do PMBOK bem se encaixa no projeto do aplicativo Missão Nascente.
+
 ## 4. Plano de Gerenciamento de Mudanças
+
+
 
 ## 5. Plano de Gerenciamento de Configuração
 
@@ -43,6 +57,8 @@ O projeto possuirá dois tipos de produtos resultantes das atividades planejadas
 No código, será realizado um controle de versão de forma que todos os integrantes possam ter o histórico, a data, a descrição, os responsáveis e o escopo de cada versão e uma integração contínua. Todas as práticas, ferramentas e políticas que serão adotadas na configuração do _software_ está disponível no [Plano de Gerenciamento de Configuração de _Software_](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software).
 
 ## 6. Manutenção da Integridade das Linhas de Base
+
+% Mateus
 
 ## 7. Comunicação entre as Partes Interessadas
 
