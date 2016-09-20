@@ -7,6 +7,7 @@
 | 16/09/2016 | 2.0 | Linha de base do tempo | Sabryna Sousa |
 | 18/09/2016 | 3.0 | Plano de gerenciamento de configuração, linha de base do escopo e comunicação entre as partes interessadas | Renata Soares |
 | 19/09/2016 | 4.0 | Ciclo de vida do projeto e adequação ao PMBOK | Mateus Manuel |
+| 20/09/2016 | 5.0 | Linha de base do custo | João Vitor Araujo |
 
 -----
 
@@ -75,6 +76,8 @@ A linha de base do tempo corresponde ao cronograma aprovado pelos envolvidos, co
 ![Cronograma](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/Cronograma-JBB.png)
 
 ## 10. Linha de Base de Custo
+
+A linha de base de custo é o orçamento planejado e aprovado pela equipe de gerência do projeto. A linha de base de custo está resumida no [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Termo-de-Abertura-do-Projeto), no qual o orçamento é definido através de uma estimativa baseada em horas de trabalho por semana, além de aquisições de equipamentos. Para uma descrição mais detalhada da previsão de custo, há uma [Planilha de Custo Estimado](), definindo o tempo e o custo estimado de cada atividade da primeira fase do projeto. Tal levantamento foi feito por meio de opinião especializada, estimativa análoga e estimativas de três pontos (Análise PERT).
 
 ## 11. Planos de Gerenciamento
 
