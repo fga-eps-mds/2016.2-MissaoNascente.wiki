@@ -6,6 +6,7 @@
 | 15/09/2016 | 1.0 | Estrutura de tópicos | João Vitor Araujo |
 | 16/09/2016 | 2.0 | Linha de base do tempo | Sabryna Sousa |
 | 18/09/2016 | 3.0 | Plano de gerenciamento de configuração, linha de base do escopo e comunicação entre as partes interessadas | Renata Soares |
+| 19/09/2016 | 4.0 | Ciclo de vida do projeto e adequação ao PMBOK | Mateus Manuel |
 
 -----
 
