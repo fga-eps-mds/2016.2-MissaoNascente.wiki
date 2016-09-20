@@ -14,6 +14,7 @@
 | 08/09/2016 | 10.0 | Banco de dados | Hugo Alves |
 | 08/09/2016 | 11.0 | Visão Lógica | Allan Jefrey |
 | 15/09/2016 | 12.0 | DER,Modelo Lógico | Ronyell Henrique |
+| 20/09/2016| 13.0 | Diagrama de Classes | Roger Lenke |
 -----
 
 [1. Introdução](#1-introdução)  
