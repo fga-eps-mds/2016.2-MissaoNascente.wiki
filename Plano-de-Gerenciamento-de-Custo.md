@@ -51,7 +51,7 @@ O orçamento do projeto será determinado tendo como base a estrutura analítica
 
 O controle de custos terá como base o plano de gerenciamento de custos e informações coletadas acerca do desempenho do trabalho dos envolvidos no projeto. Esse controle será feito por meio do gerenciamento do valor agregado.
 
-As principais dimensões analisadas serão o valor planejado (VP), estimado pela gerência do projeto, o valor agregado (VA), que representa o valor do trabalho terminado e o custo real (CR), que expressa o quanto foi efetivamente gasto na execução do trabalho. Com tais valores obtidos, serão calculados e gerenciados a variação de custos - VC, definida pela diferença entre o valor agregado e o custo real. Essa taxa de variação será convertida em índice de desempenho de custos. Ambos serão detalhados posteriormente.
+As principais dimensões analisadas serão o valor planejado (VP), estimado, em horas, pela gerência do projeto, o valor agregado (VA), que representa o valor do trabalho terminado - calculado por meio da multiplicação das horas planejadas pela porcentagem concluída de cada atividade - e o custo real (CR), que expressa o quanto foi efetivamente gasto na execução do trabalho - calculado pela multiplicação das horas gastas pelos integrantes do projeto pelo preço da hora de cada um. Com tais valores obtidos, serão calculados e gerenciados a variação de custos - VC, definida pela diferença entre o valor agregado e o custo real. Essa taxa de variação será convertida em índice de desempenho de custos. Ambos serão detalhados posteriormente.
 
 ## 3. Unidades de Medida e Precisão
 
