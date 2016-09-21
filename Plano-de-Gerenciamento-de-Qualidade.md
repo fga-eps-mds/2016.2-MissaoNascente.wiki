@@ -4,6 +4,7 @@
 |:---------:|:------:|:-------------:|:-------:|
 |07/09/2016 |  1.0   | Introdução e Processo de Qualidade | Sabryna Sousa |
 |07/09/2016 |  2.0 | Frequência de análise,  ferramentas e métricas | Mateus Manuel |
+|20/09/2016 |  3.0 | Atualizando a ferramenta de coleta de métricas | Mateus Manuel |
 
 -----
 
@@ -64,13 +65,13 @@ A avaliação da qualidade dos artefatos será feita sempre que o documento esti
 
 ### 4. Ferramentas
 
-A principal ferramenta que vai auxiliar na inspeção da qualidade do código é o _Mezuro_, que por sua vez tem como suporte diversas métricas definidas por outros coletores, como o _Analizo_, o _CheckStyle_ e o _CVDAnalY_, que possuem medições precisas e consolidadas no meio da medição de _software_ de qualidade. Além do mais, a escolha do _Mezuro_ foi feita pelo fato da facilidade de uso, pois as configurações necessárias para a coleta das métricas são simples.
+A principal ferramenta que vai auxiliar na inspeção da qualidade do código é o [_Analizo_](http://www.analizo.org/), que por sua vez tem como suporte diversas métricas consolidadas no meio da medição de _software_ de qualidade. Além do mais, a escolha do _Analizo_ foi feita pelo fato da facilidade de uso, pois as configurações necessárias para a coleta das métricas são simples.
 
 Entretanto, a utilização de outras ferramentas não estão descartadas, já que qualidade de um bom produto de _software_ não está limitada a um código de qualidade. Por isso, visa-se utilizar as próprias ferramentas de auxílio e _plugins_ da IDE utilizada, no caso, o _Android Studio_, para que seja feita uma análise além do código, analisando questões de linguagem, de execução dos testes que serão desenvolvidos, entre outras questões que melhorem a visão da qualidade no produto.
 
 ### 4. Métricas
 
-A escolha das métricas tem como base as que o próprio _Mezuro_ disponibilida para a linguagem _Java_ e também na experiência relatada dos gerentes que as estabelecerem como critério de medição que auxilie a manutenibilidade do código pelos desenvolvedores. Os indicadores também foram retirados da ferramenta, ao se observar que são níveis que vão garantir o objetivo estipulado de qualidade de código.
+A escolha das métricas tem como base as que o próprio _Analizo_ disponibilida para a linguagem _Java_ e também na experiência relatada dos gerentes que as estabelecerem como critério de medição que auxilie a manutenibilidade do código pelos desenvolvedores. Os indicadores foram retirados da ferramenta _Mezuro_, ao se observar que são níveis que vão garantir o objetivo estipulado de qualidade de código.
 
 <table>
   <tr>
