@@ -1,7 +1,15 @@
 ### 2ª Iteração
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/metricas2.png)
+Abaixo estão apresentadas as métricas coletadas para as classes criadas na 2ª iteração, durante a fase de Elaboração, na qual foram implementados os casos de uso de Manter Usuário e Realizar Login.
+
+![2-iteracao](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/metricas2.png)
 
 ### 3ª Iteração
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/metricas3.png)
+Abaixo estão apresentadas as métricas coletadas para as classes criadas na 3ª iteração, durante a fase de Construção, na qual foram implementados os casos de uso de Acessar Almanaque e Acessar Elemento.
+
+![3-iteracao](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/metricas3.png)
+
+Após o término foi rodado os testes criados para levantar a cobertura do código. Foi utilizado a feramenta Jacoco, que gera o relatório. Um resumo do mesmo pode ser visto na imagem abaixo.
+
+![cobertura](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/cobertura.png)
