@@ -8,7 +8,7 @@
 | 18/09/2016 | 3.0 | Plano de gerenciamento de configuração, linha de base do escopo e comunicação entre as partes interessadas | Renata Soares |
 | 19/09/2016 | 4.0 | Ciclo de vida do projeto e adequação ao PMBOK | Mateus Manuel |
 | 20/09/2016 | 5.0 | Linha de base do custo | João Vitor Araujo |
-
+| 20/09/2016 | 6.0 | Introdução e gerenciamento de mudança | João Vitor Araujo |
 -----
 
 [1. Introdução](#1-introdução)  
