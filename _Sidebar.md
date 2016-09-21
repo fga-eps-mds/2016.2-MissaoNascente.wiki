@@ -15,6 +15,7 @@
 * [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Riscos)
 * [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
 * [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Qualidade)
+ * [Métricas Coletadas](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/M%C3%A9tricas-de-C%C3%B3digo-Coletadas)
 * [Plano de Gerenciamento de Configuração de Software](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
 * [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
 * [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
