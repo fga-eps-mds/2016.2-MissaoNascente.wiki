@@ -8,13 +8,12 @@
 | 18/09/2016 | 3.0 | Plano de gerenciamento de configuração, linha de base do escopo e comunicação entre as partes interessadas | Renata Soares |
 | 19/09/2016 | 4.0 | Ciclo de vida do projeto e adequação ao PMBOK | Mateus Manuel |
 | 20/09/2016 | 5.0 | Linha de base do custo | João Vitor Araujo |
-| 20/09/2016 | 6.0 | Manutenção da integridade das linhas de base  | Mateus Manuel
 
 -----
 
 [1. Introdução](#1-introdução)  
 [2. Ciclo de Vida do Projeto](#2-ciclo-de-vida-do-projeto)  
-[3. Adequação do Modelo Proposto pelo PMBOK](#3-adequação-do-modelo-proposto-pelo-pmbok)  
+[3. Adequação do Modelo Proposto pelo PMBOK](#3-adequação-do-modelo-proposto-pelo-pmbok)  (#22-referências-bibliográficas)
 [4. Plano de Gerenciamento de Mudanças](#4-plano-de-gerenciamento-de-mudanças)  
 [5. Plano de Gerenciamento de Configuração](#5-plano-de-gerenciamento-de-configuração)   
 [6. Manutenção da Integridade das Linhas de Base](#6-manutenção-da-integridade-das-linhas-de-base)   
@@ -28,6 +27,8 @@
 ------------------------------------
 
 ## 1. Introdução
+
+Este documento tem como objetivo apresentar o Plano de Gerenciamento do Projeto do aplicativo Missão Nascente, definindo o ciclo de vida a ser utilizado no projeto e como ele será aplicado. Ele também define as linhas de base e como ocorrerá a integração do projeto. Por fim, apresenta os _links_ para os planos de gerenciamento do projeto.
 
 ## 2. Ciclo de Vida do Projeto
 
@@ -47,7 +48,13 @@ Outro fator é o tempo para o planejamento e execução do projeto. Por ser um p
 
 ## 4. Plano de Gerenciamento de Mudanças
 
+ O desenvolvimento se dará em duas etapas: uma baseada no RUP e outra baseada no Scrum. O modo como as mudanças serão assimiladas são distintos em relação a cada um dos ciclos de vida. Segundo o [PMBOK](#22-referências-bibliográficas), existem, pelo menos, três tipos de mudanças:
 
+* Ação corretiva: Ação com o intuito de corrigir erros da equipe, visando realinhar o projeto;
+* Ação preventiva: Ação tomada para reduzir a probabilidade de que um risco ocorra;
+* Reparo de defeito: Busca consertar algum defeito no projeto ou no produto final.
+
+Na primeira etapa, as mudanças serão avaliadas pela equipe de gerência - que assumirão o papel de gerentes de mudança. Caberá a eles definirem se uma mudança será ou não assimilada ao projeto, avaliando quais artefatos e etapas serão afetados, reajustando o cronograma de acordo com isso. Na segunda etapa, as mudanças serão assimiladas no início de cada _sprint_, na reunião de planejamento dela, em uma decisão tomada pela equipe ágil de desenvolvimento. 
 
 ## 5. Plano de Gerenciamento de Configuração
 
@@ -61,7 +68,6 @@ No código, será realizado um controle de versão de forma que todos os integra
 
 ## 6. Manutenção da Integridade das Linhas de Base
 
-A fim de manter sólida as linhas de base do projeto é estipulado medidas que vão garantir que nenhuma seja mal administrada na execução do projeto. Desta forma, o escopo sempre será validado com o cliente, de maneira que qualquer mudança necessitará de sua aprovação. O tempo será mantido a partir de medições com as planilhas de horas que cada integrante do grupo registra a hora de início e término da atividade que está realizando. Por fim, o custo será gerenciado com medições em planilhas que registrarão o custo de cada atividade e o cálculo do valor agregado e das aquisições realizadas.
 
 ## 7. Comunicação entre as Partes Interessadas
 
@@ -108,3 +114,5 @@ Planos que foram feitos para a execução, monitoramento e controle da Missão N
 * [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
 
 ## 12. Referências Bibliográficas
+
+* PMI (PROJECT MANAGEMENT INSTITUTE). Um Guia do Conhecimento em Gerenciamento de Projetos (Guia PMBOK®) – Quinta Edição. Newtown Square: Project Management Institute, 2009.
