@@ -3,7 +3,7 @@
 |    Data    |  Versão  |          Descrição          |     Autor     |
 |:----------:|:--------:|:---------------------------:|:-------------:|
 | 20/09/2016 |   1.0    |      Início do Documento    |  Roger Lenke  |
-
+| 20/09/2016 | 2.0 | Testes UC04 - Acessar elemento | Roger Lenke |
 -----
 
 [TC UC 01 - Manter Usuário][tc-uc-01]  
