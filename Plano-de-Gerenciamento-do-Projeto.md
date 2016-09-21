@@ -52,7 +52,7 @@ Na tabela abaixo é possível observar como o PMBOK foi utilizado na área de In
 
 ![Integração](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/integracao.png)
 
-Para as demais áreas, o detalhamento das atividades pode ser visto na [Adequação do Modelo Proposto pelo PMBOK](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Adequa%C3%A7%C3%A3o-do-Modelo-Proposto-pelo-PMBOK).
+Para as demais áreas, o detalhamento das atividades pode ser visto na [Adequação do Modelo Proposto pelo PMBOK](https://docs.google.com/spreadsheets/d/1kSo4Bos-7AYLsZo5tN_1PSK5voMueO_VWVgfh9psdGU/edit?usp=sharing.
 
 ## 4. Plano de Gerenciamento de Mudanças
 
