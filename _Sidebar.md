@@ -44,6 +44,8 @@
 
 :white_check_mark: [Especificação Suplementar](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Especificação-Suplementar)
 
+:ballot_box_with_check: [Relatório de Execução dos Casos de Teste](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste)
+
 **Encerramento Release 1**
 
 :ballot_box_with_check: [_Postmortem_](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Postmortem)
