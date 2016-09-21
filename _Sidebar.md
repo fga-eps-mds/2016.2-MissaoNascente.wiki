@@ -10,18 +10,18 @@
 * [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Plano-de-Gerenciamento-do-Cronograma)
  * [Cronograma](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Cronograma)
 * [Plano de Gerenciamento de Custo](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Custo)
- * [Relatório de Custo](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Relat%C3%B3rio-de-Custo) 
+ * [Relatório de Custo](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Relat%C3%B3rio-de-Custo)
 * [Plano de Gerenciamento dos Requisitos](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-dos-Requisitos)
 * [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
 * [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Riscos)
 * [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
 * [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Qualidade)
  * [Métricas Coletadas](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/M%C3%A9tricas-de-C%C3%B3digo-Coletadas)
-* [Plano de Gerenciamento de Configuração de Software](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
+* [Plano de Gerenciamento de Configuração de _Software_](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
 * [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
 * [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
 
-**Desenvolvimento do Software**
+**Desenvolvimento do _Software_**
 
 * [Documento de Visão](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Documento-de-Vis%C3%A3o)
 * [Documento de Arquitetura](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Documento-de-Arquitetura)
