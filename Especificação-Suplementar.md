@@ -9,7 +9,7 @@
 | 01/09/2016 |   5.0    |   Adicionando Interfaces  |  Hugo Alves |
 | 01/09/2016 | 6.0 | Adicionando Requisitos de Licenciamento | Roger Lenke |
 | 01/09/2016 | 7.0 | Adicionando Introdução | Igor Gabriel |
-| 21/09/2016 | 8.0 | Atualizando Requisitos de Licenciamento | João Paulo Nunes Soares |
+| 21/09/2016 | 8.0 | Atualização dos Requisitos de Licenciamento | João Paulo Nunes Soares |
 
 ----
 [1. Introdução](#1-introdução)  
