@@ -11,8 +11,11 @@
 ####Resultados: 
 |    Casos de Teste    |  Entrada  | Resultado Esperado | Resultado Obtido | Status 
 |:----------:|:--------:|:---------------------------:|:-------------:|:----------:|:--------------:|
-| TC  01   |   Nickname   |        |         |
-| TC  01   |   Nickname   |        |         |
+| TC  01   |   Nickname válido   |   O nome do usuário é cadastrado  |   Nenhuma mensagem de erro  é mostrada ao usuário.      |  OK
+| TC  02   |   Nickname inválido  |  O sistema notifica no campo que o nickname é inválido e aguarda um novo nickname    |     Uma mensagem que o nickname é inválido é mostrada ao usuário    |   OK
+| TC  02   |   Nickname já cadastrado  |     O sistema retorna uma mensagem informando que este nickname já foi cadastrado   |   Uma mensagem informando que o nickname inserido já foi cadastrado é mostrada ao usuário | OK
+| TC  01   |   Senha válida   |  A senha do usuário é cadastrada      |    Nenhuma mensagem de erro é mostrada ao usuário    | OK
+| TC  02   |   Senha inválida   |   O sistema notifica no campo que a senha é inválida e aguarda uma nova senha     |     Uma mensagem informando que um dos campos de senha é inválido é mostrada ao usuário.    | OK
 | TC  01   |   Nickname   |        |         |
 | TC  01   |   Nickname   |        |         |
 | TC  01   |   Nickname   |        |         |
