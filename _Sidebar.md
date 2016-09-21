@@ -10,6 +10,7 @@
 * [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Plano-de-Gerenciamento-do-Cronograma)
  * [Cronograma](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Cronograma)
 * [Plano de Gerenciamento de Custo](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Custo)
+ *[Relatório de Custos](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Relat%C3%B3rio-de-Custos) 
 * [Plano de Gerenciamento dos Requisitos](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-dos-Requisitos)
 * [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
 * [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Riscos)
