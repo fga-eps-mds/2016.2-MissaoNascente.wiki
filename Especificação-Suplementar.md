@@ -101,5 +101,5 @@
 
 <br>
 ### 6. Requisitos de Licenciamento
-<p align = "justify">Este aplicativo é _software_ livre : você pode redistribuí-lo e / ou modificá-lo sob os termos da _GNU General Public License_ conforme publicada pela _Free Software Foundation_ , tanto a versão 3 da licença ou qualquer versão posterior.
+<p align = "justify">Este programa é um  _software_ livre : você pode redistribuí-lo e / ou modificá-lo sob os termos da _GNU General Public License_ conforme publicada pela _Free Software Foundation_ , tanto a versão 3 da licença ou qualquer versão posterior.
 <p align = "justify">A funcionalidade do Missão Nascente é garantida apenas para os exploradores, sendo a exploração reduzida a área do Jardim Botânico de Brasília. O uso deste para outros fins não é assegurado pelos desenvolvedores.
