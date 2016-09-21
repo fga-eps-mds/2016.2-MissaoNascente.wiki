@@ -1,15 +1,15 @@
-## 1. Estimativa de Custo
+## 1. Estimativa de Custo x Custo Real x Valor Agregado
 
-![custos-estimativa.png](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/custos-estimativa.png)
+![custo.png](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/custo.png)
 
-## 2. Custo Real
+[Clique aqui para ampliar a visualização](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/custo.png)
 
-![custos-real.png](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/custos-real.png)
+## 2. Gráficos
 
-## 3. Valor Agregado
+![graficos.png](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/graficos.png)
 
-![valor-agregado.png](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/valor-agregado.png)
+[Clique aqui para ampliar a visualização](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/graficos.png)
 
-[Clique aqui para ampliar a visualização](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/custos-estimativa.png)
+-----------------------------------------
 
-Disponível para _download_ em: [https://docs.google.com/spreadsheets/d/1tJa1AQiLxoIFuPRiQQRmXt2WUQ3HaOjso29cVahgg-Y/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1tJa1AQiLxoIFuPRiQQRmXt2WUQ3HaOjso29cVahgg-Y/edit?usp=sharing)
+Planilha completa disponível para _download_ e visualização em: [https://docs.google.com/spreadsheets/d/1tJa1AQiLxoIFuPRiQQRmXt2WUQ3HaOjso29cVahgg-Y/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1tJa1AQiLxoIFuPRiQQRmXt2WUQ3HaOjso29cVahgg-Y/edit?usp=sharing)
