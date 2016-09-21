@@ -13,7 +13,7 @@
 
 [1. Introdução](#1-introdução)  
 [2. Ciclo de Vida do Projeto](#2-ciclo-de-vida-do-projeto)  
-[3. Adequação do Modelo Proposto pelo PMBOK](#3-adequação-do-modelo-proposto-pelo-pmbok)  (#22-referências-bibliográficas)
+[3. Adequação do Modelo Proposto pelo PMBOK](#3-adequação-do-modelo-proposto-pelo-pmbok)  
 [4. Plano de Gerenciamento de Mudanças](#4-plano-de-gerenciamento-de-mudanças)  
 [5. Plano de Gerenciamento de Configuração](#5-plano-de-gerenciamento-de-configuração)   
 [6. Manutenção da Integridade das Linhas de Base](#6-manutenção-da-integridade-das-linhas-de-base)   
