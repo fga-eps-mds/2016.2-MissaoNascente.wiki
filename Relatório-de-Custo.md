@@ -18,7 +18,7 @@
 | Notebook com ferramentas de desenvolvimento | R$2.000,00 | 10 | R$ 20.000,00 |
 | Plano de Internet Banda Larga	| R$104,90 | 10 por 4 meses | R$ 4.196,00 |
 | Custo Total Estimado| - | - | R$ 52.072,60 |
-Total	-	-	R$91.615,78
+| **Total** | **-** | **-** | **R$91.615,78** |
 
 -----------------------------------------
 
