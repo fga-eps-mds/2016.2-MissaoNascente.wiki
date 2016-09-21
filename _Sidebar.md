@@ -29,6 +29,7 @@
 * [Especificações de Casos de Teste](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Especifica%C3%A7%C3%B5es-de-Casos-de-Teste)
  * [Relatório de Execução dos Casos de Teste](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste)
 * [Especificação Suplementar](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Especificação-Suplementar)
+* [Protótipo de Alta Fidelidade](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade)
 
 **Encerramento Release 1**
 
