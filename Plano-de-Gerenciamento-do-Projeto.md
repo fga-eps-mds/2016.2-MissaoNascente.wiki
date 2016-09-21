@@ -8,7 +8,8 @@
 | 18/09/2016 | 3.0 | Plano de gerenciamento de configuração, linha de base do escopo e comunicação entre as partes interessadas | Renata Soares |
 | 19/09/2016 | 4.0 | Ciclo de vida do projeto e adequação ao PMBOK | Mateus Manuel |
 | 20/09/2016 | 5.0 | Linha de base do custo | João Vitor Araujo |
-| 20/09/2016 | 6.0 | Introdução e gerenciamento de mudança | João Vitor Araujo |
+| 20/09/2016 | 6.0 | Manutenção da integridade das linhas de base  | Mateus Manuel |
+| 20/09/2016 | 7.0 | Introdução e gerenciamento de mudança | João Vitor Araujo |
 -----
 
 [1. Introdução](#1-introdução)  
@@ -54,7 +55,7 @@ Outro fator é o tempo para o planejamento e execução do projeto. Por ser um p
 * Ação preventiva: Ação tomada para reduzir a probabilidade de que um risco ocorra;
 * Reparo de defeito: Busca consertar algum defeito no projeto ou no produto final.
 
-Na primeira etapa, as mudanças serão avaliadas pela equipe de gerência - que assumirão o papel de gerentes de mudança. Caberá a eles definirem se uma mudança será ou não assimilada ao projeto, avaliando quais artefatos e etapas serão afetados, reajustando o cronograma de acordo com isso. Na segunda etapa, as mudanças serão assimiladas no início de cada _sprint_, na reunião de planejamento dela, em uma decisão tomada pela equipe ágil de desenvolvimento. 
+Na primeira etapa, as mudanças serão avaliadas pela equipe de gerência - que assumirão o papel de gerentes de mudança. Caberá a eles definirem se uma| 20/09/2016 | 6.0 | Manutenção da integridade das linhas de base  | Mateus Manuel mudança será ou não assimilada ao projeto, avaliando quais artefatos e etapas serão afetados, reajustando o cronograma de acordo com isso. Na segunda etapa, as mudanças serão assimiladas no início de cada _sprint_, na reunião de planejamento dela, em uma decisão tomada pela equipe ágil de desenvolvimento. 
 
 ## 5. Plano de Gerenciamento de Configuração
 
@@ -68,6 +69,7 @@ No código, será realizado um controle de versão de forma que todos os integra
 
 ## 6. Manutenção da Integridade das Linhas de Base
 
+A fim de manter sólida as linhas de base do projeto é estipulado medidas que vão garantir que nenhuma seja mal administrada na execução do projeto. Desta forma, o escopo sempre será validado com o cliente, de maneira que qualquer mudança necessitará de sua aprovação. O tempo será mantido a partir de medições com as planilhas de horas que cada integrante do grupo registra a hora de início e término da atividade que está realizando. Por fim, o custo será gerenciado com medições em planilhas que registrarão o custo de cada atividade e o cálculo do valor agregado e das aquisições realizadas.
 
 ## 7. Comunicação entre as Partes Interessadas
 
