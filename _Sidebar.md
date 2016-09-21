@@ -4,7 +4,6 @@
 
 * [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Termo-de-Abertura-do-Projeto)
 * [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-do-Projeto)
- * [Adequação do Modelo Proposto pelo PMBOK](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Adequa%C3%A7%C3%A3o-do-Modelo-Proposto-pelo-PMBOK)
 * [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Escopo)
  * [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Estrutura-Anal%C3%ADtica-do-Projeto)
 * [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Plano-de-Gerenciamento-do-Cronograma)
