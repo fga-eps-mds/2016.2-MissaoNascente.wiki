@@ -3,8 +3,9 @@
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
 |07/09/2016 |  1.0   | Introdução e Processo de Qualidade | Sabryna Sousa |
-|07/09/2016 |  2.0 | Frequência de análise,  ferramentas e métricas | Mateus Manuel |
-|20/09/2016 |  3.0 | Atualizando a ferramenta de coleta de métricas | Mateus Manuel |
+|07/09/2016 |  2.0   | Frequência de análise,  ferramentas e métricas | Mateus Manuel |
+|20/09/2016 |  3.0   | Atualizando a ferramenta de coleta de métricas | Mateus Manuel |
+|20/09/2016 |  4.0   | Revisão | Sabryna Sousa |
 
 -----
 
@@ -71,7 +72,7 @@ Entretanto, a utilização de outras ferramentas não estão descartadas, já qu
 
 ### 4. Métricas
 
-A escolha das métricas tem como base as que o próprio _Analizo_ disponibilida para a linguagem _Java_ e também na experiência relatada dos gerentes que as estabelecerem como critério de medição que auxilie a manutenibilidade do código pelos desenvolvedores. Os indicadores foram retirados da ferramenta _Mezuro_, ao se observar que são níveis que vão garantir o objetivo estipulado de qualidade de código.
+A escolha das métricas tem como base as que o _Analizo_ disponibiliza para a linguagem _Java_ e também na experiência relatada dos gerentes que as estabelecerem como critério de medição, para garantir a manutenibilidade do código pelos desenvolvedores. Os indicadores foram retirados da ferramenta _Analizo_, ao se observar que são níveis que vão garantir o objetivo estipulado de qualidade de código.
 
 <table>
   <tr>
