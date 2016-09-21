@@ -88,9 +88,8 @@ A declaração de escopo do projeto e os processos que o envolvem encontram-se n
 
 ## 9. Linha de Base do Cronograma
 
-A linha de base corresponde ao cronograma aprovado pelos envolvidos, com datas de início e fim, para que tenha-se um controle do que foi planejado e das mudanças que podem ocorrer ao decorrer do projeto. Logo abaixo, encontra-se o cronograma:
-
-![Cronograma](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/Cronograma-JBB.png)
+A linha de base do cronograma corresponde ao cronograma aprovado pelos envolvidos, com datas de início e fim, para que tenha-se um controle do que foi planejado e das mudanças que podem ocorrer ao decorrer do projeto. 
+* [Cronograma](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Cronograma)
 
 ## 10. Linha de Base de Custo
 
@@ -101,6 +100,8 @@ A linha de base de custo é o orçamento planejado e aprovado pela equipe de ger
 Planos que foram feitos para a execução, monitoramento e controle da Missão Nascente:
 
 * [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Escopo)
+
+* [Plano de Gerenciamento dos Requisitos](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Plano-de-Gerenciamento-dos-Requisitos)
 
 * [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-do-Cronograma)
 
