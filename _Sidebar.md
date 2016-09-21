@@ -12,7 +12,7 @@
 
 :white_check_mark: [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Escopo)
 
-:white_check_mark: [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Tempo)
+:white_check_mark: [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Plano-de-Gerenciamento-do-Cronograma)
 
 :white_check_mark: [Plano de Gerenciamento de Custo](https://github.com/fga-gpp-mds/2016.2-Time02/wiki/Plano-de-Gerenciamento-de-Custo)
 
