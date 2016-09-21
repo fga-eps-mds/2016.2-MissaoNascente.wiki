@@ -10,6 +10,6 @@ Abaixo estão apresentadas as métricas coletadas para as classes criadas na 3ª
 
 ![3-iteracao](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/metricas3.png)
 
-Após o término foi rodado os testes criados para levantar a cobertura do código. Foi utilizado a feramenta Jacoco, que gera o relatório. Um resumo do mesmo pode ser visto na imagem abaixo.
+Após o término, foram rodados os testes criados para levantar a cobertura do código. Foi utilizado a ferramenta Jacoco, que gera um relatório. Um resumo do mesmo pode ser visto na imagem abaixo.
 
 ![cobertura](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/cobertura.png)
