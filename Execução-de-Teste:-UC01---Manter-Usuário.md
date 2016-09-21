@@ -1,4 +1,3 @@
-#### Testes UC01
 
 #####Classes de Equivalência:
 
