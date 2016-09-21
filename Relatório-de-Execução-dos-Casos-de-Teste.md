@@ -11,7 +11,7 @@
 [TC UC 03 - Acessar Almanaque][tc-uc-03]  
 [TC UC 04 - Acessar Elemento][tc-uc-04]  
 
-[tc-uc-01]: www.google.com  
-[tc-uc-02]: www.google.com  
-[tc-uc-03]: www.google.com  
-[tc-uc-04]: www.google.com  
+[tc-uc-01]: https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Execu%C3%A7%C3%A3o-de-Teste:-UC01---Manter-Usu%C3%A1rio
+[tc-uc-02]: https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Execu%C3%A7%C3%A3o-de-Teste:-UC02---Realizar-Login  
+[tc-uc-03]: https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Execu%C3%A7%C3%A3o-de-Teste:-UC03---Acessar-Almanaque  
+[tc-uc-04]: https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Execu%C3%A7%C3%A3o-de-Teste:-UC04---Acessar-Elemento
