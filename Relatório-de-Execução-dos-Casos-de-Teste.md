@@ -4,6 +4,7 @@
 |:----------:|:--------:|:---------------------------:|:-------------:|
 | 20/09/2016 |   1.0    |      Início do Documento    |  Roger Lenke  |
 | 20/09/2016 | 2.0 | Testes UC04 - Acessar elemento | Roger Lenke |
+| 20/09/2016 | 3.0 | Testes UC02 - Realizar _login_ | Igor Gabriel |
 -----
 
 [TC UC 01 - Manter Usuário][tc-uc-01]  
