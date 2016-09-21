@@ -10,6 +10,7 @@
 | 20/09/2016 | 5.0 | Linha de base do custo | João Vitor Araujo |
 | 20/09/2016 | 6.0 | Manutenção da integridade das linhas de base  | Mateus Manuel |
 | 20/09/2016 | 7.0 | Introdução e gerenciamento de mudança | João Vitor Araujo |
+| 21/09/2016 | 8.0 | Adequação do Modelo Proposto pelo PMBOK | Sabryna Sousa |
 -----
 
 [1. Introdução](#1-introdução)  
@@ -20,7 +21,7 @@
 [6. Manutenção da Integridade das Linhas de Base](#6-manutenção-da-integridade-das-linhas-de-base)   
 [7. Comunicação entre as Partes Interessadas](#7-comunicação-entre-as-partes-interessadas)   
 [8. Linha de Base do Escopo](#8-linha-de-base-do-escopo)   
-[9. Linha de Base do Tempo](#9-linha-de-base-do-tempo)   
+[9. Linha de Base do Cronograma](#9-linha-de-base-do-cronograma)   
 [10. Linha de Base de Custo](#10-linha-de-base-de-custo)   
 [11. Planos de Gerenciamento](#11-planos-de-gerenciamento)   
 [12. Referências Bibliográficas](#22-referências-bibliográficas)   
@@ -46,6 +47,12 @@ De maneira semelhante o projeto passará por uma mutação na forma de ser geren
 Grande parte do modelo sugerido pelo PMBOK será seguido, com exceção de algumas nuances. Como na fase de iniciação, que já se espera que era seja um pouco mais longa do que o normal, pois no início da disciplina é desperdiçado um certo tempo para montagem dos grupos de trabalhos e dos temas a serem explorados.
 
 Outro fator é o tempo para o planejamento e execução do projeto. Por ser um pouco restrito, ambas atividades serão executados em alguns momentos em paralelo, de modo que, o planejamento será afetado diretamente pelo decorrer do desenvolvimento do produto. Tal fato influenciará no monitoramento e controle. De qualquer maneira, a proposta do PMBOK se encaixa no projeto do aplicativo Missão Nascente.
+
+Na tabela abaixo é possível observar como o PMBOK foi utilizado na área de Integração do projeto:
+
+![Integração](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/integracao.png)
+
+Para as demais áreas, o detalhamento das atividades pode ser visto na [Adequação do Modelo Proposto pelo PMBOK](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Adequa%C3%A7%C3%A3o-do-Modelo-Proposto-pelo-PMBOK).
 
 ## 4. Plano de Gerenciamento de Mudanças
 
@@ -79,9 +86,9 @@ A comunicação entre as partes interessadas está descrita no [Plano de Gerenci
 
 A declaração de escopo do projeto e os processos que o envolvem encontram-se no [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Escopo) e a listagem das tarefas do projeto organizadas de forma hierárquica encontra-se na [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Estrutura-Anal%C3%ADtica-do-Projeto).
 
-## 9. Linha de Base do Tempo
+## 9. Linha de Base do Cronograma
 
-A linha de base do tempo corresponde ao cronograma aprovado pelos envolvidos, com datas de início e fim, para que se tenha um controle do que foi planejado e das mudanças que podem ocorrer ao decorrer do projeto. Logo abaixo, encontra-se o cronograma:
+A linha de base corresponde ao cronograma aprovado pelos envolvidos, com datas de início e fim, para que tenha-se um controle do que foi planejado e das mudanças que podem ocorrer ao decorrer do projeto. Logo abaixo, encontra-se o cronograma:
 
 ![Cronograma](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/Cronograma-JBB.png)
 
@@ -95,7 +102,7 @@ Planos que foram feitos para a execução, monitoramento e controle da Missão N
 
 * [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Escopo)
 
-* [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Tempo)
+* [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-do-Cronograma)
 
 * [Plano de Gerenciamento de Custo](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Custo)
 
