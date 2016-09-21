@@ -25,6 +25,11 @@ A Missão Nascente foi modelada e construída durante a _Release_ 1, tendo seu i
 
 #### 2.1 Escopo
 
+Todas as funcionalidades planejadas para esta _release_ foram concluídas, sendo elas: Manter Usuário, Realizar _Login_, Acessar Elemento e Acessar Almanaque.
+
 #### 2.2 Tempo 
 
+As atividades planejadas foram concluídas, tendo atrasos nas iterações 1 e 2. O tempo planejado foi de 908:40 e o tempo real foi de 1003:05.
+
 #### 2.3 Custo
+
