@@ -8,6 +8,7 @@
 | 18/09/2016 | 3.0 | Plano de gerenciamento de configuração, linha de base do escopo e comunicação entre as partes interessadas | Renata Soares |
 | 19/09/2016 | 4.0 | Ciclo de vida do projeto e adequação ao PMBOK | Mateus Manuel |
 | 20/09/2016 | 5.0 | Linha de base do custo | João Vitor Araujo |
+| 20/09/2016 | 6.0 | Manutenção da integridade das linhas de base  | Mateus Manuel
 
 -----
 
@@ -60,6 +61,7 @@ No código, será realizado um controle de versão de forma que todos os integra
 
 ## 6. Manutenção da Integridade das Linhas de Base
 
+A fim de manter sólida as linhas de base do projeto é estipulado medidas que vão garantir que nenhuma seja mal administrada na execução do projeto. Desta forma, o escopo sempre será validado com o cliente, de maneira que qualquer mudança necessitará de sua aprovação. O tempo será mantido a partir de medições com as planilhas de horas que cada integrante do grupo registra a hora de início e término da atividade que está realizando. Por fim, o custo será gerenciado com medições em planilhas que registrarão o custo de cada atividade e o cálculo do valor agregado e das aquisições realizadas.
 
 ## 7. Comunicação entre as Partes Interessadas
 
