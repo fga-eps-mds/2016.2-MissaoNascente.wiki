@@ -34,3 +34,4 @@
 
 * [_Postmortem_](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Postmortem)
 * [_Release Notes_](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Release-Notes)
+* [Slide da Apresentação](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/slide-missaonascente.pdf)
