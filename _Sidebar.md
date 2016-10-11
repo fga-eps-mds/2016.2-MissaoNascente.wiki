@@ -1,10 +1,12 @@
-**Release 2**
+#### **_Release_ 2**
 
-* [Planejamento da Release](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Planejamento-da-Release)
+* [Planejamento da _Release_](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Planejamento-da-Release)
 
-* [Sprint 0](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Sprint-0)
+**_Sprints_**
 
-**Release 1**
+* [_Sprint_ 0](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Sprint-0)
+
+#### **_Release_ 1**
 
 **Gerenciamento do Projeto**
 
@@ -36,7 +38,7 @@
 * [Especificação Suplementar](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Especificação-Suplementar)
 * [Protótipo de Alta Fidelidade](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade)
 
-**Encerramento Release 1**
+**Encerramento _Release_ 1**
 
 * [_Postmortem_](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Postmortem)
 * [_Release Notes_](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Release-Notes)
