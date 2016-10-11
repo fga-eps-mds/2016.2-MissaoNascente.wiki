@@ -1,3 +1,7 @@
+**Release 2**
+
+* [Sprint 0](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Sprint-0)
+
 **Release 1**
 
 **Gerenciamento do Projeto**
