@@ -4,6 +4,6 @@ A primeira semana (25 de setembro até 01º de outubro) foi designada para o pla
 
 A partir de então, foram definidas as _features_. Abaixo se encontra o _roadmap_ com as features, e em seguida as histórias, com seus respectivos pontos estabelecidos.
 
-![roadmap.png](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/roadmap.png)
+![roadmap.png](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/roadmap.png)
 
-[Clique aqui para ampliar a visualização](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/roadmap.png)
+[Clique aqui para ampliar a visualização](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/roadmap.png)
