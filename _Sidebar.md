@@ -5,6 +5,7 @@
 **_Sprints_**
 
 * [_Sprint_ 0](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Sprint-0)
+* [_Sprint_ 1](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Sprint-1)
 
 #### **_Release_ 1**
 
