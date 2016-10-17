@@ -7,3 +7,9 @@ A partir de então, foram definidas as _features_. Abaixo se encontra o _roadmap
 ![roadmap.png](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/roadmap.png)
 
 [Clique aqui para ampliar a visualização](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/roadmap.png)
+
+### Quadro de Conhecimento Inicial
+
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/conhecimentoInicial.png)
+
+
