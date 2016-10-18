@@ -14,56 +14,62 @@
 
 #### _**Tasks**_
 
-- [ ] Adicionar API.
+- [x] Adicionar API.
 
-- [ ] Criptografar senha.
+- [x] Criptografar senha.
 
-- [ ] Manipular senha criptografada.
+- [x] Manipular senha criptografada.
 
 **Pontos:** 2
 
 **Responsáveis:** João Paulo e Sabryna Sousa
 
+**Status:** Concluída
+
 -------
 
-**TS02** - Eu, como desenvolvedor, desejo refatorar a view para evoluir o design do aplicativo.
+**TS02** - Eu, como desenvolvedor, desejo reestruturar os _layouts_ para evoluir o design do aplicativo. #6.
 
 #### _**Tasks**_
 
-- [ ] Aplicar boas práticas de _Android_ no _xml_.
+- [x] Aplicar boas práticas de _Android_ no _xml_.
 
-- [ ] Aplicar identidade visual.
+- [x] Aplicar identidade visual.
 
 **Pontos:** 8
 
 **Responsáveis:** Mateus Manuel e Renata Soares
 
+**Status:** Concluída
+
 --------
 
-**TS03** - Eu, como desenvolvedor, desejo refatorar o código para garantir manutenibilidade.
+**TS03** - Eu, como desenvolvedor, desejo modularizar os métodos para garantir manutenibilidade.
 
 #### _**Tasks**_
 
-- [ ] Aplicar boas práticas de _Android_.
+- [x] Aplicar boas práticas de _Android_.
 
-- [ ] Refatorar _models_ para atingir melhores indicadores nas métricas.
+- [x] Modularizar _models_ para atingir melhores indicadores nas métricas.
 
-- [ ] Refatorar _controllers_ para atingir melhores indicadores nas métricas.
+- [x] Modularizar _controllers_ para atingir melhores indicadores nas métricas.
 
 **Pontos:** 3
 
 **Responsáveis:** João Paulo e Sabryna Sousa
+
+**Status:** Concluída
 
 -------
 **TS04** - Eu, como desenvolvedor, desejo reestruturar o banco de dados para otimizar o acesso aos dados.
 
 #### **_Tasks_**
 
-- [ ] Refazer a _dao_ de elemento.
+- [x] Refazer a _dao_ de elemento.
 
-- [ ] Corrigir a _dao_ de livro.
+- [x] Corrigir a _dao_ de livro.
 
-- [ ] Corrigir _model_ de elemento.
+- [x] Corrigir _model_ de elemento.
 
 - [ ] Modificar como os elementos são transferidos para a _Activity_.
 
@@ -71,25 +77,29 @@
 
 **Responsáveis:** Allan Jefrey e Ronyell Henrique
 
+**Status:** Concluída
+
 --------------
 
-**US01** - Eu, como explorador, desejo ler QRCode para identificar elemento. 
+**US01** - Eu, como explorador, desejo ler _QRCode_ para identificar elemento. 
 
 #### **_Tasks_**
 
-- [ ] Estabelecer comunicação com o aplicativo da câmera.
+- [x] Estabelecer comunicação com o aplicativo da câmera.
 
-- [ ] 	Reconhecer o _QRCode_.
+- [x] 	Reconhecer o _QRCode_.
 
-- [ ] Extrair código do _QRCode_.
+- [x] Extrair código do _QRCode_.
 
 #### **Critérios de Aceitação**
 
-- [ ]  O explorador deve conseguir reconhecer um _QRCode_ pela câmera do celular.
+- [x]  O explorador deve conseguir reconhecer um _QRCode_ pela câmera do celular.
 
 **Pontos:** 3
 
 **Responsáveis:** Igor Gabriel e Roger Lenke
+
+**Status:** Concluída
 
 -----------
 
@@ -97,16 +107,44 @@
 
 #### **_Tasks_**
 	
-- [ ] Associar _QRCode_ com elemento.
+- [x] Associar _QRCode_ com elemento.
 	
-- [ ] Exibir descrição resumida do elemento registrado.
+- [x] Exibir descrição resumida do elemento registrado.
 	
-- [ ] Desbloquear elemento para o explorador.    
+- [x] Desbloquear elemento para o explorador.    
 
 #### Critérios de Aceitação
 
-- [ ]  O explorador deve ler uma descrição resumida do elemento registrado.
+- [x]  O explorador deve ler uma descrição resumida do elemento registrado.
 
 **Pontos:** 5
 
 **Responsáveis:** Hugo Alves e João Vitor
+
+**Status:** Concluída
+
+-----
+
+**US03** - Eu, como explorador, desejo acessar meus dados em outros dispositivos para poder utilizar as minhas informações em qualquer aparelho.
+
+#### **_Tasks_**   
+
+- [x] Registrar dados no servidor _online_.
+  
+- [ ] Ter acesso remoto aos dados.
+
+- [ ] Alterar os dados remotamente.
+
+- [ ] Deletar os dados remotamente. 
+
+#### **Critérios de Aceitação**
+
+- [x] O explorador deve acessar a sua conta em diferentes dispositivos.
+
+- [ ] O explorador deve registrar, alterar e deletar os dados da sua conta utilizando a _internet_.
+
+**Pontos:** 2 pontos
+
+**Responsáveis:** Hugo Alves e Roger Lenke
+
+**Status:** Não concluída
