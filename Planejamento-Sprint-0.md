@@ -14,17 +14,15 @@
 
 #### _**Tasks**_
 
-- [x] Adicionar API.
+- [ ] Adicionar API.
 
-- [x] Criptografar senha.
+- [ ] Criptografar senha.
 
-- [x] Manipular senha criptografada.
+- [ ] Manipular senha criptografada.
 
 **Pontos:** 2
 
 **Responsáveis:** João Paulo e Sabryna Sousa
-
-**Status:** Concluída
 
 -------
 
@@ -32,15 +30,13 @@
 
 #### _**Tasks**_
 
-- [x] Aplicar boas práticas de _Android_ no _xml_.
+- [ ] Aplicar boas práticas de _Android_ no _xml_.
 
-- [x] Aplicar identidade visual.
+- [ ] Aplicar identidade visual.
 
 **Pontos:** 8
 
 **Responsáveis:** Mateus Manuel e Renata Soares
-
-**Status:** Concluída
 
 --------
 
@@ -48,28 +44,26 @@
 
 #### _**Tasks**_
 
-- [x] Aplicar boas práticas de _Android_.
+- [ ] Aplicar boas práticas de _Android_.
 
-- [x] Modularizar _models_ para atingir melhores indicadores nas métricas.
+- [ ] Modularizar _models_ para atingir melhores indicadores nas métricas.
 
-- [x] Modularizar _controllers_ para atingir melhores indicadores nas métricas.
+- [ ] Modularizar _controllers_ para atingir melhores indicadores nas métricas.
 
 **Pontos:** 3
 
 **Responsáveis:** João Paulo e Sabryna Sousa
-
-**Status:** Concluída
 
 -------
 **TS04** - Eu, como desenvolvedor, desejo reestruturar o banco de dados para otimizar o acesso aos dados.
 
 #### **_Tasks_**
 
-- [x] Refazer a _dao_ de elemento.
+- [ ] Refazer a _dao_ de elemento.
 
-- [x] Corrigir a _dao_ de livro.
+- [ ] Corrigir a _dao_ de livro.
 
-- [x] Corrigir _model_ de elemento.
+- [ ] Corrigir _model_ de elemento.
 
 - [ ] Modificar como os elementos são transferidos para a _Activity_.
 
@@ -77,29 +71,25 @@
 
 **Responsáveis:** Allan Jefrey e Ronyell Henrique
 
-**Status:** Concluída
-
 --------------
 
 **US01** - Eu, como explorador, desejo ler _QRCode_ para identificar elemento. 
 
 #### **_Tasks_**
 
-- [x] Estabelecer comunicação com o aplicativo da câmera.
+- [ ] Estabelecer comunicação com o aplicativo da câmera.
 
-- [x] 	Reconhecer o _QRCode_.
+- [ ] 	Reconhecer o _QRCode_.
 
-- [x] Extrair código do _QRCode_.
+- [ ] Extrair código do _QRCode_.
 
 #### **Critérios de Aceitação**
 
-- [x]  O explorador deve conseguir reconhecer um _QRCode_ pela câmera do celular.
+- [ ]  O explorador deve conseguir reconhecer um _QRCode_ pela câmera do celular.
 
 **Pontos:** 3
 
 **Responsáveis:** Igor Gabriel e Roger Lenke
-
-**Status:** Concluída
 
 -----------
 
@@ -107,21 +97,19 @@
 
 #### **_Tasks_**
 	
-- [x] Associar _QRCode_ com elemento.
+- [ ] Associar _QRCode_ com elemento.
 	
-- [x] Exibir descrição resumida do elemento registrado.
+- [ ] Exibir descrição resumida do elemento registrado.
 	
-- [x] Desbloquear elemento para o explorador.    
+- [ ] Desbloquear elemento para o explorador.    
 
 #### Critérios de Aceitação
 
-- [x]  O explorador deve ler uma descrição resumida do elemento registrado.
+- [ ]  O explorador deve ler uma descrição resumida do elemento registrado.
 
 **Pontos:** 5
 
 **Responsáveis:** Hugo Alves e João Vitor
-
-**Status:** Concluída
 
 -----
 
@@ -129,7 +117,7 @@
 
 #### **_Tasks_**   
 
-- [x] Registrar dados no servidor _online_.
+- [ ] Registrar dados no servidor _online_.
   
 - [ ] Ter acesso remoto aos dados.
 
@@ -139,12 +127,10 @@
 
 #### **Critérios de Aceitação**
 
-- [x] O explorador deve acessar a sua conta em diferentes dispositivos.
+- [ ] O explorador deve acessar a sua conta em diferentes dispositivos.
 
 - [ ] O explorador deve registrar, alterar e deletar os dados da sua conta utilizando a _internet_.
 
-**Pontos:** 2 pontos
+**Pontos:** 8 pontos
 
 **Responsáveis:** Hugo Alves e Roger Lenke
-
-**Status:** Não concluída
