@@ -15,25 +15,23 @@
 
 #### **_Tasks_**   
 
-- [x] Registrar dados no servidor _online_.
+- [ ] Registrar dados no servidor _online_.
   
-- [x] Ter acesso remoto aos dados.
+- [ ] Ter acesso remoto aos dados.
 
-- [x] Alterar os dados remotamente.
+- [ ] Alterar os dados remotamente.
 
-- [x] Deletar os dados remotamente. 
+- [ ] Deletar os dados remotamente. 
 
 #### **Critérios de Aceitação**
 
-- [x] O explorador deve acessar a sua conta em diferentes dispositivos.
+- [ ] O explorador deve acessar a sua conta em diferentes dispositivos.
 
-- [x] O explorador deve registrar, alterar e deletar os dados da sua conta utilizando a _internet_.
+- [ ] O explorador deve registrar, alterar e deletar os dados da sua conta utilizando a _internet_.
 
 **Pontos:** 8
 
 **Responsáveis:** Hugo Alves e Roger Lenke
-
-**Status:** Concluída
 
 ------
 
@@ -41,19 +39,17 @@
 
 #### **_Tasks_**   
 
-- [x]  Associar elemento ao usuário.
+- [ ]  Associar elemento ao usuário.
 
-- [x] Relacionar o elemento à data de registro.
+- [ ] Relacionar o elemento à data de registro.
 
 #### **Critérios de Aceitação**
 
-- [x] O explorador deve acessar os elementos que registrou em diferentes livros de acordo com o período do registro.
+- [ ] O explorador deve acessar os elementos que registrou em diferentes livros de acordo com o período do registro.
 
 **Pontos:** 3
 
 **Responsáveis:** João Paulo e Ronyell Henrique
-
-**Status:** Concluída
 
 ------
 
@@ -61,25 +57,23 @@
 
 #### **_Tasks_**   
 
-- [x] Abrir o aplicativo da câmera.
+- [ ] Abrir o aplicativo da câmera.
   
-- [x] Gerenciar salvamento da foto.
+- [ ] Gerenciar salvamento da foto.
 
-- [x] Salvar foto no celular.
+- [ ] Salvar foto no celular.
 
-- [x] Atribuir foto ao elemento capturado.
+- [ ] Atribuir foto ao elemento capturado.
 
 #### **Critérios de Aceitação**
 
-- [x] O explorador deve ser capaz de tirar a foto do elemento que capturou.
+- [ ] O explorador deve ser capaz de tirar a foto do elemento que capturou.
 
-- [x] A descrição do elemento capturado deve conter a foto tirada pelo usuário.
+- [ ] A descrição do elemento capturado deve conter a foto tirada pelo usuário.
 
 **Pontos:** 8
 
 **Responsáveis:** Allan Jefrey e João Vitor
-
-**Status:** Concluída
 
 ------
 
@@ -87,12 +81,10 @@
 
 #### **_Tasks_**   
 
-- [x] Fazer upload de arquivos.
+- [ ] Fazer upload de arquivos.
   
-- [x] Estabelecer comunicação com o banco _online_.
+- [ ] Estabelecer comunicação com o banco _online_.
 
 **Pontos:** 5
 
 **Responsáveis:** Igor Gabriel e Mateus Manuel
-
-**Status:** Concluída
