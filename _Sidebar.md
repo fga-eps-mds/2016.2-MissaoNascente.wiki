@@ -10,6 +10,8 @@
 * **_Sprint_ 1**
  * [Planejamento](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Planejamento-Sprint-1)
  * [Resultados](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Resultados-Sprint-1)
+* **_Sprint_ 2**
+ * [Planejamento](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Planejamento-Sprint-2)
 
 #### **_Release_ 1**
 
