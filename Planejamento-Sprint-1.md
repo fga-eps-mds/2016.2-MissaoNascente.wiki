@@ -1,5 +1,3 @@
-# Planejamento da Sprint
-
 **Número da Sprint**: 1
 
 **Data de Início**: 09/10/2016
@@ -7,6 +5,15 @@
 **Data de Término**: 15/10/2016
 
 **Duração**: Uma semana
+
+-------
+[1. Papéis](#1-papéis)
+
+[2. Pareamento](#2-pareamento)
+
+[3. Histórias da Sprint](#3-histórias-da-sprint)
+
+-------
 
 ## 1. Papéis
 
@@ -24,12 +31,12 @@
 #### **_Tasks_**   
 
 - [ ] Registrar dados no servidor _online_.
-  
+
 - [ ] Ter acesso remoto aos dados.
 
 - [ ] Alterar os dados remotamente.
 
-- [ ] Deletar os dados remotamente. 
+- [ ] Deletar os dados remotamente.
 
 #### **Critérios de Aceitação**
 
@@ -66,7 +73,7 @@
 #### **_Tasks_**   
 
 - [ ] Abrir o aplicativo da câmera.
-  
+
 - [ ] Gerenciar salvamento da foto.
 
 - [ ] Salvar foto no celular.
@@ -85,12 +92,12 @@
 
 ------
 
-**TS05** - Eu, como desenvolvedor, desejo construir um mecanismo de upload de elementos para gerenciar os elementos do banco do aplicativo. 
+**TS05** - Eu, como desenvolvedor, desejo construir um mecanismo de upload de elementos para gerenciar os elementos do banco do aplicativo.
 
 #### **_Tasks_**   
 
 - [ ] Fazer upload de arquivos.
-  
+
 - [ ] Estabelecer comunicação com o banco _online_.
 
 **Pontos:** 5

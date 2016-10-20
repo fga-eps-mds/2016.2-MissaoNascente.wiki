@@ -1,5 +1,3 @@
-# Planejamento da Sprint
-
 **Número da Sprint**: 2
 
 **Data de Início**: 16/10/2016
@@ -7,6 +5,15 @@
 **Data de Término**: 22/10/2016
 
 **Duração**: Uma semana
+
+-------
+[1. Papéis](#1-papéis)
+
+[2. Pareamento](#2-pareamento)
+
+[3. Histórias da Sprint](#3-histórias-da-sprint)
+
+-------
 
 
 ## 1. Papéis
