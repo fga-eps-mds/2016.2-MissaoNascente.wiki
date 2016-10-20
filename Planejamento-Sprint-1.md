@@ -1,15 +1,23 @@
-### Planejamento da Sprint
+# Planejamento da Sprint
 
-### Papéis
+**Número da Sprint**: 1
+
+**Data de Início**: 09/10/2016
+
+**Data de Término**: 15/10/2016
+
+**Duração**: Uma semana
+
+## 1. Papéis
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/papeis1.png)
 
-#### Pareamento
+## 2. Pareamento
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/pareamento1.png)
 
 
-### Histórias da Sprint
+## 3. Histórias da Sprint
 
 **US03** - Eu, como explorador, desejo acessar meus dados em outros dispositivos para poder utilizar as minhas informações em qualquer aparelho.
 
