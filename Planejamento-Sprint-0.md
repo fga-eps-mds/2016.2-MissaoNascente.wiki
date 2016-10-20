@@ -1,5 +1,3 @@
-# Planejamento da Sprint
-
 **Número da Sprint**: 0
 
 **Data de Início**: 02/10/2016
@@ -8,14 +6,20 @@
 
 **Duração**: Uma semana
 
+-------
+[1. Papéis](#1-papéis)
+
+[2. Pareamento](#2-pareamento)
+
+[3. Histórias da Sprint](#3-histórias-da-sprint)
+
+-------
 
 ## 1. Papéis
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/papeis0.png)
 
-
 ## 2. Pareamento
-
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/pareamento0.png)
 
 
@@ -37,7 +41,7 @@
 
 -------
 
-**TS02** - Eu, como desenvolvedor, desejo reestruturar os _layouts_ para evoluir o design do aplicativo. #6.
+**TS02** - Eu, como desenvolvedor, desejo reestruturar os _layouts_ para evoluir o design do aplicativo.
 
 #### _**Tasks**_
 
@@ -84,7 +88,7 @@
 
 --------------
 
-**US01** - Eu, como explorador, desejo ler _QRCode_ para identificar elemento. 
+**US01** - Eu, como explorador, desejo ler _QRCode_ para identificar elemento.
 
 #### **_Tasks_**
 
@@ -104,14 +108,14 @@
 
 -----------
 
-**US02** - Eu, como explorador, desejo registrar informações da leitura para desbloquear o elemento. 
+**US02** - Eu, como explorador, desejo registrar informações da leitura para desbloquear o elemento.
 
 #### **_Tasks_**
-	
+
 - [ ] Associar _QRCode_ com elemento.
-	
+
 - [ ] Exibir descrição resumida do elemento registrado.
-	
+
 - [ ] Desbloquear elemento para o explorador.    
 
 #### Critérios de Aceitação
@@ -129,12 +133,12 @@
 #### **_Tasks_**   
 
 - [ ] Registrar dados no servidor _online_.
-  
+
 - [ ] Ter acesso remoto aos dados.
 
 - [ ] Alterar os dados remotamente.
 
-- [ ] Deletar os dados remotamente. 
+- [ ] Deletar os dados remotamente.
 
 #### **Critérios de Aceitação**
 
@@ -142,6 +146,6 @@
 
 - [ ] O explorador deve registrar, alterar e deletar os dados da sua conta utilizando a _internet_.
 
-**Pontos:** 8 pontos
+**Pontos:** 8
 
 **Responsáveis:** Hugo Alves e Roger Lenke
