@@ -1,0 +1,71 @@
+### Planejamento da Sprint
+
+#### Papéis
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/papeis2.png)
+
+#### Pareamento
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/pareamento2.png)
+
+### Histórias da _Sprint_
+
+**US06** - Eu, como explorador, desejo visualizar um _ranking_ para me comparar com outros exploradores.
+
+#### _**Tasks**_
+
+- [ ] Criar _ranking_
+
+- [ ] Conectar com o _web service_
+
+- [ ] Criar menu de opções
+
+**Pontos:** 3
+
+**Responsáveis:** Roger Lenke e Renata Soares
+
+--------
+
+**US07** - Eu, como explorador, desejo ganhar pontos ao registrar elementos para aumentar minha pontuação.
+
+#### _**Tasks**_
+
+
+- [ ] Adicionar pontos ao registro
+
+- [ ] Calcular _score_
+
+**Pontos:** 2
+
+**Responsáveis:** João Paulo e Hugo Alves
+
+-------
+
+**TS06** - Eu, como desenvolvedor, desejo atribuir energia ao explorador para controlar a frequência dos registros.
+
+#### _**Tasks**_
+
+- [ ] Criar barra de energia
+
+- [ ] Fazer animação da barra de energia
+
+- [ ] Fazer lógica de atribuir energia
+
+**Pontos:** 8
+
+**Responsáveis:** Mateus Manuel e Allan Jefrey
+
+-------
+
+**TS07** - Eu, como desenvolvedor, desejo diminuir a energia do explorador sempre que um elemento regular for capturado para que ele interaja mais com o ambiente.
+
+#### **_Tasks_**
+
+- [ ] Criar mecanismo de diminuição por registro de elemento
+
+- [ ] Travar câmera quando energia for insuficiente
+
+
+**Pontos:** 3
+
+**Responsáveis:** Ronyell Henrique e Igor Gabriel
