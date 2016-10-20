@@ -4,11 +4,13 @@
 
 [2. Burndown](#2-burndown)
 
-[3. Retrospectiva](#3-retrospectiva)
+[3. Velocity](#3-velocity)
 
-[4. Quadro de Conhecimento](#4-quadro-de-conhecimento)
+[4. Retrospectiva](#4-retrospectiva)
 
-[5. Métricas](#5-métricas)
+[5. Quadro de Conhecimento](#5-quadro-de-conhecimento)
+
+[6. Métricas](#6-métricas)
 
 ------
 
@@ -16,18 +18,24 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/status0.png)
 
+**Pontos Concluídos:** 34
+
 ### 2. _Burndown_
 
 ![Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/burndown0.png)
 
-### 3. Retrospectiva
+### 3. Velocity
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/velocity0.png)
+
+### 4. Retrospectiva
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/retrospectiva0.png)
 
-### 4. Quadro de Conhecimento
+### 5. Quadro de Conhecimento
 
 ![Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/conhecimento0.png)
 
-### 5. Métricas
+### 6. Métricas
 
 ![Métricas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/metricas0.png)
