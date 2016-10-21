@@ -8,6 +8,10 @@
 
 **Pontos Planejados**: 42
 
+**Pontos Adicionados**: 0
+
+**Pontos Totais**: 42
+
 -------
 [1. Papéis](#1-papéis)
 
