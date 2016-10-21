@@ -1,4 +1,4 @@
-**Número da Sprint**: 2
+**Número da _Sprint_**: 2
 
 **Data de Início**: 16/10/2016
 
@@ -17,10 +17,9 @@
 
 [2. Pareamento](#2-pareamento)
 
-[3. Histórias da Sprint](#3-histórias-da-sprint)
+[3. Histórias da _Sprint_](#3-histórias-da-sprint)
 
 -------
-
 
 ## 1. Papéis
 
