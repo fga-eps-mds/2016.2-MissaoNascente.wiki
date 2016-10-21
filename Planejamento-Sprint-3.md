@@ -41,7 +41,7 @@
 
 ------
 
-**TS09** - Eu, como desenvolvedor, desejo construir um mecanismo de _upload_ de questões para gerenciar os elementos do banco do aplicativo.
+**TS09** - Eu, como desenvolvedor, desejo construir um mecanismo de _upload_ de questões para gerenciar as questões do banco do aplicativo.
 
 #### **_Tasks_**   
 
