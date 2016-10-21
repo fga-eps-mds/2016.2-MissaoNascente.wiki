@@ -10,6 +10,8 @@
 
 **Pontos Adicionados**: 8
 
+**Pontos Totais**: 24
+
 -------
 [1. Papéis](#1-papéis)
 
