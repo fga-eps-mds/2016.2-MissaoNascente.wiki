@@ -1,12 +1,42 @@
-### _Burndown_
+------
+
+[1. Fechamento da Sprint](#1-fechamento-da-sprint)
+
+[2. Burndown](#2-burndown)
+
+[3. Velocity](#3-velocity)
+
+[4. Retrospectiva](#4-retrospectiva)
+
+[5. Quadro de Conhecimento](#5-quadro-de-conhecimento)
+
+[6. Métricas](#6-métricas)
+
+------
+
+### 1. Fechamento da _Sprint_
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/status1.png)
+
+**Pontos Concluídos:** 24
+
+### 2. _Burndown_
 
 ![Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/burndown1.png)
 
-### Quadro de Conhecimento
+### 3. _Velocity_
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/velocity1.png)
+
+### 4. Retrospectiva
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/retrospectiva1.png)
+
+### 5. Quadro de Conhecimento
 
 ![Conhecimento](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/conhecimento1.png)
 
 
-### Métricas
+### 6. Métricas
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/metricas1.png)
