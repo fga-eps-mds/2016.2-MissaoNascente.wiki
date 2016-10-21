@@ -1,4 +1,4 @@
-**Número da Sprint**: 3
+**Número da _Sprint_**: 3
 
 **Data de Início**: 23/10/2016
 
@@ -8,12 +8,16 @@
 
 **Pontos Planejados**: 23
 
+**Pontos Adicionados**: 0
+
+**Pontos Totais**: 23
+
 -------
 [1. Papéis](#1-papéis)
 
 [2. Pareamento](#2-pareamento)
 
-[3. Histórias da Sprint](#3-histórias-da-sprint)
+[3. Histórias da _Sprint_](#3-histórias-da-sprint)
 
 -------
 
@@ -21,7 +25,7 @@
 
 ## 2. Pareamento
 
-## 3. Histórias da Sprint
+## 3. Histórias da _Sprint_
 
 **TS08** - Eu, como desenvolvedor, desejo pegar os elementos do banco de dados remoto para sincronizar com os elementos locais. 
 
