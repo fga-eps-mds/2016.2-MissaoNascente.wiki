@@ -1,4 +1,4 @@
-**Número da Sprint**: 1
+**Número da _Sprint_**: 1
 
 **Data de Início**: 09/10/2016
 
@@ -17,7 +17,7 @@
 
 [2. Pareamento](#2-pareamento)
 
-[3. Histórias da Sprint](#3-histórias-da-sprint)
+[3. Histórias da _Sprint_](#3-histórias-da-sprint)
 
 -------
 
@@ -30,7 +30,7 @@
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/pareamento1.png)
 
 
-## 3. Histórias da Sprint
+## 3. Histórias da _Sprint_
 
 **US03** - Eu, como explorador, desejo acessar meus dados em outros dispositivos para poder utilizar as minhas informações em qualquer aparelho.
 
