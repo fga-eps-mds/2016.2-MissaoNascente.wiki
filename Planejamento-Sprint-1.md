@@ -6,9 +6,9 @@
 
 **Duração**: Uma semana
 
-**Pontos Planejados**: 16
+**Pontos Planejados**: 23
 
-**Pontos Adicionados**: 8
+**Pontos Adicionados**: 0
 
 -------
 [1. Papéis](#1-papéis)
@@ -21,89 +21,50 @@
 
 ## 1. Papéis
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/papeis1.png)
-
 ## 2. Pareamento
-
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/pareamento1.png)
-
 
 ## 3. Histórias da Sprint
 
-**US03** - Eu, como explorador, desejo acessar meus dados em outros dispositivos para poder utilizar as minhas informações em qualquer aparelho.
+**TS08** - Eu, como desenvolvedor, desejo pegar os elementos do banco de dados remoto para sincronizar com os elementos locais. 
 
 #### **_Tasks_**   
-
-- [ ] Registrar dados no servidor _online_.
-
-- [ ] Ter acesso remoto aos dados.
-
-- [ ] Alterar os dados remotamente.
-
-- [ ] Deletar os dados remotamente.
-
-#### **Critérios de Aceitação**
-
-- [ ] O explorador deve acessar a sua conta em diferentes dispositivos.
-
-- [ ] O explorador deve registrar, alterar e deletar os dados da sua conta utilizando a _internet_.
 
 **Pontos:** 8
 
-**Responsáveis:** Hugo Alves e Roger Lenke
+**Responsáveis:** Roger Lenke e João Paulo
 
 ------
 
-**US04** - Eu, como explorador, desejo adicionar os elementos que capturei ao respectivo livro para completar a minha coleção.
+**TS09** - Eu, como desenvolvedor, desejo construir um mecanismo de _upload_ de questões para gerenciar os elementos do banco do aplicativo.
 
 #### **_Tasks_**   
-
-- [ ]  Associar elemento ao usuário.
-
-- [ ] Relacionar o elemento à data de registro.
 
 #### **Critérios de Aceitação**
-
-- [ ] O explorador deve acessar os elementos que registrou em diferentes livros de acordo com o período do registro.
-
-**Pontos:** 3
-
-**Responsáveis:** João Paulo e Ronyell Henrique
-
-------
-
-**US05** - Eu, como explorador, desejo fotografar o elemento para registrar a minha própria impressão do elemento no almanaque.
-
-#### **_Tasks_**   
-
-- [ ] Abrir o aplicativo da câmera.
-
-- [ ] Gerenciar salvamento da foto.
-
-- [ ] Salvar foto no celular.
-
-- [ ] Atribuir foto ao elemento capturado.
-
-#### **Critérios de Aceitação**
-
-- [ ] O explorador deve ser capaz de tirar a foto do elemento que capturou.
-
-- [ ] A descrição do elemento capturado deve conter a foto tirada pelo usuário.
-
-**Pontos:** 8
-
-**Responsáveis:** Allan Jefrey e João Vitor
-
-------
-
-**TS05** - Eu, como desenvolvedor, desejo construir um mecanismo de upload de elementos para gerenciar os elementos do banco do aplicativo.
-
-#### **_Tasks_**   
-
-- [ ] Fazer upload de arquivos.
-
-- [ ] Estabelecer comunicação com o banco _online_.
 
 **Pontos:** 5
 
-**Responsáveis:** Igor Gabriel e Mateus Manuel
+**Responsáveis:** Hugo Alves e Mateus Manuel
+
+------
+
+**US08** - Eu, como explorador, desejo recuperar a minha energia para capturar novos elementos.
+
+#### **_Tasks_**   
+
+#### **Critérios de Aceitação**
+
+**Pontos:** 2
+
+**Responsáveis:** Igor Gabriel e Allan Jefrey
+
+------
+
+**US09** - Eu, como explorador, desejo ser notificado para saber que um novo período começou.
+
+#### **_Tasks_**   
+
+#### **Critérios de Aceitação**
+
+**Pontos:** 8
+
+**Responsáveis:** Ronyell Henrique e Sabryna Sousa
