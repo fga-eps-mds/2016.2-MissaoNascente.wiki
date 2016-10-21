@@ -1,4 +1,4 @@
-**Número da Sprint**: 0
+**Número da _Sprint_**: 0
 
 **Data de Início**: 02/10/2016
 
@@ -17,7 +17,7 @@
 
 [2. Pareamento](#2-pareamento)
 
-[3. Histórias da Sprint](#3-histórias-da-sprint)
+[3. Histórias da _Sprint_](#3-histórias-da-sprint)
 
 -------
 
@@ -29,7 +29,7 @@
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/pareamento0.png)
 
 
-## 3. Histórias da Sprint
+## 3. Histórias da _Sprint_
 
 **TS01** - Eu, como desenvolvedor, desejo encriptar a senha para garantir a segurança dos dados do usuário.
 
