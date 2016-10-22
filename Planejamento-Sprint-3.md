@@ -33,7 +33,17 @@
 
 **TS08** - Eu, como desenvolvedor, desejo pegar os elementos do banco de dados remoto para sincronizar com os elementos locais. 
 
-#### **_Tasks_**   
+#### **_Tasks_**
+
+- [ ] Fazer _download_ dos elementos do banco remoto ao registrar um explorador.
+
+- [ ] Verificar se existem elementos na tabela local antes de fazer _download_ dos elementos do banco remoto.
+
+- [ ] Criar tabela de atualização.
+
+- [ ] Verificar se existe atualização na tabela remota de elementos.
+
+- [ ] Sincronizar os elementos do explorador entre o banco local e o remoto.
 
 **Pontos:** 8
 
@@ -45,7 +55,11 @@
 
 #### **_Tasks_**   
 
-#### **Critérios de Aceitação**
+- [ ] Criar tabela de questões no banco remoto
+
+- [ ] Fazer _parser_ de questões
+
+- [ ] Estabelecer conexões com banco remoto
 
 **Pontos:** 5
 
@@ -55,9 +69,17 @@
 
 **US08** - Eu, como explorador, desejo recuperar a minha energia para capturar novos elementos.
 
-#### **_Tasks_**   
+#### **_Tasks_**
+
+- [ ] Criar no elemento campo de sinalização e valor de recuperação da energia.
+
+- [ ] Verificar se ponto de parada já foi registrado há um período de tempo.
 
 #### **Critérios de Aceitação**
+
+- [ ] O explorador é capaz de recarregar sua energia em pontos específicos.
+
+- [ ] O explorador é incapaz de recarregar sua energia no mesmo ponto em um curto período de tempo.
 
 **Pontos:** 2
 
@@ -69,7 +91,15 @@
 
 #### **_Tasks_**   
 
+- [ ] Criar sistema de notificações.
+
+- [ ] Criar tabela de notificações.
+
+- [ ] Enviar notificação ao explorador quando mudar de período no jogo.
+
 #### **Critérios de Aceitação**
+
+- [ ] O explorador deve ser notificado a cada mudança de período.
 
 **Pontos:** 8
 
