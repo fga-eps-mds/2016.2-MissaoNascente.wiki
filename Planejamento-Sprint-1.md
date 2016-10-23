@@ -98,11 +98,11 @@
 
 ------
 
-**TS05** - Eu, como desenvolvedor, desejo construir um mecanismo de upload de elementos para gerenciar os elementos do banco do aplicativo.
+**TS05** - Eu, como desenvolvedor, desejo construir um mecanismo de _upload_ de elementos para gerenciar os elementos do banco do aplicativo.
 
 #### **_Tasks_**   
 
-- [ ] Fazer upload de arquivos.
+- [ ] Fazer _upload_ de arquivos.
 
 - [ ] Estabelecer comunicação com o banco _online_.
 
