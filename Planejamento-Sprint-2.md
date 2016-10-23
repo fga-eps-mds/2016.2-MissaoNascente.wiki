@@ -43,6 +43,10 @@
 
 - [ ] Criar menu de opções
 
+#### **Critérios de Aceitação**
+
+- [ ] O explorador deve visualizar o _ranking_ e encontrar sua posição
+
 **Pontos:** 3
 
 **Responsáveis:** Roger Lenke e Renata Soares
@@ -57,6 +61,14 @@
 - [ ] Adicionar pontos ao registro
 
 - [ ] Calcular _score_
+
+#### **Critérios de Aceitação**
+
+- [ ] O explorador deve visualizar o _ranking_ e encontrar sua posição
+
+- [ ] O explorador deve ser recompensado com pontos
+
+- [ ] O explorador deve visualizar sua pontuação atual
 
 **Pontos:** 2
 
