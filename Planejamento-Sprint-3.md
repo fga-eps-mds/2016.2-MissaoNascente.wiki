@@ -19,6 +19,8 @@
 
 [3. Histórias da _Sprint_](#3-histórias-da-sprint)
 
+[4. _Test Driven Development_](#4-test-driven-development)
+
 -------
 
 ## 1. Papéis
@@ -104,3 +106,27 @@
 **Pontos:** 8
 
 **Responsáveis:** Ronyell Henrique e Sabryna Sousa
+
+## 4. _Test Driven Development_
+
+A prática do _Test Driven Development_ (TDD) será adotada nesta _sprint_. Essa prática propõe o desenvolvimento de testes antes da implementação da funcionalidade proposta de forma que garanta que a funcionalidade implementada posteriormente esteja correta e proporciona ao desenvolvedor uma visão melhor do problema intrínseco à funcionalidade antes da implementação. A ferramenta utilizada para a automatização dos testes é o _JUnit_ que é um _framework_ já utilizado no projeto que automatiza testes na linguagem de programação _Java_.
+
+A imagem abaixo ilustra o processo que será adotado pela equipe nesta _sprint_ para que seja realizado o TDD.
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/tdd.png)
+
+#### **Descrição das atividades do processo**
+
+* **Entender a história**: Essa atividade consiste no entendimento da história proposta aos desenvolvedores. É importante ser conversado entre a dupla de pareamento o que deve ser implementado e como será implementado.
+
+* **Criar testes**: Após a dupla de pareamento estar ciente de como vai ser implementado a história, deve-se criar os testes para esta história, incluindo todos os possíveis casos de teste.
+
+* **Executar os testes**: Consiste na execução dos testes criados pela dupla de pareamento.
+
+* **Validar com o _Product Owner_**: Deve ser mostrado ao _Product Owner_ os testes produzidos de forma à garantir que não esteja faltando nenhum caso de teste envolvido na história.
+
+* **Implementar a história**: Após validado com o _Product Owner_, a dupla de pareamento deve implementar a história para que os testes passem.
+
+* **Refatorar o código**: Caso seja necessário, a dupla de pareamento deve refatorar o código produzido de forma a garantir a qualidade e integridade do código.
+
+* **Validar a história finalizada com o _Product Owner_**: Após todo o processo, quando a dupla de pareamento estiver finalizado todo o processo da construção e validação da história. Deve ser apresentado ao _Product Owner_ para que seja validado e aceito no repositório. Caso não seja validado, a dupla de pareamento deve iniciar o processo de TDD novamente.
