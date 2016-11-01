@@ -1,10 +1,10 @@
 ------
 
-[1. Fechamento da Sprint](#1-fechamento-da-sprint)
+[1. Fechamento da _Sprint_](#1-fechamento-da-sprint)
 
-[2. Burndown](#2-burndown)
+[2. _Burndown_](#2-burndown)
 
-[3. Velocity](#3-velocity)
+[3. _Velocity_](#3-velocity)
 
 [4. Retrospectiva](#4-retrospectiva)
 
@@ -35,7 +35,6 @@
 ### 5. Quadro de Conhecimento
 
 ![Conhecimento](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/conhecimento1.png)
-
 
 ### 6. Métricas
 
