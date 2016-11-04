@@ -12,6 +12,8 @@
 
 [6. Métricas](#6-métricas)
 
+[7. EVM](#7-evm)
+
 ------
 
 ### 1. Fechamento da _Sprint_
