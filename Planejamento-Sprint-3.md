@@ -17,9 +17,11 @@
 
 [2. Pareamento](#2-pareamento)
 
-[3. Histórias da _Sprint_](#3-histórias-da-sprint)
+[3. Agenda de pareamento](#3-agenda-de-pareamento)
 
-[4. _Test Driven Development_](#4-test-driven-development)
+[4. Histórias da _Sprint_](#4-histórias-da-sprint)
+
+[5. _Test Driven Development_](#5-test-driven-development)
 
 -------
 
@@ -31,7 +33,13 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/quadropareamento3.png)
 
-## 3. Histórias da _Sprint_
+## 3. Agenda de Pareamento
+
+A agenda de pareamento foi realizada no planejamento da _sprint_ para organizar os encontros das duplas e estabelecer data para as entregas da histórias. A agenda de pareamento da _sprint_ 3 encontra-se abaixo.
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/agendapareamento3.png)
+
+## 4. Histórias da _Sprint_
 
 **TS08** - Eu, como desenvolvedor, desejo pegar os elementos do banco de dados remoto para sincronizar com os elementos locais. 
 
@@ -107,7 +115,7 @@
 
 **Responsáveis:** Ronyell Henrique e Sabryna Sousa
 
-## 4. _Test Driven Development_
+## 5. _Test Driven Development_
 
 A prática do _Test Driven Development_ (TDD) será adotada nesta _sprint_. Essa prática propõe o desenvolvimento de testes antes da implementação da funcionalidade proposta de forma que garanta que a funcionalidade implementada posteriormente esteja correta e proporciona ao desenvolvedor uma visão melhor do problema intrínseco à funcionalidade antes da implementação. A ferramenta utilizada para a automatização dos testes é o _JUnit_ que é um _framework_ já utilizado no projeto que automatiza testes na linguagem de programação _Java_.
 
