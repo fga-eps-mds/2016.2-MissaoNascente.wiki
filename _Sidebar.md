@@ -15,8 +15,10 @@
  * [Resultados](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Resultados-Sprint-2)   
 * **_Sprint_ 3**
  * [Planejamento](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Planejamento-Sprint-3)  
+ * [Resultados](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Resultados-Sprint-3)   
 * **_Sprint_ 4**
  * [Planejamento](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Planejamento-Sprint-4)    
+ * [Resultados]()
 
 #### **_Release_ 1**
 
