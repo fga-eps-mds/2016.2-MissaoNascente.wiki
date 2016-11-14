@@ -22,7 +22,7 @@
 
 **Análise do _Scrum Master_**:
 
-**Análise do _Product Owner_**:
+**Análise do _Product Owner_**: Nesta _sprint_ foram adicionados novas funcionalidades à aplicação perceptíveis aos usuários relacionadas ao processo de registro de um elemento por um usuário. A implementação da estrutura de um banco de dados acessível de forma remota foi concluída nesta _sprint_, todas as futuras implementações relacionadas de alguma forma com algum dado da aplicação utilizará esta estrutura. A única história técnica implementada tem o objetivo de possibilitar a atualização dos elementos no banco de dados remoto de forma automatizada facilitando o gerenciamento dos dados caso haja alguma atualização e foi implementada separadamente da aplicação. 
 
 ### 2. _Burndown_
 
@@ -42,7 +42,7 @@
 
 **Análise do _Scrum Master_**:
 
-**Análise do _Product Owner_**:
+**Análise do _Product Owner_**: Os pontos negativos refletem a adaptação à nova metodologia adotada no projeto. Devido a pequena duração da _sprint_, as histórias dependentes são prejudicadas e impossibilitadas de serem implementadas continuamente durante a _sprint_. Apesar dos obstáculos referentes à adaptação, a equipe foi capaz de entregar tudo o que foi planejado.
 
 ### 5. Quadro de Conhecimento
 
