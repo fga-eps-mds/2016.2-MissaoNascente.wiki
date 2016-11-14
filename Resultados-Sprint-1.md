@@ -28,19 +28,20 @@
 
 ![Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/burndown1.png)
 
-**Análise do _Scrum Master_**:
+**Análise do _Scrum Master_**: O _burndown_ reflete justamente uma das dificuldades encontrada nesta _sprint_, os testes. Apesar das duplas de pareamento estarem desenvolvendo na maioria dos dias da semana ou diariamente, todas as histórias só foram concluídas no último dia justamente pelas dificuldades em implementar os testes de _controller_ e testes de aceitação, sendo a dificuldade maior em encontrar uma solução para fazer testes de aceitação a partir do momento em que a câmera é utilizada, o que consequentemente afetou os testes das funcionalidades posteriores ao uso da câmera implementadas nesta _sprint_, justificando desta maneira os atrasos nas entregas.
 
 ### 3. _Velocity_
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/velocity1.png)
 
-**Análise do _Scrum Master_**:
+**Análise do _Scrum Master_**: O _velocity_ diminuiu como o esperado, pois nesta _sprint_ duas pessoas não programaram, ou seja, a equipe de desenvolvedores foi formada por 8 pessoas e por isto foi necessária uma diminuição dos pontos planejados. No entanto, o _velocity_ ultrapassou os pontos planejados e os concluídos, devido a _sprint_ anterior ter tido um _velocity_ alto e por nesta sprint tem sido concluída uma dívida técnica, o que ultrapassou o número de pontos planejados.
 
 ### 4. Retrospectiva
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/retrospectiva1.png)
 
-**Análise do _Scrum Master_**:
+**Análise do _Scrum Master_**: Nesta _sprint_, a equipe ainda demonstra dificuldades com metodologia, no que se refere as práticas adotadas e no entendimento dos papéis de cada um no ágil. Os testes, as histórias dependentes, dificuldades na implementação, falha na integração contínua e os _merges_ de última hora foram outros fatores negativos que refletiram no desempenho da _sprint_, principalmente no atraso das entregas. A desorganização da equipe ocorreu devido não se saber ao certo quando cada dupla de pareamento iria concluir sua 
+história, e outra causa foi a inexperiência na execução correta dos papéis de _Scrum Master_ e _Product Owner_. 
 
 **Análise do _Product Owner_**: Os pontos negativos refletem a adaptação à nova metodologia adotada no projeto. Devido a pequena duração da _sprint_, as histórias dependentes são prejudicadas e impossibilitadas de serem implementadas continuamente durante a _sprint_. Apesar dos obstáculos referentes à adaptação, a equipe foi capaz de entregar tudo o que foi planejado.
 
