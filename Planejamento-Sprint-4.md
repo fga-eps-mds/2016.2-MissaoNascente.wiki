@@ -2,7 +2,7 @@
 
 **Data de Início**: 30/10/2016
 
-**Data de Término**: 12/11/2016
+**Data de Término**: 11/11/2016
 
 **Duração**: Duas semanas
 
@@ -17,7 +17,9 @@
 
 [2. Pareamento](#2-pareamento)
 
-[3. Histórias da _Sprint_](#3-histórias-da-sprint)
+[3. Agenda de pareamento](#3-agenda-de-pareamento)
+
+[4. Histórias da _Sprint_](#4-histórias-da-sprint)
 
 -------
 
@@ -29,7 +31,17 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/pareamento4.png)
 
-## 3. Histórias da _Sprint_
+## 3. Agenda de Pareamento
+
+### Primeira Semana
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/agendapareamento4.1.png)
+
+### Segunda Semana
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/agendapareamento4.2.png)
+
+## 4. Histórias da _Sprint_
 
 **US10** - Eu, como explorador, desejo iniciar uma caça ao tesouro para percorrer a trilha de forma lúdica.
 
