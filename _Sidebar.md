@@ -1,6 +1,7 @@
 #### **_Release_ 2**
 
 * [Planejamento da _Release_](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Planejamento-da-Release)
+* [EVM](https://docs.google.com/spreadsheets/d/1BK16tFfr8dD-vBjt0wyFI5R8TL8DKnbsg6N4zYdaS7c/edit#gid=1689266098)
 
 **_Sprints_**
 
