@@ -73,8 +73,6 @@
 
 ### 2.2 Análise do _Scrum Master_
 
-### 2.3 Análise do _Product Owner_
-
 ## 3. EVM
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/sprint1.png)
