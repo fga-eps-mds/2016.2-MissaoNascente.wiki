@@ -37,8 +37,6 @@
 
 **Pontos Concluídos:** 24
 
-**Análise do _Product Owner_**: Nesta _sprint_ foram adicionados novas funcionalidades à aplicação perceptíveis aos usuários relacionadas ao processo de registro de um elemento por um usuário. A implementação da estrutura de um banco de dados acessível de forma remota foi concluída nesta _sprint_, todas as futuras implementações relacionadas de alguma forma com algum dado da aplicação utilizará esta estrutura. A única história técnica implementada tem o objetivo de possibilitar a atualização dos elementos no banco de dados remoto de forma automatizada facilitando o gerenciamento dos dados caso haja alguma atualização e foi implementada separadamente da aplicação. 
-
 ### 1.2 _Burndown_
 
 ![Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/burndown1.png)
@@ -50,8 +48,6 @@
 ### 1.4 Retrospectiva
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/retrospectiva1.png)
-
-**Análise do _Product Owner_**: Os pontos negativos refletem a adaptação à nova metodologia adotada no projeto. Devido a pequena duração da _sprint_, as histórias dependentes são prejudicadas e impossibilitadas de serem implementadas continuamente durante a _sprint_. Apesar dos obstáculos referentes à adaptação, a equipe foi capaz de entregar tudo o que foi planejado.
 
 ### 1.5 Quadro de Conhecimento
 
@@ -65,19 +61,31 @@
 
 ### 1.7 Análise do _Product Owner_
 
+**Análise do _Product Owner_**: Nesta _sprint_ foram adicionados novas funcionalidades à aplicação perceptíveis aos usuários relacionadas ao processo de registro de um elemento por um usuário. A implementação da estrutura de um banco de dados acessível de forma remota foi concluída nesta _sprint_, todas as futuras implementações relacionadas de alguma forma com algum dado da aplicação utilizará esta estrutura. A única história técnica implementada tem o objetivo de possibilitar a atualização dos elementos no banco de dados remoto de forma automatizada facilitando o gerenciamento dos dados caso haja alguma atualização e foi implementada separadamente da aplicação. 
+
+**Análise do _Product Owner_**: Os pontos negativos refletem a adaptação à nova metodologia adotada no projeto. Devido a pequena duração da _sprint_, as histórias dependentes são prejudicadas e impossibilitadas de serem implementadas continuamente durante a _sprint_. Apesar dos obstáculos referentes à adaptação, a equipe foi capaz de entregar tudo o que foi planejado.
+
 ## 2. Indicadores de Qualidade do Código
 
 ### 2.1 Métricas
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/metricas1.png)
 
-**Análise do _Scrum Master_**:
-
 ### 2.2 Análise do _Scrum Master_
 
 ### 2.3 Análise do _Product Owner_
 
 ## 3. EVM
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/sprint1.png)
+
+#### Gráficos
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/pvacev1.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/cvsv1.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/cpispi1.png)
 
 ### 3.1 Análise do _Scrum Master_
 
