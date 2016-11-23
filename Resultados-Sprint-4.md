@@ -11,21 +11,21 @@
 
 * [1.5 Quadro de Conhecimento](#15-quadro-de-conhecimento)
 
-* [1.6 Análise do _Scrum Master_](#16-analise-do-scrum-master)
+* [1.6 Análise do _Scrum Master_](#16-análise-do-scrum-master)
 
-* [1.7 Análise do _Product Owner_](#17-analise-do-product-owner_)
+* [1.7 Análise do _Product Owner_](#17-análise-do-product-owner)
 
 [2. Indicadores de Qualidade do Código](#1-indicadores-de-qualidade-do-codigo)
 
 * [2.1 Métricas](#21-métricas)
 
-* [2.2 Análise do _Scrum Master_](#16-analise-do-scrum-master)
+* [2.2 Análise do _Scrum Master_](#22-análise-do-scrum-master)
 
 [3. EVM](#3-EVM)
 
-* [3.1 Análise do _Scrum Master_](#16-analise-do-scrum-master)
+* [3.1 Análise do _Scrum Master_](#31-análise-do-scrum-master)
 
-* [3.2 Análise do _Product Owner_](#17-analise-do-product-owner_)
+* [3.2 Análise do _Product Owner_](#32-análise-do-product-owner)
 
 ------
 
@@ -55,6 +55,10 @@
 
 ### 1.6 Análise do _Scrum Master_
 
+<p align = "justify">A mudança na duração da _sprint_ foi algo favorável, pois três das quatro histórias implementadas eram dependentes uma da outra. Com as entregas dentro do planejado na agenda de pareamento e com a _sprint_ de duas semanas, foi possível ter um _burndown_ positivo. Com a mudança na duração da _sprint_, o cálculo do _velocity_ foi adaptado para que não houvessem falhas nas métricas. Ele levou em consideração a duração de duas semanas na _sprint_ , e por isto, apesar da equipe ter entregue 44 pontos, 21 pontos a mais que a anterior, o _velocity_ teve uma pequena diminuição.
+
+<p align = "justify">O quadro de conhecimento está mais equilibrado, onde os membros do time estão com níveis de competência parecidos. E quanto aos pontos negativos, tivemos um progresso nos testes, mas que ainda não é o aceitável que consideramos. Espera-se que nesta próxima _sprint_, os testes com a câmera do aplicativo sejam concluídos e que a lista de pendências que contém bugs do aplicativo seja resolvida.
+
 ### 1.7 Análise do _Product Owner_
 
 ## 2. Indicadores de Qualidade do Código
@@ -76,7 +80,10 @@
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/sprint4.png)
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/pvacev4.png)
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/cvsv4.png)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/cpispi4.png)
 
 ### 3.1 Análise do _Scrum Master_
+
+Assim como nas últimas _sprints_ , os gráficos de custos estão com os valores ideais, sem ter variações nos índices de desempenho e nas variações de custo e de prazo. Isto ocorre devido o valor agregado ser igual ao planejado, ou seja, a equipe está entregando tudo que foi planejado na _sprint_ desde a _sprint_ 0.
 
 ### 3.2 Análise do _Product Owner_
