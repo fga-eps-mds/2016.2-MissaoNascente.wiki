@@ -11,21 +11,21 @@
 
 * [1.5 Quadro de Conhecimento](#15-quadro-de-conhecimento)
 
-* [1.6 Análise do _Scrum Master_](#16-analise-do-scrum-master)
+* [1.6 Análise do _Scrum Master_](#16-análise-do-scrum-master)
 
-* [1.7 Análise do _Product Owner_](#17-analise-do-product-owner_)
+* [1.7 Análise do _Product Owner_](#17-análise-do-product-owner)
 
-[2. Indicadores de Qualidade do Código](#1-indicadores-de-qualidade-do-codigo)
+[2. Indicadores de Qualidade do Código](#1-indicadores-de-qualidade-do-código)
 
 * [2.1 Métricas](#21-métricas)
 
-* [2.2 Análise do _Scrum Master_](#16-analise-do-scrum-master)
+* [2.2 Análise do _Scrum Master_](#22-análise-do-scrum-master)
 
 [3. EVM](#3-EVM)
 
-* [3.1 Análise do _Scrum Master_](#16-analise-do-scrum-master)
+* [3.1 Análise do _Scrum Master_](#31-análise-do-scrum-master)
 
-* [3.2 Análise do _Product Owner_](#17-analise-do-product-owner_)
+* [3.2 Análise do _Product Owner_](#32-análise-do-product-owner)
 
 ------
 
@@ -66,6 +66,10 @@
 <p align = "justify">**Análise do _Scrum Master_**: O quadro de conhecimento teve pouca evolução, devido ao pouco desafio oferecido pelas histórias da _sprint_. A maioria das tecnologias possui um nível aceitável de domínio, variando entre regular e ótimo. As exceções são as tecnologias de teste (Espresso e JUnit), que ainda não são dominadas pela maior parte da equipe. Isso se deve à falta de testes significativos, que justifiquem o uso de testes e criem uma cultura de testes na equipe. Nas próximas _sprints_ haverá um maior foco em testes, com esforços alocados para tornar a execução dos testes mais fácil e rápida, incentivando os desenvolvedores a rodá-los com mais frequência.
 
 ### 1.7 Análise do _Product Owner_
+
+<p align = "justify">Nesta _sprint_ a equipe teve uma melhor organização, entregando as histórias no decorrer da semana e não nos últimos dias como estava ocorrendo anteriormente. Mas entre os pontos negativos, ainda existem algumas falhas nos testes, devido ao problema em implementar testes de aceitação posteriores ao uso da câmera, mas que foram consideradas histórias aceitas por não se ter até então uma solução para isto.
+
+<p align = "justify">Vale ressaltar que foram feitas importantes implementações para deixar o aplicativo mais lúdico, como o _ranking_, a pontuação ao registrar um elemento e a barra de energia. Com isso, o aplicativo encontra-se em uma versão mais próxima do que a cliente solicitou, tendo funcionalidades que despertem o interesse do explorador para utilizá-lo. 
 
 ## 2. Indicadores de Qualidade do Código
 
