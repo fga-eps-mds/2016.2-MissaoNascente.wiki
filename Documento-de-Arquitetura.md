@@ -15,6 +15,7 @@
 | 08/09/2016 | 11.0 | Visão Lógica | Allan Jefrey |
 | 15/09/2016 | 12.0 | DER,Modelo Lógico | Ronyell Henrique |
 | 20/09/2016| 13.0 | Diagrama de Classes | Roger Lenke |
+| 23/11/2016 | 14.0 | Diagrama de Classes do pacote Model | Renata Soares |
 -----
 
 [1. Introdução](#1-introdução)  
@@ -104,7 +105,10 @@ As relações entre os pacotes podem ser observadas mais claramente na imagem ab
 
 <p align = "justify">No diagrama que segue abaixo, estão representados os pacotes citados acima, de modo que pode-se contemplar as classes de cada um deles. No pacote _View_, estão as classes correspondentes as _Activities_ e aos arquivos _XML_, que são os responsáveis por apresentar ao usuário dados da melhor forma possível e receber informações enviadas por ele, realizando, assim, a interação com o explorador, como: o toque em um botão, o preenchimento de algum campo de texto, o ato de arrastar o dedo na tela para alguma direção, entre outros. No pacote _Model_, estão as classes de abstração dos dados e será onde ocorrerão as validações das entradas e saídas de dados. No Pacote _DAO_, classes permitem que tais dados sejam escritos e resgatados do banco de dados quando necessário, ao passo que o pacote _Controller_ possui as classes que realizam a lógica de manipulação de dados para que as comunicações entre as classes da _View_ sejam eficientes para com as classes dos outros pacotes sem se conectarem diretamente.
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/classDiagram.jpg)
+##### _Model_
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/model.png)
+
+##### _Controller_
 
 #### 5.3 Banco de Dados
 <p align ="justify">Devido as restrições que o aplicativo tem em relação a Internet, o projeto conta com dois bancos de dados. O primeiro é *offline* e guarda os atributos dos livros, elementos, conquistas e questões, assim o usuário consegue realizar as ações do jogo enquanto percorre a trilha, já que a vegetação excessiva no local interfere no sinal de qualquer rede sem fio. O segundo banco é *online* e armazena os dados cadastrais do usuário, por esse motivo, para se cadastrar, fazer *login* pela primeira vez, editar dados e deletar a própria conta é necessário ter conexão com a Internet.
