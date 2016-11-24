@@ -65,12 +65,16 @@
 
 ### 2.1 Métricas
 
+#### _DAO_
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/metricasDAO4.png)
 
+#### _Model_
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/metricasmodel4.png)
 
+#### _Controller_
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/metricascontroller4.png)
 
+#### _View_
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/metricasview4.png)
 
 ### 2.2 Análise do _Scrum Master_
