@@ -139,7 +139,7 @@ A imagem abaixo ilustra o processo que será adotado pela equipe nesta _sprint_ 
 
 * **Validar a história finalizada com o _Product Owner_**: Após todo o processo, quando a dupla de pareamento estiver finalizado todo o processo da construção e validação da história. Deve ser apresentado ao _Product Owner_ para que seja validado e aceito no repositório. Caso não seja validado, a dupla de pareamento deve iniciar o processo de TDD novamente.
 
-## 6. 
+## 6. Métricas
 
 <table>
   <tr>
@@ -191,7 +191,7 @@ A imagem abaixo ilustra o processo que será adotado pela equipe nesta _sprint_ 
     <td>Pouco Frequente[31.0, 55.0[</td>
   </tr>
   <tr>
-    <td>Não Frequente[55.0, INF]<br></td>
+    <td>Não Frequente[55.0, INF[<br></td>
   </tr>
   <tr>
     <td rowspan="4">Depth of Inheritance Tree (Profundidade na árvore de herança)</td>
