@@ -94,5 +94,3 @@
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/cpispi3.png)
 
 ### 3.1 Análise do _Scrum Master_
-
-### 3.2 Análise do _Product Owner_
