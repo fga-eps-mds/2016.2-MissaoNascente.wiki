@@ -11,19 +11,19 @@
 
 * [1.5 Quadro de Conhecimento](#15-quadro-de-conhecimento)
 
-* [1.6 Análise do _Scrum Master_](#16-analise-do-scrum-master)
+* [1.6 Análise do _Scrum Master_](#16-análise-do-scrum-master)
 
-* [1.7 Análise do _Product Owner_](#17-analise-do-product-owner_)
+* [1.7 Análise do _Product Owner_](#17-análise-do-product-owner)
 
-[2. Indicadores de Qualidade do Código](#1-indicadores-de-qualidade-do-codigo)
+[2. Indicadores de Qualidade do Código](#2-indicadores-de-qualidade-do-código)
 
 * [2.1 Métricas](#21-métricas)
 
-* [2.2 Análise do _Scrum Master_](#16-analise-do-scrum-master)
+* [2.2 Análise do _Scrum Master_](#22-análise-do-scrum-master)
 
-[3. EVM](#3-EVM)
+[3. EVM](#3-evm)
 
-* [3.1 Análise do _Scrum Master_](#16-analise-do-scrum-master)
+* [3.1 Análise do _Scrum Master_](#31-análise-do-scrum-master)
 
 ------
 
