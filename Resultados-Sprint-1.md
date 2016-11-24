@@ -65,12 +65,16 @@ Nesta _sprint_ foram adicionados novas funcionalidades à aplicação perceptív
 
 ### 2.1 Métricas
 
+#### _DAO_
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/metricasDAO1.png)
 
+#### _Model_
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/metricasmodel1.png)
 
+#### _Controller_
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/metricascontroller1.png)
 
+#### _View_
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/metricasview1.png)
 
 ### 2.2 Análise do _Scrum Master_
