@@ -15,17 +15,15 @@
 
 * [1.7 Análise do _Product Owner_](#17-análise-do-product-owner)
 
-[2. Indicadores de Qualidade do Código](#1-indicadores-de-qualidade-do-código)
+[2. Indicadores de Qualidade do Código](#2-indicadores-de-qualidade-do-código)
 
 * [2.1 Métricas](#21-métricas)
 
 * [2.2 Análise do _Scrum Master_](#22-análise-do-scrum-master)
 
-[3. EVM](#3-EVM)
+[3. EVM](#3-evm)
 
 * [3.1 Análise do _Scrum Master_](#31-análise-do-scrum-master)
-
-* [3.2 Análise do _Product Owner_](#32-análise-do-product-owner)
 
 ------
 
@@ -94,5 +92,3 @@
 ## 3. EVM
 
 ### 3.1 Análise do _Scrum Master_
-
-### 3.2 Análise do _Product Owner_
