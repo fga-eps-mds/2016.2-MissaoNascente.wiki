@@ -82,6 +82,9 @@
 ![Métricas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/view0metric.png)
 
 ### 2.2 Análise do _Scrum Master_
+Na _model_, percebe-se índices ruins em relação à complexidade ciclomática média e o número de métodos porém que são justificáveis, pois são as classes que implementam conceitos base para a aplicação como a _Explorer_ (implementação referente ao explorador) e _Element_ (implementação referente ao elemento).   
+Na _controller_, as métricas em geral apresentam bons resultados. A _LoginController_ possui um índice ruim na complexidade ciclomática média, pois é chamada em diversas classes da aplicação. Essa métrica é justificável, pois é necessário a chamada desta _controller_ para verificar a autenticação do usuário durante a navegação do sistema.     
+A _view_ e a _DAO_ possuem métricas indicando a qualidade nas classes deste pacote condizentes ao valores de referência.     
 
 ### 3. EVM
 
