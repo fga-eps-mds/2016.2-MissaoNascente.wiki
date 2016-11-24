@@ -138,3 +138,89 @@ A imagem abaixo ilustra o processo que será adotado pela equipe nesta _sprint_ 
 * **Refatorar o código**: Caso seja necessário, a dupla de pareamento deve refatorar o código produzido de forma a garantir a qualidade e integridade do código.
 
 * **Validar a história finalizada com o _Product Owner_**: Após todo o processo, quando a dupla de pareamento estiver finalizado todo o processo da construção e validação da história. Deve ser apresentado ao _Product Owner_ para que seja validado e aceito no repositório. Caso não seja validado, a dupla de pareamento deve iniciar o processo de TDD novamente.
+
+## 6. 
+
+<table>
+  <tr>
+    <th>Métrica</th>
+    <th>Código</th>
+    <th>Descrição</th>
+    <th>Indicadores<br></th>
+  </tr>
+  <tr>
+    <td rowspan="4">Afferent Connections per Class (Conexões aferentes de uma classe)</td>
+    <td rowspan="4">acc</td>
+    <td rowspan="4">ACC mede o nível de acoplamento de uma classe através do número de outras classes que fazem referência a ela, por meio da utilização de algum método ou atributo</td>
+    <td>Muito Frequente [0.0, 3.0[</td>
+  </tr>
+  <tr>
+    <td>Frequente[3.0, 12.0[</td>
+  </tr>
+  <tr>
+    <td>Pouco Frequente[12.0, 26.0[</td>
+  </tr>
+  <tr>
+    <td>Não Frequente[26.0, INF]<br></td>
+  </tr>
+  <tr>
+    <td rowspan="4">Average Cyclomatic Complexity per Method (Média de complexidade ciclomática por método)</td>
+    <td rowspan="4">accm</td>
+    <td rowspan="4">Complexidade ciclomática nada mais é do que o número de caminhos, independentes que um <i>software</i> pode seguir em sua execução, calculado a,partir da representação em grafo das estruturas de controle</td>
+    <td>Muito Frequente[0.0, 2.0[</td>
+  </tr>
+  <tr>
+    <td>Frequente[2.0, 4.0[</td>
+  </tr>
+  <tr>
+    <td>Pouco Frequente[4.0, 6.0[</td>
+  </tr>
+  <tr>
+    <td>Não Frequente[6.0, INF[</td>
+  </tr>
+  <tr>
+    <td rowspan="4">Average Method Lines of Code (Média de linhas de código por método)</td>
+    <td rowspan="4">amloc</td>
+    <td rowspan="4">AMLOC representa a média do número de linhas dos métodos de uma classe</td>
+    <td>Muito Frequente [0.0, 14.0[</td>
+  </tr>
+  <tr>
+    <td>Frequente[14.0, 31.0[</td>
+  </tr>
+  <tr>
+    <td>Pouco Frequente[31.0, 55.0[</td>
+  </tr>
+  <tr>
+    <td>Não Frequente[55.0, INF]<br></td>
+  </tr>
+  <tr>
+    <td rowspan="4">Depth of Inheritance Tree (Profundidade na árvore de herança)</td>
+    <td rowspan="4">dit<br></td>
+    <td rowspan="4">DIT é uma métrica que mede a profundidade que uma classe se encontra na árvore de herança, e caso haja herança múltipla, DIT mede a distância máxima até o nó raiz da árvore de herança</td>
+    <td>Muito Frequente[0.0, 1.0[</td>
+  </tr>
+  <tr>
+    <td>Frequente[1.0, 2.0[</td>
+  </tr>
+  <tr>
+    <td>Pouco Frequente[2.0, 4.0[</td>
+  </tr>
+  <tr>
+    <td>Não Frequente[4.0, INF[</td>
+  </tr>
+  <tr>
+    <td rowspan="4">Number of Methods (Número de métodos)</td>
+    <td rowspan="4">nom</td>
+    <td rowspan="4">NOM é uma métrica de tamanho que conta o número de métodos de uma classe</td>
+    <td>Muito Frequente[0.0, 10.0[</td>
+  </tr>
+  <tr>
+    <td>Frequente[10.0, 17.0[</td>
+  </tr>
+  <tr>
+    <td>Pouco Frequente[17.0, 27.0[</td>
+  </tr>
+  <tr>
+    <td>Não Frequente[27.0, INF[</td>
+  </tr>
+</table>
