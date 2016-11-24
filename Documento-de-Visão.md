@@ -10,6 +10,7 @@
 | 21/08/2016 |   7.0    |        Restrições           | Hugo Alves|   
 | 21/08/2016 |   8.0    |     Intervalos de Qualidade | João Paulo Nunes |
 | 30/08/2016 |   9.0    |     Alterações nos Tópicos 6 e 7 | Allan Jefrey, Hugo Alves, Igor Gabriel, João Paulo, Roger Lenke, Ronyell Henrique |
+|24/11/2016| 10.0 | Comentário de GPP | Renata Soares |
 -----
 [1. Introdução](#1-introdução)  
 [2. Posicionamento](#2-posicionamento)  
