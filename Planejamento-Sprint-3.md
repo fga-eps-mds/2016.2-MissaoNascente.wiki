@@ -141,6 +141,8 @@ A imagem abaixo ilustra o processo que será adotado pela equipe nesta _sprint_ 
 
 ## 6. Métricas
 
+Estes valores de referências possuem como base o TCC (Trabalho de Conclusão de Curso) cujo tema é o Estudo de métricas de código fonte no sistema _Android_ e seus aplicativos. Os valores de referência apresentados no TCC são mais próximos da realidade de aplicações desenvolvidas em _Android_ do que os valores de referências utilizados no projeto anteriormente que tinham como base _softwares_ desenvolvidos em Java.
+
 <table>
   <tr>
     <th>Métrica</th>
