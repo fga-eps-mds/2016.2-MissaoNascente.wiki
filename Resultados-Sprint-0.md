@@ -25,8 +25,6 @@
 
 * [3.1 Análise do _Scrum Master_](#16-analise-do-scrum-master)
 
-* [3.2 Análise do _Product Owner_](#17-analise-do-product-owner_)
-
 ------
 
 ## 1. Indicadores de Qualidade do Processo
@@ -77,8 +75,6 @@
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/cvsv0.png)
 
 ### 3.1 Análise do _Scrum Master_
-
-### 3.2 Análise do _Product Owner_
 
 
 
