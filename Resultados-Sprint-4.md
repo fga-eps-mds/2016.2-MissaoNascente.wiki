@@ -15,17 +15,15 @@
 
 * [1.7 Análise do _Product Owner_](#17-análise-do-product-owner)
 
-[2. Indicadores de Qualidade do Código](#1-indicadores-de-qualidade-do-codigo)
+[2. Indicadores de Qualidade do Código](#2-indicadores-de-qualidade-do-código)
 
 * [2.1 Métricas](#21-métricas)
 
 * [2.2 Análise do _Scrum Master_](#22-análise-do-scrum-master)
 
-[3. EVM](#3-EVM)
+[3. EVM](#3-evm)
 
 * [3.1 Análise do _Scrum Master_](#31-análise-do-scrum-master)
-
-* [3.2 Análise do _Product Owner_](#32-análise-do-product-owner)
 
 ------
 
@@ -89,5 +87,3 @@
 ### 3.1 Análise do _Scrum Master_
 
 Assim como nas últimas _sprints_ , os gráficos de custos estão com os valores ideais, sem ter variações nos índices de desempenho e nas variações de custo e de prazo. Isto ocorre devido o valor agregado ser igual ao planejado, ou seja, a equipe está entregando tudo que foi planejado na _sprint_ desde a _sprint_ 0.
-
-### 3.2 Análise do _Product Owner_
