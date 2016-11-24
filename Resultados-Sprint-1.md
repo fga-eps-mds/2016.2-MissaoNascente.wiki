@@ -61,9 +61,7 @@
 
 ### 1.7 Análise do _Product Owner_
 
-**Análise do _Product Owner_**: Nesta _sprint_ foram adicionados novas funcionalidades à aplicação perceptíveis aos usuários relacionadas ao processo de registro de um elemento por um usuário. A implementação da estrutura de um banco de dados acessível de forma remota foi concluída nesta _sprint_, todas as futuras implementações relacionadas de alguma forma com algum dado da aplicação utilizará esta estrutura. A única história técnica implementada tem o objetivo de possibilitar a atualização dos elementos no banco de dados remoto de forma automatizada facilitando o gerenciamento dos dados caso haja alguma atualização e foi implementada separadamente da aplicação. 
-
-**Análise do _Product Owner_**: Os pontos negativos refletem a adaptação à nova metodologia adotada no projeto. Devido a pequena duração da _sprint_, as histórias dependentes são prejudicadas e impossibilitadas de serem implementadas continuamente durante a _sprint_. Apesar dos obstáculos referentes à adaptação, a equipe foi capaz de entregar tudo o que foi planejado.
+Nesta _sprint_ foram adicionados novas funcionalidades à aplicação perceptíveis aos usuários relacionadas ao processo de registro de um elemento por um usuário. A implementação da estrutura de um banco de dados acessível de forma remota foi concluída nesta _sprint_, todas as futuras implementações relacionadas de alguma forma com algum dado da aplicação utilizará esta estrutura. A única história técnica implementada tem o objetivo de possibilitar a atualização dos elementos no banco de dados remoto de forma automatizada facilitando o gerenciamento dos dados caso haja alguma atualização e foi implementada separadamente da aplicação. Os pontos negativos da retrospectiva refletem a adaptação à nova metodologia adotada no projeto. Devido a pequena duração da _sprint_, as histórias dependentes são prejudicadas e impossibilitadas de serem implementadas continuamente durante a _sprint_. Apesar dos obstáculos referentes à adaptação, a equipe foi capaz de entregar tudo o que foi planejado.
 
 ## 2. Indicadores de Qualidade do Código
 
@@ -95,4 +93,3 @@
 
 <p align = "justify">Essa _sprint_ foi bem positiva nos custos devido a dois fatores principais: o valor agregado ultrapassou o real devido a uma dívida técnica que foi concluída, e ao final da _sprint_ o valor agregado, custo real e valor planejado se igualaram. 
 <p align = "justify">Quanto aos índices de variação, eles foram o oposto em relação a _sprint_ anterior, enquanto na _sprint_ anterior possuía índices de variação negativo, nesta eles foram positivos. Os índices de desempenho tiveram o mesmo impacto, eles foram de aproximadamente 0,8 para 1,2 devido ao valor agregado da _sprint_. 
-### 3.2 Análise do _Product Owner_
