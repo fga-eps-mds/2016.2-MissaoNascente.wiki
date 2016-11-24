@@ -167,7 +167,7 @@ com a natureza.
   </tr>
   <tr>
     <td><b>Comentários/Problemas</b></td>
-    <td>*Será preenchido por GPP*</td>
+    <td> O desafio em gerenciar um projeto com clientes reais para que obtenha sucesso na aplicação. </td>
   </tr>
 </table>
 
