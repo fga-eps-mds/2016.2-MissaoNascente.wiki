@@ -24,6 +24,9 @@
  * [Planejamento]()
  * [Resultados]()
 
+**Encerramento da _Release_ 2** 
+ * [_Postmortem_](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Postmortem-Release-2)
+
 #### **_Release_ 1**
 
 **Gerenciamento do Projeto**
