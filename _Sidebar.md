@@ -2,6 +2,7 @@
 
 * [Planejamento da _Release_](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Planejamento-da-Release)
 * [Metodologias do Projeto](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Metodologias-do-Projeto)
+* [Indicadores](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Indicadores)
 * [EVM](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Earned-Value-Management-(EVM))
 
 **_Sprints_**
