@@ -19,6 +19,8 @@
 
 [3. Histórias da _Sprint_](#3-histórias-da-sprint)
 
+[4. Mudanças](#4-mudanças)
+
 -------
 
 ## 1. Papéis
@@ -109,3 +111,8 @@
 **Pontos:** 5
 
 **Responsáveis:** Igor Gabriel e Mateus Manuel
+
+
+## 4. Mudanças
+
+<p align = "justify">Observando os pontos negativos e as melhorias da retrospectiva da _sprint_ passada e em consenso com o todo o time, viu-se a necessidade da existência de papéis de _Product Owner_ e de _Scrum Master_ mais firmes. Sendo assim, a partir desse _sprint_ e em caráter experimental decidiu-se que ambos papéis não seram responsáveis por histórias. Por outro lado, terão tarefas bem definidas a serem feitas durante toda a _sprint_. Tais tarefas podem ser vistas na página de [Metodologias do Projeto](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Metodologias-do-Projeto). Espera-se que com essa definição todo o time comece a perceber melhor a metodologia ágil.
