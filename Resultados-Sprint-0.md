@@ -90,6 +90,12 @@
 
 ## 3. EVM
 
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/sprint0.png)
+
+<p align = "justify">Ao se comparar as métricas dessa _sprint_ em que se dedicou-se para a refatoração de algumas partes do código é possível perceber algumas melhoras, mas em si alguns indicadores ainda continuam alarmantes, como a complexidade ciclomática (acc) e o número de métodos (nom) na model. Algumas hipotéses que ainda não foram totalmente constatadas, mas que foram levantadas principalmente nessa _sprint_ é que essas classes são a base da aplicação e por isso acabam sendo utilizadas mais vezes e que a maneira que foi concebida essas classes impossibilitam grandes mudanças. Entretanto, a fim de entender melhor foram constatadas as classes de _Element_ e _Explorer_. Notou-se que apesar de terem métricas altas, são classes que pelo contexto necessitam de um grande número de métodos de validação e de suporte para outras classes. As métricas no pacote da _view_ foram as que mais diminuiram e permaneceram estáveis desde a primeira _release_. Tal fato pode ser ocasionado por não ter se adicionado grandes funcionalidades nessa _sprint_.
+
+#### Gráficos
+
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/pvacev0.png)
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/cvsv0.png)
