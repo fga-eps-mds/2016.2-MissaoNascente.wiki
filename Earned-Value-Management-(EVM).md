@@ -6,16 +6,34 @@
 
 <p align = "justify"> Conforme definido no [Termo de Abertura](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Termo-de-Abertura-do-Projeto), o custo de um integrante da equipe de desenvolvimento na metodologia ágil equivale a R$ 153,00 por semana. A partir deste valor, foi definido que o custo de uma _sprint_ com duração de uma semana seria R$ 1.530,00, já que a equipe é composta por 10 integrantes. Já as _sprints_ de duas semanas teriam seu valor dobrado, ou seja, R$ 3.060,00. Como foi previsto o desenvolvimento durante 8 semanas, o valor planejado para a release (BAC) foi de R$ 12.240,00.
 
-### Valor Planejado e Custo Real
+### Valor Planejado (PV) e Custo Real (AC)
 
 <p align = "justify"> A EVM foi toda baseada no valor da _sprint_, ou seja, independentemente de quantos pontos fossem planejados para aquela _sprint_ específica, o custo dela não mudaria. Ou seja, o custo real não seria abaixo e nem acima do que foi planejado, ele seria igual, mesmo que a equipe não entregasse ou entregasse além do que foi planejado.
 
-### Valor Agregado
+### Valor Agregado (EV)
 
-<p align = "justify"> Diferente do valor planejado e do custo real, o valor agregado se difere em cada _sprint_ dependendo do desempenho da equipe na mesma. O valor agregado é um indicador da produtividade da equipe refletida no custo, onde é possível perceber se a equipe está fazendo as entregas conforme o planejado. 
+<p align = "justify"> Diferente do valor planejado e do custo real, o valor agregado se difere em cada _sprint_ dependendo do desempenho da equipe na mesma. O valor agregado é um indicador da produtividade da equipe refletida no custo, onde é possível perceber se a equipe está fazendo as entregas conforme o planejado. Para o cálculo do valor agregado, é necessário saber a Porcentagem Concluída na _Sprint_ (PPC) e o Valor Planejado (PV).
 
-## Variação do Custo (CV) e Variação do Prazo (SV)
+| PPC = PC / PP |
+|---------------|
+| EV = PPC * PV |                                                      
 
-## Índice de Desempenho de Custo (CPI) e Índice de Desempenho de Prazo (SPI)
+Onde, PC = Pontos Concluídos e PP = Pontos Planejados
+
+### Variação do Custo (CV) e Variação do Prazo (SV)
+
+<p align = "justify"> As variações de custo e de prazo tiveram valores iguais em todas as _sprints_ por consequência de serem calculadas de acordo com o custo real e valor planejado, respectivamente. 
+
+| CV = EV - AC |
+|:------------:|
+| SV = EV - PV |
+
+### Índice de Desempenho de Custo (CPI) e Índice de Desempenho de Prazo (SPI)
+
+<p align = "justify"> Assim como as variações, os índices refletiram a mesma característica, onde seus valores são iguais nas _sprints_. A fórmula para o cálculo destes índices encontra-se abaixo:
+
+| CV = EV / AC |
+|:------------:|
+| SV = EV / PV |
 
 ## Custo Total
