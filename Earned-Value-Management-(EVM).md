@@ -44,6 +44,7 @@ Onde, PC = Pontos Concluídos e PP = Pontos Planejados
 | Plano de Internet Banda Larga	| R$104,90 | 10 por 2 meses | R$ 2.098,00 |
 | _Coach_ | R$ 30,60 / semanas | 2 por 8 semanas | R$ 489,60 |
 | **Custo Total** | **-** | **-** | **R$ 14.827,60** |
+----
 
 Planilha completa disponível para _download_ e visualização em: 
 [https://docs.google.com/spreadsheets/d/1BK16tFfr8dD-vBjt0wyFI5R8TL8DKnbsg6N4zYdaS7c/edit#gid=2117637619](https://docs.google.com/spreadsheets/d/1BK16tFfr8dD-vBjt0wyFI5R8TL8DKnbsg6N4zYdaS7c/edit#gid=2117637619)
