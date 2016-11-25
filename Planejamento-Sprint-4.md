@@ -21,6 +21,8 @@
 
 [4. Histórias da _Sprint_](#4-histórias-da-sprint)
 
+[5. Mudanças](#5-mudanças)
+
 -------
 
 ## 1. Papéis
@@ -130,3 +132,9 @@
 **Pontos:** 5
 
 **Responsáveis:** Roger Lenke e Allan Jefrey
+
+## 5. Mudanças
+
+<p align = "justify">Apesar de ser importante o conhecimento de novas práticas de desenvolvimento, o TDD da _sprint_ passada acabou não sendo colaborativo por causa da dificuldade em se pensar em alguns testes mais complexos antes de se desenvolver. Por isso, não será mais adotado. 
+
+<p align = "justify">Desde que se começou a trabalhar com ágil viu-se a necessidade de adotar _sprints_ com um pouco mais de tempo. E essa carência aumentou justamente nessa parte do _backlog_ em que se têm histórias complexas e primordias para o aplicativo. Assim sendo, nesse tempo que ainda resta para o final serão adotadas _sprints_ de duas semanas.
