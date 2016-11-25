@@ -54,11 +54,17 @@
 
 ### 1.6 Análise do _Scrum Master_
 
+<p align = "justify">A fim de conseguir determinar um _velocity_ acabou se adicionando ao _backlog_ da _sprint_ uma quantidade superior do que o time consegue desenvolver. Isso foi perceptível nos resultados ao se observer que nem todas as histórias foram entregues. A história que não foi entregue foi justamente uma que o time não conseguiu determinar e pontuar da maneira correta, devido a falta de um conhecimento técnico mais apurado. Mas de qualquer maneira, uma grande parte dela foi executada nessa _sprint_. Com relação as outras histórias, não se teve grandes problemas e todas foram entregues.
+
+<p align = "justify">A principal dificuldade enfrentada pelo time foi incorporar a nova metodologia de desenvolvimento, e isso é visto no _burndown_, já que todas as histórias foram entregues no último dia da _sprint_. O time ainda não conseguiu absorver os valores de continuamente ir desenvolvendo e principalmente a importância dos testes, até mesmo pela dificuldade técnica presente.
+
+<p align = "justify">Nota-se que o conhecimento do time é algo bem desnivelado e a dificuldade se concentra no banco de dados e nos testes. Mas de certa forma já se teve uma melhora para o que foi apresentado no planejamento da _release_, em que devido ao modo que foi conduzido a primeira parte da _release_ algumas pessoas acabaram não evoluindo como se desejou-se. De qualquer forma, acredita-se que com o pareamento orientado ao quadro de conhecimento, essas dificuldades sejam sanadas.
+
 ### 1.7 Análise do _Product Owner_
 
-A maior parte das histórias eram técnicas e relacionadas às dividas técnicas da primeira _release_. Apenas três histórias envolviam a adição de funcionalidades no aplicativo. Uma destas não foi completamente implementada e, portanto, não foi entregue. Contudo, as duas implementadas envolvem a leitura do QR Code e a associação dele com um elemento. Essas histórias são essenciais ao nosso aplicativo e são a base para muitas histórias a serem implementadas em _sprints_ futuras.
+<p align = "justify">A maior parte das histórias eram técnicas e relacionadas às dividas técnicas da primeira _release_. Apenas três histórias envolviam a adição de funcionalidades no aplicativo. Uma destas não foi completamente implementada e, portanto, não foi entregue. Contudo, as duas implementadas envolvem a leitura do QR Code e a associação dele com um elemento. Essas histórias são essenciais ao nosso aplicativo e são a base para muitas histórias a serem implementadas em _sprints_ futuras.
 
-O aplicativo não evoluiu tanto em funcionalidades como evoluiu em qualidade de código. Muitas das funcionalidades já implementadas possuem problemas devido à inexperiência com _Android_. Contudo, a funcionalidade crítica de leitura de _QR Code_ foi feita corretamente e com aprovação do cliente. A expectativa atual é de que, mesmo com o atraso de uma história, todas as histórias - técnicas ou de usuário - serão entregues ao final da segunda _release_.
+<p align = "justify">O aplicativo não evoluiu tanto em funcionalidades como evoluiu em qualidade de código. Muitas das funcionalidades já implementadas possuem problemas devido à inexperiência com _Android_. Contudo, a funcionalidade crítica de leitura de _QR Code_ foi feita corretamente e com aprovação do cliente. A expectativa atual é de que, mesmo com o atraso de uma história, todas as histórias - técnicas ou de usuário - serão entregues ao final da segunda _release_.
 
 ## 2. Indicadores de Qualidade do Código
 
@@ -89,7 +95,3 @@ O aplicativo não evoluiu tanto em funcionalidades como evoluiu em qualidade de 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/cvsv0.png)
 
 ### 3.1 Análise do _Scrum Master_
-
-
-
-
