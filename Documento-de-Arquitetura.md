@@ -62,7 +62,7 @@ _DAO_, ou _Data Access Object_, é o padrão que será utilizado para a execuç�
 <br>
 ### 4. Visão de Casos de Uso
 ####4.1 Atores
-Explorador: Referente aos visitantes do JBB que exploram a área e realizam a Trilha da Nascente do Córrego Cabeça de Veado. Este ator tem o poder de realizar a maior parte dos casos de uso do aplicativo, podendo registrar os elementos da trilha, fotografar momentos interessantes, realizar o Modo Aventura entre outras funções.
+<p align ="justify">Explorador: Referente aos visitantes do JBB que exploram a área e realizam a Trilha da Nascente do Córrego Cabeça de Veado. Este ator tem o poder de realizar a maior parte dos casos de uso do aplicativo, podendo registrar os elementos da trilha, fotografar momentos interessantes, realizar o Modo Aventura entre outras funções.
 ####4.2 Diagrama de casos de uso
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/UseCase.jpg)
 
@@ -105,6 +105,8 @@ A seguir são apresentadas as descrições dos casos de uso:
 As relações entre os pacotes podem ser observadas mais claramente na imagem abaixo.
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/PackageDiagram2.png)
 
+[Clique aqui para ampliar a visualização](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/PackageDiagram2.png)
+
 #### 5.2 Diagrama de Classes
 
 <p align = "justify">No diagrama que segue abaixo, estão representados os pacotes citados acima, de modo que pode-se contemplar as classes de cada um deles. No pacote _View_, estão as classes correspondentes as _Activities_ e aos arquivos _XML_, que são os responsáveis por apresentar ao usuário dados da melhor forma possível e receber informações enviadas por ele, realizando, assim, a interação com o explorador, como: o toque em um botão, o preenchimento de algum campo de texto, o ato de arrastar o dedo na tela para alguma direção, entre outros. No pacote _Model_, estão as classes de abstração dos dados e será onde ocorrerão as validações das entradas e saídas de dados. No Pacote _DAO_, classes permitem que tais dados sejam escritos e resgatados do banco de dados quando necessário, ao passo que o pacote _Controller_ possui as classes que realizam a lógica de manipulação de dados para que as comunicações entre as classes da _View_ sejam eficientes para com as classes dos outros pacotes sem se conectarem diretamente.
@@ -131,7 +133,7 @@ As relações entre os pacotes podem ser observadas mais claramente na imagem ab
 [Clique aqui para ampliar a visualização](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/view.png)
 
 #### 5.3 Banco de Dados
-<p align ="justify">Devido as restrições que o aplicativo tem em relação a Internet, o projeto conta com dois bancos de dados. O primeiro é *offline* e guarda os atributos dos livros, elementos, conquistas e questões, assim o usuário consegue realizar as ações do jogo enquanto percorre a trilha, já que a vegetação excessiva no local interfere no sinal de qualquer rede sem fio. O segundo banco é *online* e armazena os dados cadastrais do usuário, por esse motivo, para se cadastrar, fazer *login* pela primeira vez, editar dados e deletar a própria conta é necessário ter conexão com a Internet.
+<p align ="justify">Devido as restrições que o aplicativo tem em relação a Internet, o projeto conta com dois bancos de dados. O primeiro é *offline* e guarda os atributos dos livros, elementos, conquistas e questões, assim o usuário consegue realizar as ações do jogo enquanto percorre a trilha, já que a vegetação excessiva no local interfere no sinal de qualquer rede sem fio. O segundo banco é *online* e armazena os dados cadastrais do usuário,informações dos elementos, questões e armazena o progresso do explorador.Por esse motivo, para se cadastrar, fazer *login* pela primeira vez, editar dados e deletar a própria conta é necessário ter conexão com a Internet.
 
 #####5.3.1 DER
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/DER.jpg)

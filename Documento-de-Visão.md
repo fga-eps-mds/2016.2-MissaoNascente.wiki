@@ -81,11 +81,11 @@ com a natureza.
   </tr>
   <tr>
     <td><b>o</b></td>
-    <td>Missão Nascente</td> 
+    <td>Missão Nascente é um aplicativo <i>mobile</i></td> 
   </tr>
    <tr>
     <td><b>que</b></td>
-    <td>é um aplicativo <i>mobile</i></td> 
+    <td>traz o aprendizado de forma autônoma aos visitantes</td> 
   </tr>
    <tr>
     <td><b>diferente de</b></td>
