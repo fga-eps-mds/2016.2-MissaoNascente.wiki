@@ -52,7 +52,7 @@ O _velocity_ indica a quantidade de pontos que a equipe consegue concluir em uma
 ## Indicadores de Qualidade de Código
 ### Métricas
 
-As métricas são um indicador para a qualidade do código. No final de toda _sprint_, eram analisadas e a partir dessa análise, eram definidos os pontos necessários para a refatoração. As métricas coletadas foram:
+<p align = "justify">As métricas são um indicador para a qualidade do código. No final de toda _sprint_, eram analisadas e a partir dessa análise, eram definidos os pontos necessários para a refatoração. As métricas coletadas foram:
 
  * **_Afferent Connections per Class_ (ACC):** Mede o nível de acoplamento de uma classe através do número de outras classes que fazem referência a ela, por meio da utilização de algum método ou atributo.
  * **_Average Cyclomatic Complexity per Method_ (ACCM):** Complexidade ciclomática nada mais é do que o número de caminhos, independentes que um software pode seguir em sua execução, calculado a,partir da representação em grafo das estruturas de controle.
@@ -60,13 +60,13 @@ As métricas são um indicador para a qualidade do código. No final de toda _sp
  * **_Depth of Inheritance Tree_ (DIT):** DIT é uma métrica que mede a profundidade que uma classe se encontra na árvore de herança, e caso haja herança múltipla, DIT mede a distância máxima até o nó raiz da árvore de herança.
  * **_Number of Methods_ (NOM):** NOM é uma métrica de tamanho que conta o número de métodos de uma classe  
  
-Exemplo de legenda das métricas:
+<p align = "justify">Exemplo de legenda das métricas:
 
 ![Legenda](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/legenda.png)
 
-Exemplo de métricas:
+<p align = "justify">Exemplo de métricas:
 
-![Legenda](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/model0metric.png)
+![Métricas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/model0metric.png)
 
 ## EVM
 
