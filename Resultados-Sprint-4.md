@@ -59,6 +59,8 @@
 
 ### 1.7 Análise do _Product Owner_
 
+<p align = "justify">Essa _sprint_ pode ser considerada umas das mais complicadas em questão de dificuldade em programar uma solução para o problema da caça ao tesouro. Essa é uma das funcionalidades que foi mais difícil de se conceber pois querendo ou não ela está bem ligada ao registro dos elementos. Logo, conseguir fazer essa diferença não foi algo fácil. Foi feita, mas ainda assim, talvez será necessário a implementação de novas funcionalidades. Outra história que contribui muito para o crescimento do aplicativo foi a interação com o professor, pois desde o início, esse foi algo bastante solicitado pelo cliente, já que é ele que proporciona a interação com a trilha. Por fim, o resultado dessa _sprint_ foi bem satisfatório pois tudo  o que foi planejado foi bem implementado e o aplicativo ganhou vários recursos visuais importantes.
+
 ## 2. Indicadores de Qualidade do Código
 
 ### 2.1 Métricas
