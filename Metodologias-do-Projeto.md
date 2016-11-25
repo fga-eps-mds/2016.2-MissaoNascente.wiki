@@ -1,0 +1,43 @@
+
+## _Scrum_
+
+### Papéis
+
+<p align = "justify"> Os papéis desempenhados durante o projeto foram os de: _Scrum Master_, _Product Owner_ e _Development_. Na tabela abaixo estão descritas as funções de cada papel na execução deste projeto.
+
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:0px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:0px;overflow:hidden;word-break:normal;}
+.tg .tg-30rh{font-style:italic;text-align:center}
+.tg .tg-5frq{font-style:italic;text-align:center;vertical-align:top}
+.tg .tg-yw4l{vertical-align:top}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-30rh">Scrum Master</th>
+    <th class="tg-5frq">Product Owner</th>
+    <th class="tg-5frq">Development</th>
+  </tr>
+  <tr>
+    <td class="tg-031e">Cobrar pareamento das duplas;<br>Exigir algum tipo de planejamento da dupla;<br>Comandar os stand ups;<br>Gerenciar commits e branches;<br>Atualizar git com resumo da sprint;<br>Coletar métricas no final da sprint.</td>
+    <td class="tg-yw4l">Aceitar pull request e fechar issues;<br>Conversar com as duplas de pareamento;<br>Definir critérios de aceitação;<br>Estabelecer contato com a cliente.</td>
+    <td class="tg-yw4l">Desenvolver história com qualidade;<br><br>Testar funcionalidade implementada.<br></td>
+  </tr>
+</table>
+
+### Reuniões Diárias
+
+<p align = "justify"> Por questões de horários em que todos estivessem presentes na FGA, as reuniões foram previstas para acontecerem cerca de 3 vezes por semana (segunda, terça e quinta). E caso a reunião não fosse presencial, a equipe se comunicaria pelo _telegram_.
+
+### Reunião Semanal
+
+<p align = "justify"> Ao final de cada _sprint_ a equipe se reunia para fazer a Revisão de _Sprint_, Retrospectiva e o Planejamento da próxima _sprint_. Na Retrospectiva, a equipe conversava acerca dos pontos positivos, negativos e propostas de melhoria que deveriam ocorrer para melhor andamento do projeto. No planejamento, eram escritas as _taks_ de cada história pela equipe, os critérios de aceitação pelo PO e logo em seguida eram divididas entre o time de _development_.
+
+### Artefatos
+
+<p align = "justify"> Dois artefatos foram produzidos e gerenciados pelo _Product Owner_: o _Backlog_ do Produto, que contém todas as histórias derivadas, e o _Backlog_ da _Sprint_, com as histórias planejadas para a _sprint_ atual.
+
+## _Extreme programing_ (XP)
+
+## _Kanban_
