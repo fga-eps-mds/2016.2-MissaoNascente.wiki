@@ -41,3 +41,4 @@ O _velocity_ indica a quantidade de pontos que a equipe consegue concluir em uma
 ## Indicadores de Qualidade de Código
 ### Métricas
 ## EVM
+Todas as informações acerca da EVM encontram-se em [EVM](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Earned-Value-Management-(EVM)).
