@@ -11,19 +11,19 @@
 
 * [1.5 Quadro de Conhecimento](#15-quadro-de-conhecimento)
 
-* [1.6 Análise do _Scrum Master_](#16-analise-do-scrum-master)
+* [1.6 Análise do _Scrum Master_](#16-análise-do-scrum-master)
 
-* [1.7 Análise do _Product Owner_](#17-analise-do-product-owner_)
+* [1.7 Análise do _Product Owner_](#17-análise-do-product-owner)
 
-[2. Indicadores de Qualidade do Código](#2-indicadores-de-qualidade-do-codigo)
+[2. Indicadores de Qualidade do Código](#2-indicadores-de-qualidade-do-código)
 
 * [2.1 Métricas](#21-métricas)
 
-* [2.2 Análise do _Scrum Master_](#22-analise-do-scrum-master)
+* [2.2 Análise do _Scrum Master_](#22-análise-do-scrum-master)
 
 [3. EVM](#3-EVM)
 
-* [3.1 Análise do _Scrum Master_](#31-analise-do-scrum-master)
+* [3.1 Análise do _Scrum Master_](#31-análise-do-scrum-master)
 
 ------
 
@@ -59,7 +59,7 @@
 
 ### 1.7 Análise do _Product Owner_
 
-Nesta _sprint_ foram adicionados novas funcionalidades à aplicação perceptíveis aos usuários relacionadas ao processo de registro de um elemento por um usuário. A implementação da estrutura de um banco de dados acessível de forma remota foi concluída nesta _sprint_, todas as futuras implementações relacionadas de alguma forma com algum dado da aplicação utilizará esta estrutura. A única história técnica implementada tem o objetivo de possibilitar a atualização dos elementos no banco de dados remoto de forma automatizada facilitando o gerenciamento dos dados caso haja alguma atualização e foi implementada separadamente da aplicação. Os pontos negativos da retrospectiva refletem a adaptação à nova metodologia adotada no projeto. Devido a pequena duração da _sprint_, as histórias dependentes são prejudicadas e impossibilitadas de serem implementadas continuamente durante a _sprint_. Apesar dos obstáculos referentes à adaptação, a equipe foi capaz de entregar tudo o que foi planejado.
+<p align = "justify">Nesta _sprint_ foram adicionados novas funcionalidades à aplicação perceptíveis aos usuários relacionadas ao processo de registro de um elemento por um usuário. A implementação da estrutura de um banco de dados acessível de forma remota foi concluída nesta _sprint_, todas as futuras implementações relacionadas de alguma forma com algum dado da aplicação utilizará esta estrutura. A única história técnica implementada tem o objetivo de possibilitar a atualização dos elementos no banco de dados remoto de forma automatizada facilitando o gerenciamento dos dados caso haja alguma atualização e foi implementada separadamente da aplicação. Os pontos negativos da retrospectiva refletem a adaptação à nova metodologia adotada no projeto. Devido a pequena duração da _sprint_, as histórias dependentes são prejudicadas e impossibilitadas de serem implementadas continuamente durante a _sprint_. Apesar dos obstáculos referentes à adaptação, a equipe foi capaz de entregar tudo o que foi planejado.
 
 ## 2. Indicadores de Qualidade do Código
 
@@ -78,6 +78,9 @@ Nesta _sprint_ foram adicionados novas funcionalidades à aplicação perceptív
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/metricasview1.png)
 
 ### 2.2 Análise do _Scrum Master_
+
+<p align = "justify">As métricas relacionadas a complexidade ciclomática (accm) e a profundidade na árvore de herança(dit) permaneceram boas em todas as classes desta _sprint_. As métricas mais alarmantes foram as relacionadas ao acoplamento, principalmente nas _models_, mas isto ocorreu pelo fato de termos duas classes base para a construção do aplicativo, _Explorer_ e _Element_, que são chamadas diversas vezes em funcionalidades que dependem delas. 
+<p align = "justify">Analisando de forma geral, as _views_ e as _controllers_ tiveram bons resultados, com exceção da _LoginController_. A DAO e a _model_ apresentaram resultados não tão bons, mas que são justificáveis pela complexidade do banco de dados e por estas classes bases do aplicativo.
 
 ## 3. EVM
 
