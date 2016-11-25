@@ -85,7 +85,7 @@ com a natureza.
   </tr>
    <tr>
     <td><b>que</b></td>
-    <td>traz o aprendizado de forma autônoma</td> 
+    <td>traz o aprendizado de forma autônoma aos visitantes</td> 
   </tr>
    <tr>
     <td><b>diferente de</b></td>
