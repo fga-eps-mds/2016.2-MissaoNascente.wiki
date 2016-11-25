@@ -49,7 +49,9 @@
 
 ### Integração Contínua
 
-<p align = "justify">Outra prática utilizada no projeto foi a integração contínua. A integração contínua era executada automaticamente sempre que uma mudança fosse realizada e colocada no repositório oficial do _GitHub_. Essa integração era realizada pela ferramenta _Travis que é um ambiente _web_ que oferece a automatização da integração contínua de projetos de _software_ hospedados no _GitHub_. Na configuração da integração contínua, o _script_ que era executado é do sistema de _build Gradle_ garantindo que não há falhas na construção da _build_ do projeto. A ferramenta oferece os históricos das _builds_ e a configuração de cada uma delas.
+<p align = "justify">Outra prática utilizada no projeto foi a integração contínua. A integração contínua era executada automaticamente sempre que uma mudança fosse realizada e colocada no repositório oficial do _GitHub_. Essa integração era realizada pela ferramenta _Travis_, que é um ambiente _web_ que oferece a automatização da integração contínua de projetos de _software_ hospedados no _GitHub_. Na configuração da integração contínua, o _script_ que era executado é o do sistema de _build Gradle_ garantindo que não há falhas na construção da _build_ do projeto. A ferramenta oferece os históricos das _builds_ e a configuração de cada uma delas.
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/travis.png)
 
 ### Desenvolvimento Orientado a Testes
 
