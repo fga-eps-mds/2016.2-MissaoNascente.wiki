@@ -84,6 +84,10 @@
 
 ![Métricas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/view5metric.png)
 
+#### Cobertura
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/cobertura5.png)
+
 ### 2.2 Análise do _Scrum Master_
 
 <p align = "justify">As métricas da _sprint_ atual não saíram do que estava acontecendo nas outras passadas. Algumas classes acabaram crescendo um pouco, como o Explorador, mas isso foi devido a criação de funcionalidades ligadas a ela. Assim, uma métrica que cresceu, mas que já era esperado foi a accm, pois o comunicações entre as classes acabaram aumentando. 
@@ -102,4 +106,4 @@
 
 ### 3.1 Análise do _Scrum Master_
 
-<p align = "justify">Durante as _sprints_ 2, 3 e 4 todos os valores e índices permaneceram constantes. Nessa _sprint_,houveram algumas mudanças devido o valor agregado ter passado o valor planejado, e isto ocorreu por consequência de uma nova história adicionada ao _backlog_. A variação de custo e de prazo tiveram um aumento em aproximadamente R$ 500,00 e os índices de desempenho subiram para 1,13.
+<p align = "justify">Durante as _sprints_ 2, 3 e 4 todos os valores e índices permaneceram constantes. Nessa _sprint_, houveram algumas mudanças devido o valor agregado ter passado o valor planejado, e isto ocorreu por consequência de uma nova história adicionada ao _backlog_. A variação de custo e de prazo tiveram um aumento em aproximadamente R$ 500,00 e os índices de desempenho subiram para 1, 13.

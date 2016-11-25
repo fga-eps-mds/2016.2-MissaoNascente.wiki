@@ -77,6 +77,10 @@
 #### _View_
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/metricasview4.png)
 
+#### Cobertura
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/cobertura4.png)
+
 ### 2.2 Análise do _Scrum Master_
 
 <p align = "justify"> Em relação a _sprint_ passada, algumas métricas indicaram resultados não tão bons, mas que é justificável pela adição de funcionalidades referentes ao modo história do aplicativo. Entre estes resultados, o número de métodos (nom) teve um aumento na _MainScrennActivity_ devido o modo história ocorrer lá, e para isto foi necessário criar métodos para checar se o explorador está neste modo, para a chamada do professor e para o uso de energia.
