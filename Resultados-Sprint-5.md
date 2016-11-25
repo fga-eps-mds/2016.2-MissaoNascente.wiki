@@ -30,10 +30,27 @@
 ## 1. Indicadores de Qualidade do Processo
 
 ### 1.1 Fechamento da _Sprint_
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/status5.png)
+
+**Pontos Concluídos:** 42
+
 ### 1.2 _Burndown_
+
+![Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/burndown5.png)
+
 ### 1.3 _Velocity_
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/velocity5.png)
+
 ### 1.4 Retrospectiva
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/retrospectiva5.png)
+
 ### 1.5 Quadro de Conhecimento
+
+![Conhecimento](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/conhecimento5.png)
+
 ### 1.6 Análise do _Scrum Master_
 ### 1.7 Análise do _Product Owner_
 
