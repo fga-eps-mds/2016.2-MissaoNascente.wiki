@@ -38,7 +38,36 @@ O _velocity_ indica a quantidade de pontos que a equipe consegue concluir em uma
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/retrospectiva2.png)
 
 ### Quadro de Conhecimento
+
+<p align = "justify">O quadro de conhecimento indica o conhecimento de cada integrante da equipe em relação à alguma tecnologia utilizada no projeto. A partir desse quadro, é definido as duplas de pareamento de forma que a distribuição sempre possua o objetivo da melhor disseminação de conhecimento possível dentro da equipe. É esperado que os indicadores do quadro sempre evoluam durante as _sprints_ indicam a evolução do conhecimento dos integrantes da equipe.
+
+<p align = "justify">Legenda para o quadro de conhecimento:          
+
+![Conhecimento](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/legendaConhecimento.png)  
+
+<p align = "justify">Exemplo de um quadro de conhecimento:       
+
+![Conhecimento](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/conhecimento1.png)
+
 ## Indicadores de Qualidade de Código
 ### Métricas
+
+As métricas são um indicador para a qualidade do código. No final de toda _sprint_, eram analisadas e a partir dessa análise, eram definidos os pontos necessários para a refatoração. As métricas coletadas foram:
+
+ * **_Afferent Connections per Class_ (ACC):** Mede o nível de acoplamento de uma classe através do número de outras classes que fazem referência a ela, por meio da utilização de algum método ou atributo.
+ * **_Average Cyclomatic Complexity per Method_ (ACCM):** Complexidade ciclomática nada mais é do que o número de caminhos, independentes que um software pode seguir em sua execução, calculado a,partir da representação em grafo das estruturas de controle.
+ * **_Average Method Lines of Code_ (AMLOC):** AMLOC representa a média do número de linhas dos métodos de uma classe.
+ * **_Depth of Inheritance Tree_ (DIT):** DIT é uma métrica que mede a profundidade que uma classe se encontra na árvore de herança, e caso haja herança múltipla, DIT mede a distância máxima até o nó raiz da árvore de herança.
+ * **_Number of Methods_ (NOM):** NOM é uma métrica de tamanho que conta o número de métodos de uma classe  
+ 
+Exemplo de legenda das métricas:
+
+![Legenda](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/legenda.png)
+
+Exemplo de métricas:
+
+![Legenda](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/model0metric.png)
+
 ## EVM
-Todas as informações acerca da EVM encontram-se em [EVM](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Earned-Value-Management-(EVM)).
+
+<p align = "justify">Todas as informações acerca da EVM encontram-se em [EVM](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Earned-Value-Management-(EVM)).
