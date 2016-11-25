@@ -50,6 +50,8 @@ Conforme solicitado na disciplina, durante as primeiras quatro semanas de desenv
 
 ## Integração Contínua
 
+<p align = "justify">Outra prática utilizada no projeto foi a integração contínua. A integração contínua era executada automaticamente sempre que uma mudança fosse realizada e colocada no repositório oficial do _GitHub_. Essa integração era realizada pela ferramenta _Travis que é um ambiente _web_ que oferece a automatização da integração contínua de projetos de _software_ hospedados no _GitHub_. Na configuração da integração contínua, o _script_ que era executado é do sistema de _build Gradle_ garantindo que não há falhas na construção da _build_ do projeto. A ferramenta oferece os históricos das _builds_ e a configuração de cada uma delas.
+
 ## Desenvolvimento Orientado a Testes
 
 <p align = "justify"> Para as funcionalidades serem aceitas um dos critérios é que elas fossem testadas de acordo com o que a funcionalidade necessitasse, ou seja, eram feitos um ou mais tipos de testes, sendo eles testes de unidade, testes funcionais e testes de aceitação.
