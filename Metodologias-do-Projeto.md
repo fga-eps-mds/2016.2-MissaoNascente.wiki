@@ -38,6 +38,10 @@
 
 <p align = "justify"> Dois artefatos foram produzidos e gerenciados pelo _Product Owner_: o _Backlog_ do Produto, que contém todas as histórias derivadas, e o _Backlog_ da _Sprint_, com as histórias planejadas para a _sprint_ atual.
 
+### Duração das _Sprints_
+
+Conforme solicitado na disciplina, durante as primeiras quatro semanas de desenvolvimento foram executadas quatro _sprints_ com duração de uma semana cada. Mas vendo que a equipe estava tendo dificuldades com a dependência e complexidade das histórias em uma mesma semana de desenvolvimento, a partir da _sprint_ 4 a duração foi mudada para duas semanas.
+
 ## _Extreme programing_ (XP)
 
 ### Programação em Pares
@@ -48,6 +52,7 @@
 
 ## Desenvolvimento Orientado a Testes
 
-<p align = "justify"> Para as funcionalidades serem aceitas um dos critérios é que elas fossem testadas,
+<p align = "justify"> Para as funcionalidades serem aceitas um dos critérios é que elas fossem testadas de acordo com o que a funcionalidade necessitasse, ou seja, eram feitos um ou mais tipos de testes, sendo eles testes de unidade, testes funcionais e testes de aceitação.
+<p align = "justify"> Durante as primeiras _sprints_ a equipe não conseguiu uma solução para simular a câmera do aplicativo no teste de aceitação, por isto, algumas histórias foram aceitas contendo apenas os outros testes. Na _sprint_ 5 obteve-se uma solução para a simulação da câmera e passaram-se a fazer testes de aceitação de funcionalidades posteriores ao uso da câmera.
 
 ## _Kanban_
