@@ -63,4 +63,16 @@
 
 ## 3. EVM
 
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/sprint5.png)
+
+#### Gráficos
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/pvacev5.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/cvsv5.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/cpispi5.png)
+
 ### 3.1 Análise do _Scrum Master_
+
+<p align = "justify">Nessa _sprint_ o valor agregado passou o valor real e o acumulado devido a história que foi adicionada ao _backlog_. 
