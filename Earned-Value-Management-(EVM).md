@@ -1,6 +1,6 @@
 ## Acompanhamento da EVM
 
-<p align = "justify"> Em cada resultado das _sprints_ encontra-se uma análise da EVM até aquele momento atual. Mas neste neste [link](https://docs.google.com/spreadsheets/d/1BK16tFfr8dD-vBjt0wyFI5R8TL8DKnbsg6N4zYdaS7c/edit#gid=2117637619) encontra-se a EVM completa. Para melhor entendimento, abaixo está explicado como foi executada a EVM.
+<p align = "justify"> Em cada resultado das _sprints_ encontra-se uma análise da EVM até aquele momento atual. Mas a EVM completa encontra-se neste [link](https://docs.google.com/spreadsheets/d/1BK16tFfr8dD-vBjt0wyFI5R8TL8DKnbsg6N4zYdaS7c/edit#gid=2117637619). Para melhor entendimento, abaixo está sendo explicado como foi executada a EVM.
 
 ### _Sprints_
 
@@ -36,4 +36,14 @@ Onde, PC = Pontos Concluídos e PP = Pontos Planejados
 |:------------:|
 | SV = EV / PV |
 
-## Custo Total
+## Custo da _Release_
+
+| Recursos | Preço Unitário | Quantidade | Preço Total |
+| ----- | ----- | ----- | ---- |
+| Custo de Trabalho dos Integrantes | R$ 153,00 / semana | 10 por 8 semanas| R$ 12.240,00 |
+| Plano de Internet Banda Larga	| R$104,90 | 10 por 2 meses | R$ 2.098,00 |
+| _Coach_ | R$ 30,60 / semanas | 2 por 8 semanas | R$ 489,60 |
+| **Custo Total** | **-** | **-** | **R$ 14.827,60** |
+
+Planilha completa disponível para _download_ e visualização em: 
+[https://docs.google.com/spreadsheets/d/1BK16tFfr8dD-vBjt0wyFI5R8TL8DKnbsg6N4zYdaS7c/edit#gid=2117637619](https://docs.google.com/spreadsheets/d/1BK16tFfr8dD-vBjt0wyFI5R8TL8DKnbsg6N4zYdaS7c/edit#gid=2117637619)
