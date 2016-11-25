@@ -40,4 +40,14 @@
 
 ## _Extreme programing_ (XP)
 
+### Programação em Pares
+
+<p align = "justify"> Uma das práticas mais utilizadas no projeto foi o pareamento, onde teve bons resultados na disseminação do conhecimento e na melhoria da qualidade do código. Durante o pareamento, os _commits_ eram revezados entre a dupla, ou seja, a cada _commit_ havia uma troca entre o piloto e observador. Vale ressaltar também que no _commit_ era colocado o _Signed off by_ de quem estava observando, garantindo desta maneira o pareamento.
+
+## Integração Contínua
+
+## Desenvolvimento Orientado a Testes
+
+<p align = "justify"> Para as funcionalidades serem aceitas um dos critérios é que elas fossem testadas,
+
 ## _Kanban_
