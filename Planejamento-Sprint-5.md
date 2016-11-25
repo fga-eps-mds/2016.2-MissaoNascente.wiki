@@ -21,6 +21,8 @@
 
 [4. Histórias da _Sprint_](#4-histórias-da-sprint)
 
+[5. Mudanças](#5-mudanças)
+
 -------
 
 ## 1. Papéis
@@ -130,3 +132,7 @@
 **Pontos:** 8
 
 **Responsáveis:** João Paulo e Igor Gabriel
+
+## 5. Mudanças
+
+<p align = "justify">Nessa última _sprint_ as únicas mudanças que serão estabelecidas é que o PO e o SM voltarão a programar. Não ficarão diretamente responsáveis por histórias, mas terão a reponsabilidade de fechar _issues_ que poderão ser abertas por qualquer um no repositório forkado do da disciplina. A abertura dessa _issues_ é a segunda mudança, que tem como objetivo de algumas alterações que necessitam ser feitas para que o aplicativo seja publicado ao final da _sprint_, e por consequência da _release_.
