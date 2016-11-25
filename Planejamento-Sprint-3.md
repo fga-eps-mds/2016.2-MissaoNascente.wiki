@@ -21,7 +21,11 @@
 
 [4. Histórias da _Sprint_](#4-histórias-da-sprint)
 
-[5. _Test Driven Development_](#5-test-driven-development)
+[5. Mudanças](#5-mudanças)
+
+[5.1 _Test Driven Development_](#5.1-test-driven-development)
+
+[5.1 Métricas](#5.2-métricas)
 
 -------
 
@@ -115,7 +119,11 @@ A agenda de pareamento foi realizada no planejamento da _sprint_ para organizar 
 
 **Responsáveis:** Ronyell Henrique e Sabryna Sousa
 
-## 5. _Test Driven Development_
+## 5. Mudanças
+
+A medida de cobrar uma agenda de pareamento para a _sprint_ acabou surgindo efeito, como mostra o _burndown_ passado, e por isso, a partir dessa _sprint_ ele já faz parte do planejamento realizado. Além disso, segue duas alterações realizadas: a utilização de TDD para se programar e a substituição dos valores de referência dos indicadores das métricas estabelecidas. A primeira será realizada de forma experimental para que o time de familiarise com essa prática.
+
+### 5.1 _Test Driven Development_
 
 A prática do _Test Driven Development_ (TDD) será adotada nesta _sprint_. Essa prática propõe o desenvolvimento de testes antes da implementação da funcionalidade proposta de forma que garanta que a funcionalidade implementada posteriormente esteja correta e proporciona ao desenvolvedor uma visão melhor do problema intrínseco à funcionalidade antes da implementação. A ferramenta utilizada para a automatização dos testes é o _JUnit_ que é um _framework_ já utilizado no projeto que automatiza testes na linguagem de programação _Java_.
 
@@ -139,9 +147,9 @@ A imagem abaixo ilustra o processo que será adotado pela equipe nesta _sprint_ 
 
 * **Validar a história finalizada com o _Product Owner_**: Após todo o processo, quando a dupla de pareamento estiver finalizado todo o processo da construção e validação da história. Deve ser apresentado ao _Product Owner_ para que seja validado e aceito no repositório. Caso não seja validado, a dupla de pareamento deve iniciar o processo de TDD novamente.
 
-## 6. Métricas
+### 5.2 Métricas
 
-Estes valores de referências possuem como base o TCC (Trabalho de Conclusão de Curso) cujo tema é o Estudo de métricas de código fonte no sistema _Android_ e seus aplicativos. Os valores de referência apresentados no TCC são mais próximos da realidade de aplicações desenvolvidas em _Android_ do que os valores de referências utilizados no projeto anteriormente que tinham como base _softwares_ desenvolvidos em Java.
+Estes valores de referências possuem como base o TCC (Trabalho de Conclusão de Curso) de um ex-Aluno da universidade cujo tema é o Estudo de métricas de código fonte no sistema _Android_ e seus aplicativos. Os valores de referência apresentados no TCC são mais próximos da realidade de aplicações desenvolvidas em _Android_ do que os valores de referências utilizados no projeto anteriormente que tinham como base _softwares_ desenvolvidos em Java. Devido a isso, os valores apresentados abaixo vão começar a ser adotados para a análise das métricas. 
 
 <table>
   <tr>
