@@ -23,9 +23,9 @@
 
 [5. Mudanças](#5-mudanças)
 
-[5.1 _Test Driven Development_](#5.1-test-driven-development)
+* [5.1 _Test Driven Development_](#51-test-driven-development)
 
-[5.1 Métricas](#5.2-métricas)
+* [5.1 Métricas](#52-métricas)
 
 -------
 
