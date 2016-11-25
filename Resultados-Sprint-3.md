@@ -68,18 +68,18 @@ Nesta _sprint_, foram concluídas pelas duplas de pareamento todas as histórias
 
 #### _Model_
 
-![Métricas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/model0metric.png)
+![Métricas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/model3metric.png)
 
 #### _Controller_
 
-![Métricas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/controller0metric.png)
+![Métricas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/controller3metric.png)
 
 #### _DAO_
 
-![Métricas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/dao0metric.png)
+![Métricas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/dao3metric.png)
 
 #### _View_
-![Métricas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/view0metric.png)
+![Métricas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/view3metric.png)
 
 ### 2.2 Análise do _Scrum Master_
 Na _model_, percebe-se índices ruins em relação à complexidade ciclomática média e o número de métodos porém que são justificáveis, pois são as classes que implementam conceitos base para a aplicação como a _Explorer_ (implementação referente ao explorador) e _Element_ (implementação referente ao elemento).   
