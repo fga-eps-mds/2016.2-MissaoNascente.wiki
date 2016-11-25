@@ -53,7 +53,7 @@
 
 ### 1.6 Análise do _Scrum Master_
 
-Nesta _sprint_, foram concluídas pelas duplas de pareamento todas as histórias planejadas. Com a utilização da metodologia do TDD, o esforço da equipe aumentou durante o desenvolvimento da história, pois em histórias complexas e nas quais a implementação ainda não havia sido definida devido à falta de conhecimento sobre durante o planejamento da _sprint_, foi dificultata a realização de testes antes da implementação. Haviam partes das histórias que não eram complexas e que o TDD foi benéfico. O _burndown_ apresentou o resultado esperado, pois histórias com menos pontos foram entregues na metade da _sprint_ e histórias com mais pontos foram entregues próximas ao fim da _sprint_ e indicou o desenvolvimento contínuo durante a _sprint_. O _velocity_ está equilibrado com os indicadores das outras _sprints_ indicando uma produtividade mais constante. No quadro de conhecimento é perceptível a evolução do conhecimento da equipe durante a _sprint_ e apesar das dificuldades encontradas na utilização do TDD, as entregas não foram afetadas. 
+<p align = "justify">Nesta _sprint_, foram concluídas pelas duplas de pareamento todas as histórias planejadas. Com a utilização da metodologia do TDD, o esforço da equipe aumentou durante o desenvolvimento da história, pois em histórias complexas e nas quais a implementação ainda não havia sido definida devido à falta de conhecimento sobre durante o planejamento da _sprint_, foi dificultata a realização de testes antes da implementação. Haviam partes das histórias que não eram complexas e que o TDD foi benéfico. O _burndown_ apresentou o resultado esperado, pois histórias com menos pontos foram entregues na metade da _sprint_ e histórias com mais pontos foram entregues próximas ao fim da _sprint_ e indicou o desenvolvimento contínuo durante a _sprint_. O _velocity_ está equilibrado com os indicadores das outras _sprints_ indicando uma produtividade mais constante. No quadro de conhecimento é perceptível a evolução do conhecimento da equipe durante a _sprint_ e apesar das dificuldades encontradas na utilização do TDD, as entregas não foram afetadas. 
 
 ### 1.7 Análise do _Product Owner_
 
@@ -82,9 +82,10 @@ Nesta _sprint_, foram concluídas pelas duplas de pareamento todas as histórias
 ![Métricas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/view3metric.png)
 
 ### 2.2 Análise do _Scrum Master_
-Na _model_, percebe-se índices ruins em relação à complexidade ciclomática média e o número de métodos porém que são justificáveis, pois são as classes que implementam conceitos base para a aplicação como a _Explorer_ (implementação referente ao explorador) e _Element_ (implementação referente ao elemento).      
-Na _DAO_, as métricas em geral apresentam bons resultados. O número de métodos da ElementDAO possui um indicador ruim mas é justificável por ser possuir várias lógicas diferentes para procurar um elemento, editar, entre outros, além de possuir várias validações.     
-A _view_ e a _controller_ possuem métricas indicando a qualidade nas classes deste pacote condizentes ao valores de referência.     
+
+<p align = "justify">Na _model_, percebe-se índices ruins em relação à complexidade ciclomática média e o número de métodos porém que são justificáveis, pois são as classes que implementam conceitos base para a aplicação como a _Explorer_ (implementação referente ao explorador) e _Element_ (implementação referente ao elemento).      
+<p align = "justify">Na _DAO_, as métricas em geral apresentam bons resultados. O número de métodos da ElementDAO possui um indicador ruim mas é justificável por ser possuir várias lógicas diferentes para procurar um elemento, editar, entre outros, além de possuir várias validações.     
+<p align = "justify">A _view_ e a _controller_ possuem métricas indicando a qualidade nas classes deste pacote condizentes ao valores de referência.     
 
 ### 3. EVM
 
@@ -100,4 +101,4 @@ A _view_ e a _controller_ possuem métricas indicando a qualidade nas classes de
 
 ### 3.1 Análise do _Scrum Master_
 
-Como não houve pontos adicionados e foram entregues todos os planejados, o valor agregado está igual ao custo real. Não houve variação de custo ou de prazo, pois os indicadores CPI e SPI possuem valor igual à 1. Como esperado, o valor agregado, o custo real e o valor planejado estão aumentando conforme as _sprints_. O gráfico que indica as variações se estabilizou em zero desde a _sprint_ 2 e o gráfico que indica o CPI e SPI continuam no mesmo valor da _sprint_ passada, ou seja, está estabilizada em 1. Portanto, tudo o que foi planejado foi entregue dentro do prazo proposto.
+<p align = "justify">Como não houve pontos adicionados e foram entregues todos os planejados, o valor agregado está igual ao custo real. Não houve variação de custo ou de prazo, pois os indicadores CPI e SPI possuem valor igual à 1. Como esperado, o valor agregado, o custo real e o valor planejado estão aumentando conforme as _sprints_. O gráfico que indica as variações se estabilizou em zero desde a _sprint_ 2 e o gráfico que indica o CPI e SPI continuam no mesmo valor da _sprint_ passada, ou seja, está estabilizada em 1. Portanto, tudo o que foi planejado foi entregue dentro do prazo proposto.
