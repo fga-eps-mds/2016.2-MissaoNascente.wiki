@@ -19,6 +19,8 @@
 
 [3. Histórias da _Sprint_](#3-histórias-da-sprint)
 
+[4. Mudanças](#4-mudanças)
+
 -------
 
 ## 1. Papéis
@@ -104,3 +106,7 @@
 **Pontos:** 3
 
 **Responsáveis:** Ronyell Henrique e Igor Gabriel
+
+## 4. Mudanças
+
+<p align = "justify">A definição de deixar SM e PO sem programar surgiu efeitos positivos no time e, por isso, de acordo com todos, os papéis vão permanecer assim. Um fator que ainda está gerando aspectos negativos é a interdependência entre as histórias. Sendo assim, a atitude a ser adotada nessa _sprint_ é a de cobrar agendas de pareamentos das duplas a fim de que se estabeleça um controle sobre o progresso entre as histórias. Com isso, espera-se que esse sentimento de que tudo está sendo feito no final acabe e o _burndown_ se estabeleça como o planejado.
