@@ -111,7 +111,7 @@
 
 ------
 
-**US13** - Eu, como explorador, desejo responder perguntas sobre a trilha para recuperar a minha energia.
+**TS10** - Eu, como explorador, desejo responder perguntas sobre a trilha para recuperar a minha energia.
 
 #### **_Tasks_**   
 
