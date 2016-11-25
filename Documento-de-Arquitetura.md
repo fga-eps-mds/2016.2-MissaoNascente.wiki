@@ -47,7 +47,9 @@ Nesta arquitetura, a _view_ corresponde a interface que o aplicativo terá. Esta
 _DAO_, ou _Data Access Object_, é o padrão que será utilizado para a execução de comandos do banco de dados _SQLite_ e acesso à informações que nele estiverem, como as informações do usuário.
 
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/StructureDiagram2.jpeg)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/PackageDiagram2.png)
+
+[Clique aqui para ampliar a visualização](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/PackageDiagram2.png)
 
 <br>
 ### 3. Restrições e Metas Arquiteturais
@@ -104,13 +106,8 @@ A seguir são apresentadas as descrições dos casos de uso:
 <p align = "justify">Contudo, a _View_ e a _Model_ jamais devem conversar diretamente entre si, de modo que a lógica por trás das funcionalidades mostradas nas interfaces e as transferências de dados e estruturas da _Model_ para a _View_ são realizadas pelo pacote _Controller_.
 <p align = "justify">Para realizar a comunicação entre a aplicação e o banco de dados são utilizadas as classes do pacote _DAO_, que se comunica somente com a _Controller_, buscando e escrevendo dados sobre o usuário ou elemento da aplicação, por exemplo, no banco de dados.
 
-#### 5.1 Diagrama de Pacotes
-As relações entre os pacotes podem ser observadas mais claramente na imagem abaixo.
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/PackageDiagram2.png)
 
-[Clique aqui para ampliar a visualização](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/PackageDiagram2.png)
-
-#### 5.2 Diagrama de Classes
+#### 5.1 Diagrama de Classes
 
 <p align = "justify">No diagrama que segue abaixo, estão representados os pacotes citados acima, de modo que pode-se contemplar as classes de cada um deles. No pacote _View_, estão as classes correspondentes as _Activities_ e aos arquivos _XML_, que são os responsáveis por apresentar ao usuário dados da melhor forma possível e receber informações enviadas por ele, realizando, assim, a interação com o explorador, como: o toque em um botão, o preenchimento de algum campo de texto, o ato de arrastar o dedo na tela para alguma direção, entre outros. No pacote _Model_, estão as classes de abstração dos dados e será onde ocorrerão as validações das entradas e saídas de dados. No Pacote _DAO_, classes permitem que tais dados sejam escritos e resgatados do banco de dados quando necessário, ao passo que o pacote _Controller_ possui as classes que realizam a lógica de manipulação de dados para que as comunicações entre as classes da _View_ sejam eficientes para com as classes dos outros pacotes sem se conectarem diretamente.
 
@@ -135,13 +132,13 @@ As relações entre os pacotes podem ser observadas mais claramente na imagem ab
 
 [Clique aqui para ampliar a visualização](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/view.png)
 
-#### 5.3 Banco de Dados
+#### 5.2 Banco de Dados
 <p align ="justify">Devido as restrições que o aplicativo tem em relação a Internet, o projeto conta com dois bancos de dados. O primeiro é *offline* e guarda os atributos dos livros, elementos, conquistas e questões, assim o usuário consegue realizar as ações do jogo enquanto percorre a trilha, já que a vegetação excessiva no local interfere no sinal de qualquer rede sem fio. O segundo banco é *online* e armazena os dados cadastrais do usuário,informações dos elementos, questões e armazena o progresso do explorador.Por esse motivo, para se cadastrar, fazer *login* pela primeira vez, editar dados e deletar a própria conta é necessário ter conexão com a Internet.
 
-#####5.3.1 DER
+#####5.2.1 DER
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/DER2.jpg)
 
-#####5.3.2 Modelo Lógico
+#####5.2.2 Modelo Lógico
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/ModeloLogico2.png)
 
 <br>
