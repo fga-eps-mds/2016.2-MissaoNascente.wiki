@@ -77,6 +77,8 @@
 
 ### 2.2 Análise do _Scrum Master_
 
+<p align = "justify"> Em relação a _sprint_ passada, algumas métricas indicaram resultados não tão bons, mas que é justificável pela adição de funcionalidades referentes ao modo história do aplicativo. Entre estes resultados, o número de métodos (nom) teve um aumento na _MainScrennActivity_ devido o modo história ocorrer lá, e para isto foi necessário criar métodos para checar se o explorador está neste modo, para a chamada do professor e para o uso de energia.
+
 ## 3. EVM
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/sprint4.png)
@@ -86,4 +88,4 @@
 
 ### 3.1 Análise do _Scrum Master_
 
-Assim como nas últimas _sprints_ , os gráficos de custos estão com os valores ideais, sem ter variações nos índices de desempenho e nas variações de custo e de prazo. Isto ocorre devido o valor agregado ser igual ao planejado, ou seja, a equipe está entregando tudo que foi planejado na _sprint_ desde a _sprint_ 0.
+<p align = "justify">Assim como nas últimas _sprints_ , os gráficos de custos estão com os valores ideais, sem ter variações nos índices de desempenho e nas variações de custo e de prazo. Isto ocorre devido o valor agregado ser igual ao planejado, ou seja, a equipe está entregando tudo que foi planejado na _sprint_ desde a _sprint_ 0.
