@@ -32,8 +32,11 @@
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/pareamento2.png)
 
+A agenda de pareamento foi realizada no planejamento da _sprint_ para organizar os encontros das duplas e estabelecer data para as entregas da histórias. A agenda de pareamento da _sprint_ 2 encontra-se abaixo.
 
-## 3. Histórias da _Sprint_
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time02-Jardim-Botanico-Mobile/imagens/agendapareamento2.png)
+
+## 4. Histórias da _Sprint_
 
 **US06** - Eu, como explorador, desejo visualizar um _ranking_ para me comparar com outros exploradores.
 
@@ -107,6 +110,6 @@
 
 **Responsáveis:** Ronyell Henrique e Igor Gabriel
 
-## 4. Mudanças
+## 5. Mudanças
 
-<p align = "justify">A definição de deixar SM e PO sem programar surgiu efeitos positivos no time e, por isso, de acordo com todos, os papéis vão permanecer assim. Um fator que ainda está gerando aspectos negativos é a interdependência entre as histórias. Sendo assim, a atitude a ser adotada nessa _sprint_ é a de cobrar agendas de pareamentos das duplas a fim de que se estabeleça um controle sobre o progresso entre as histórias. Com isso, espera-se que esse sentimento de que tudo está sendo feito no final acabe e o _burndown_ se estabeleça como o planejado.
+<p align = "justify">A definição de deixar SM e PO sem programar surgiu efeitos positivos no time e, por isso, de acordo com todos, os papéis vão permanecer assim. Um fator que ainda está gerando aspectos negativos é a interdependência entre as histórias. Sendo assim, a atitude a ser adotada nessa _sprint_ é a de cobrar agendas de pareamentos das duplas a fim de que as duplas se programem melhor e se estabeleça um controle sobre o progresso das histórias. Com isso, espera-se que esse sentimento de que tudo está sendo feito no final acabe e o _burndown_ se estabeleça como o planejado.
