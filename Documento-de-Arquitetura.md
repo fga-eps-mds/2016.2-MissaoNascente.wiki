@@ -17,6 +17,7 @@
 | 20/09/2016| 13.0 | Diagrama de Classes | Roger Lenke |
 | 23/11/2016 | 14.0 | Diagrama de Classes do pacote Model | Renata Soares |
 | 24/11/2016 | 15.0 | Diagrama de Classes do pacote Controller | Renata Soares |
+| 24/11/2016 | 16.0 | Diagrama de Classes dos pacotes Dao e View | Mateus Manuel |
 
 -----
 
@@ -94,7 +95,7 @@ A seguir são apresentadas as descrições dos casos de uso:
 <br>
 ### 5. Visão Lógica
 
-<p align = "justify">O aplicativo é feito sob a luz da lógica _MVC_ com leves adaptações funcionais, logo terá uma distribuição padrão em 4 pacotes: _DAO (Data Access Object), Model, Controller_ e _View_. Na _Model_ são definidas as estruturas de dados das entidades do sistema em forma de classes, como: explorador (usuário), questões a serem respondidas, elementos da trilha e conquistas, de modo que ocorre uma abstração do mundo real para que os dados armazenados possam condizer da melhor forma possível com o que esperado de situações reais. 
+<p align = "justify">O aplicativo é feito sob a luz da lógica _MVC_ com leves adaptações funcionais, logo terá uma distribuição padrão em 4 pacotes: _DAO (Data Access Object), Model, Controller_ e _View_. Na _Model_ são definidas as estruturas de dados das entidades do sistema em forma de classes, como: explorador (usuário), questões a serem respondidas, elementos da trilha e conquistas, de modo que ocorre uma abstração do mundo real para que os dados armazenados possam condizer da melhor forma possível com o que esperado de situações reais.
 <p align = "justify">Para que o usuário possa interagir com as funcionalidades da aplicação, como: registrar um elemento da trilha, acessar informações sobre os elementos adquiridos e visualizar notificações e conquistas, o pacote _View_ se apresenta para essa função, de modo que armazenará as classes que tornam a interação do usuário com o _software_ possível.
 <p align = "justify">Contudo, a _View_ e a _Model_ jamais devem conversar diretamente entre si, de modo que a lógica por trás das funcionalidades mostradas nas interfaces e as transferências de dados e estruturas da _Model_ para a _View_ são realizadas pelo pacote _Controller_.
 <p align = "justify">Para realizar a comunicação entre a aplicação e o banco de dados são utilizadas as classes do pacote _DAO_, que se comunica somente com a _Controller_, buscando e escrevendo dados sobre o usuário ou elemento da aplicação, por exemplo, no banco de dados.
@@ -107,11 +108,26 @@ As relações entre os pacotes podem ser observadas mais claramente na imagem ab
 
 <p align = "justify">No diagrama que segue abaixo, estão representados os pacotes citados acima, de modo que pode-se contemplar as classes de cada um deles. No pacote _View_, estão as classes correspondentes as _Activities_ e aos arquivos _XML_, que são os responsáveis por apresentar ao usuário dados da melhor forma possível e receber informações enviadas por ele, realizando, assim, a interação com o explorador, como: o toque em um botão, o preenchimento de algum campo de texto, o ato de arrastar o dedo na tela para alguma direção, entre outros. No pacote _Model_, estão as classes de abstração dos dados e será onde ocorrerão as validações das entradas e saídas de dados. No Pacote _DAO_, classes permitem que tais dados sejam escritos e resgatados do banco de dados quando necessário, ao passo que o pacote _Controller_ possui as classes que realizam a lógica de manipulação de dados para que as comunicações entre as classes da _View_ sejam eficientes para com as classes dos outros pacotes sem se conectarem diretamente.
 
+
+##### _DAO_
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/dao.png)
+
+[Clique aqui para ampliar a visualização](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/dao.png)
+
 ##### _Model_
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/model.png)
 
+[Clique aqui para ampliar a visualização](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/model.png)
+
 ##### _Controller_
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/controller.png)
+
+[Clique aqui para ampliar a visualização](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/controller.png)
+
+##### _View_
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/view.png)
+
+[Clique aqui para ampliar a visualização](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/view.png)
 
 #### 5.3 Banco de Dados
 <p align ="justify">Devido as restrições que o aplicativo tem em relação a Internet, o projeto conta com dois bancos de dados. O primeiro é *offline* e guarda os atributos dos livros, elementos, conquistas e questões, assim o usuário consegue realizar as ações do jogo enquanto percorre a trilha, já que a vegetação excessiva no local interfere no sinal de qualquer rede sem fio. O segundo banco é *online* e armazena os dados cadastrais do usuário, por esse motivo, para se cadastrar, fazer *login* pela primeira vez, editar dados e deletar a própria conta é necessário ter conexão com a Internet.
