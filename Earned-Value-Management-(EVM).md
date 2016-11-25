@@ -1,1 +1,21 @@
-# Earned Value Management
+## Acompanhamento da EVM
+
+<p align = "justify"> Em cada resultado das _sprints_ encontra-se uma análise da EVM até aquele momento atual. Mas neste neste [link](https://docs.google.com/spreadsheets/d/1BK16tFfr8dD-vBjt0wyFI5R8TL8DKnbsg6N4zYdaS7c/edit#gid=2117637619) encontra-se a EVM completa. Para melhor entendimento, abaixo está explicado como foi executada a EVM.
+
+### _Sprints_
+
+<p align = "justify"> Conforme definido no [Termo de Abertura](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki/Termo-de-Abertura-do-Projeto), o custo de um integrante da equipe de desenvolvimento na metodologia ágil equivale a R$ 153,00 por semana. A partir deste valor, foi definido que o custo de uma _sprint_ com duração de uma semana seria R$ 1.530,00, já que a equipe é composta por 10 integrantes. Já as _sprints_ de duas semanas teriam seu valor dobrado, ou seja, R$ 3.060,00. Como foi previsto o desenvolvimento durante 8 semanas, o valor planejado para a release (BAC) foi de R$ 12.240,00.
+
+### Valor Planejado e Custo Real
+
+<p align = "justify"> A EVM foi toda baseada no valor da _sprint_, ou seja, independentemente de quantos pontos fossem planejados para aquela _sprint_ específica, o custo dela não mudaria. Ou seja, o custo real não seria abaixo e nem acima do que foi planejado, ele seria igual, mesmo que a equipe não entregasse ou entregasse além do que foi planejado.
+
+### Valor Agregado
+
+<p align = "justify"> Diferente do valor planejado e do custo real, o valor agregado se difere em cada _sprint_ dependendo do desempenho da equipe na mesma. O valor agregado é um indicador da produtividade da equipe refletida no custo, onde é possível perceber se a equipe está fazendo as entregas conforme o planejado. 
+
+## Variação do Custo (CV) e Variação do Prazo (SV)
+
+## Índice de Desempenho de Custo (CPI) e Índice de Desempenho de Prazo (SPI)
+
+## Custo Total
