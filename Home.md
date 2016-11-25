@@ -2,7 +2,7 @@
 
 Missão Nascente é um projeto de um aplicativo _mobile_, feito pelos estudantes de Engenharia de _Software_ da Universidade de Brasília, para tornar a visita à Trilha da Nascente do Córrego Cabeça de Veado, localizada no Jardim Botânico de Brasília, mais divertida e completa.
 
-![QrCode](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/qrcode.png)
+<p align = "center">![QrCode](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/qrcode.png)
 
 _Link para Download:_ https://play.google.com/store/apps/details?id=gov.jbb.jbbmobile
 
