@@ -9,7 +9,6 @@
 <p align = "justify">A partir de então, foram definidas as histórias. Abaixo se encontra o _Product Backlog_ com todas as histórias de usuário e histórias técnicas com seus respectivos pontos estabelecidos através do _planning poker_.
 
 ![product backlog](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/backlog.png)
-[Clique aqui para ampliar a visualização](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/backlog.png)
 
 ### _Roadmap_
 
