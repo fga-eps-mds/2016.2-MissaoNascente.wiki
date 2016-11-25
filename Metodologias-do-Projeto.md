@@ -31,7 +31,7 @@
 
 ### Reunião Semanal
 
-<p align = "justify"> Ao final de cada _sprint_ a equipe se reunia para fazer a Revisão de _Sprint_, Retrospectiva e o Planejamento da próxima _sprint_. Na Retrospectiva, a equipe conversava acerca dos pontos positivos, negativos e propostas de melhoria que deveriam ocorrer para melhor andamento do projeto. No planejamento, eram escritas as _taks_ de cada história pela equipe, os critérios de aceitação pelo PO e logo em seguida eram divididas entre o time de _development_.
+<p align = "justify"> Ao final de cada _sprint_ a equipe se reunia para fazer a Revisão de _Sprint_, Retrospectiva e o Planejamento da próxima _sprint_. Na Retrospectiva, a equipe conversava acerca dos pontos positivos, negativos e propostas de melhoria que deveriam ocorrer para melhor andamento do projeto. No planejamento, eram escritas as _tasks_ de cada história pela equipe, os critérios de aceitação pelo PO e logo em seguida eram divididas entre o time de _development_.
 
 ### Artefatos
 
@@ -39,7 +39,7 @@
 
 ### Duração das _Sprints_
 
-<p align = "justify">Conforme solicitado na disciplina, durante as primeiras quatro semanas de desenvolvimento foram executadas quatro _sprints_ com duração de uma semana cada. Mas vendo que a equipe estava tendo dificuldades com a dependência e complexidade das histórias em uma mesma semana de desenvolvimento, a partir da _sprint_ 4 a duração foi mudada para duas semanas.
+<p align = "justify">Conforme solicitado na disciplina, durante as primeiras quatro semanas de desenvolvimento foram executadas quatro _sprints_ com duração de uma semana cada. Mas, vendo que a equipe estava tendo dificuldades com a dependência e complexidade das histórias em uma mesma semana de desenvolvimento, a partir da _sprint_ 4 a duração foi mudada para duas semanas.
 
 ## _Extreme programing_ (XP)
 
