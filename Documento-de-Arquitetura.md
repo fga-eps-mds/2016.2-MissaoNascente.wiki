@@ -18,6 +18,7 @@
 | 23/11/2016 | 14.0 | Diagrama de Classes do pacote Model | Renata Soares |
 | 24/11/2016 | 15.0 | Diagrama de Classes do pacote Controller | Renata Soares |
 | 24/11/2016 | 16.0 | Diagrama de Classes dos pacotes Dao e View | Mateus Manuel |
+| 25/11/2016 | 17.0 | Diagrama de Pacotes | Igor Gabriel, João Paulo |
 
 -----
 
@@ -102,7 +103,7 @@ A seguir são apresentadas as descrições dos casos de uso:
 
 #### 5.1 Diagrama de Pacotes
 As relações entre os pacotes podem ser observadas mais claramente na imagem abaixo.
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/packageDiagram.jpg)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/PackageDiagram2.png)
 
 #### 5.2 Diagrama de Classes
 
