@@ -19,6 +19,7 @@
 | 24/11/2016 | 15.0 | Diagrama de Classes do pacote Controller | Renata Soares |
 | 24/11/2016 | 16.0 | Diagrama de Classes dos pacotes Dao e View | Mateus Manuel |
 | 25/11/2016 | 17.0 | Diagrama de Pacotes | Igor Gabriel, João Paulo |
+| 25/11/2016 | 18.0 | Representação Arquitetura,DER,Modelo Lógico | João Paulo |
 
 -----
 
@@ -45,7 +46,9 @@
 Nesta arquitetura, a _view_ corresponde a interface que o aplicativo terá. Esta é responsável por mostrar as informações presentes na _model_, e também por receber entradas. A _model_ é a camada que armazena os dados de recursos do aplicativo, além de conter suas validações. As entradas recebidas são manipuladas pela _controller_, que faz a comunicação entre os dois níveis anteriores.<br>
 _DAO_, ou _Data Access Object_, é o padrão que será utilizado para a execução de comandos do banco de dados _SQLite_ e acesso à informações que nele estiverem, como as informações do usuário.
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/Structure Diagram.jpg)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/StructureDiagram2.jpeg)
+
 <br>
 ### 3. Restrições e Metas Arquiteturais
 <p align = "justify">O Missão Nascente tem como o objetivo promover a interação dos visitantes do Jardim Botânico de Brasília com o bioma cerrado, especialmente na Trilha da Nascente do Córrego Cabeça de Veado.
@@ -136,10 +139,10 @@ As relações entre os pacotes podem ser observadas mais claramente na imagem ab
 <p align ="justify">Devido as restrições que o aplicativo tem em relação a Internet, o projeto conta com dois bancos de dados. O primeiro é *offline* e guarda os atributos dos livros, elementos, conquistas e questões, assim o usuário consegue realizar as ações do jogo enquanto percorre a trilha, já que a vegetação excessiva no local interfere no sinal de qualquer rede sem fio. O segundo banco é *online* e armazena os dados cadastrais do usuário,informações dos elementos, questões e armazena o progresso do explorador.Por esse motivo, para se cadastrar, fazer *login* pela primeira vez, editar dados e deletar a própria conta é necessário ter conexão com a Internet.
 
 #####5.3.1 DER
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/DER.jpg)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/DER2.jpg)
 
 #####5.3.2 Modelo Lógico
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/ModeloLogico.jpg)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/ModeloLogico2.png)
 
 <br>
 ### 6. Tamanho e Desempenho
