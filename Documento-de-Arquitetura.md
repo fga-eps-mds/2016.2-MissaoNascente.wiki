@@ -133,7 +133,7 @@ As relações entre os pacotes podem ser observadas mais claramente na imagem ab
 [Clique aqui para ampliar a visualização](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/imagens/view.png)
 
 #### 5.3 Banco de Dados
-<p align ="justify">Devido as restrições que o aplicativo tem em relação a Internet, o projeto conta com dois bancos de dados. O primeiro é *offline* e guarda os atributos dos livros, elementos, conquistas e questões, assim o usuário consegue realizar as ações do jogo enquanto percorre a trilha, já que a vegetação excessiva no local interfere no sinal de qualquer rede sem fio. O segundo banco é *online* e armazena os dados cadastrais do usuário, por esse motivo, para se cadastrar, fazer *login* pela primeira vez, editar dados e deletar a própria conta é necessário ter conexão com a Internet.
+<p align ="justify">Devido as restrições que o aplicativo tem em relação a Internet, o projeto conta com dois bancos de dados. O primeiro é *offline* e guarda os atributos dos livros, elementos, conquistas e questões, assim o usuário consegue realizar as ações do jogo enquanto percorre a trilha, já que a vegetação excessiva no local interfere no sinal de qualquer rede sem fio. O segundo banco é *online* e armazena os dados cadastrais do usuário,informações dos elementos, questões e armazena o progresso do explorador.Por esse motivo, para se cadastrar, fazer *login* pela primeira vez, editar dados e deletar a própria conta é necessário ter conexão com a Internet.
 
 #####5.3.1 DER
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/DER.jpg)
