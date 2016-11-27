@@ -8,7 +8,7 @@ _Link para Download:_ https://play.google.com/store/apps/details?id=gov.jbb.jbbm
 
 _Trailer (1min):_ https://www.youtube.com/watch?v=EikvaI31E8c
 
-_Trailer (30s):_ https://www.youtube.com/watch?v=xraqum2y0sw
+_Vídeo-resumo (30s):_ https://www.youtube.com/watch?v=xraqum2y0sw
 
 # Equipe
 
