@@ -2,7 +2,7 @@
 
 |    Data    |  Versão  |          Descrição          |     Autor     |
 |:----------:|:--------:|:---------------------------:|:-------------:|
-| 01/09/2016 |   1.0    |      Início do documento    |  Vitor Falcão |
+| 27/03/2017 |   1.0    |      Início do documento    |  Vitor Falcão |
 
 ----
 [1. Introdução](#1-introdução)  
