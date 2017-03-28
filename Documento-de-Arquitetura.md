@@ -40,6 +40,7 @@
 <p align = "justify">O documento explora a arquitetura do aplicativo Missão Nascente, para sistemas _Android_, explicitando suas características, metas e restrições arquiteturais.
 
 <br>
+
 ### 2. Representação da Arquitetura
 
 <p align = "justify">A arquitetura utilizada no Missão Nascente será o _MVC_ com algumas modificações. Além das camadas clássicas existentes neste (_model, view, controller_), será utilizada uma estrutura extra, denominada _DAO_.<br>
@@ -52,6 +53,7 @@ _DAO_, ou _Data Access Object_, é o padrão que será utilizado para a execuç�
 [Clique aqui para ampliar a visualização](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-MissaoNascente/imagens/PackageDiagram2.png)
 
 <br>
+
 ### 3. Restrições e Metas Arquiteturais
 <p align = "justify">O Missão Nascente tem como o objetivo promover a interação dos visitantes do Jardim Botânico de Brasília com o bioma cerrado, especialmente na Trilha da Nascente do Córrego Cabeça de Veado.
 * <p align = "justify">Arquitetura de _software_ no modelo _MVC_, _(Model-View-Controller)_, sendo este um padrão que facilita a atualização de aspectos da interface, com a utilização da camada externa _DAO_ para organizar as operações de banco de dados;
@@ -65,40 +67,53 @@ _DAO_, ou _Data Access Object_, é o padrão que será utilizado para a execuç�
 * <p align = "justify">Otimizar o uso da bateria para funcionamento contínuo de aproximadamente duas horas, para que a aplicação trabalhe de forma plena durante toda a Trilha da Nascente do Córrego Cabeça de Veado
 
 <br>
+
 ### 4. Visão de Casos de Uso
-####4.1 Atores
+#### 4.1 Atores
 <p align ="justify">Explorador: Referente aos visitantes do JBB que exploram a área e realizam a Trilha da Nascente do Córrego Cabeça de Veado. Este ator tem o poder de realizar a maior parte dos casos de uso do aplicativo, podendo registrar os elementos da trilha, fotografar momentos interessantes, realizar o Modo Aventura entre outras funções.
-####4.2 Diagrama de casos de uso
+#### 4.2 Diagrama de casos de uso
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/UseCase.jpg)
 
-####4.3 Descrição dos Casos de uso
+#### 4.3 Descrição dos Casos de uso
 A seguir são apresentadas as descrições dos casos de uso:
 * **UC01 - Manter Usuário**
 <p align = "justify">Este caso de uso permite ao usuário cadastrar-se, editar seus dados, consultá-los e remover seu cadastro.
+
 * **UC02 - Realizar _Login_**
 <p align = "justify">Este caso de uso permite ao usuário realizar o _login_ no sistema.
+
 * **UC03 - Acessar Almanaque**
 <p align = "justify">Este caso de uso permite ao usuário acessar seu almanaque, que irá conter todos os seus elementos registrados até o momento.
+
 * **UC04 - Acessar Elemento**
 <p align = "justify">Este caso de uso permite ao usuário acessar um elemento registrado específico, podendo assim ler suas informações.
+
 * **UC05 - Registrar Elemento**
 <p align = "justify">Este caso de uso permite ao usuário registrar um elemento da Trilha da Nascente do Córrego Cabeça de Veado.
+
 * **UC06 - Realizar Aventura**
 <p align = "justify">Este caso de uso permite ao usuário iniciar o percurso da Trilha da Nascente do Córrego Cabeça de Veado, guiado por professores virtuais.
+
 * **UC07 - Acessar _Ranking_**
 <p align = "justify">Este caso de uso permite ao usuário visualizar o _ranking_ de pontuação, baseado  na quantidade de elementos registrados.
+
 * **UC08 - Acessar Conquistas**
 <p align = "justify">Este caso de uso permite ao usuário visualizar as conquistas adquiridas.
+
 * **UC09 - Realizar Tutorial**
 <p align = "justify">Este caso de uso permite ao usuário visualizar o tutorial de utilização do aplicativo.
+
 * **UC10 - Responder Questões**
 <p align = "justify">Este caso de uso permite ao usuário responder questões para ganhar energia.
+
 * **UC11 - Fotografar Elemento**
 <p align = "justify">Este caso de uso permite ao usuário fotografar elementos após o registro.
+
 * **UC12  - Visualizar Notificação**
 <p align = "justify">Este caso de uso permite ao usuário visualizar notificações emitidas quando algum evento relevante acontece.
 
 <br>
+
 ### 5. Visão Lógica
 
 <p align = "justify">O aplicativo é feito sob a luz da lógica _MVC_ com leves adaptações funcionais, logo terá uma distribuição padrão em 4 pacotes: _DAO (Data Access Object), Model, Controller_ e _View_. Na _Model_ são definidas as estruturas de dados das entidades do sistema em forma de classes, como: explorador (usuário), questões a serem respondidas, elementos da trilha e conquistas, de modo que ocorre uma abstração do mundo real para que os dados armazenados possam condizer da melhor forma possível com o que esperado de situações reais.
@@ -135,17 +150,19 @@ A seguir são apresentadas as descrições dos casos de uso:
 #### 5.2 Banco de Dados
 <p align ="justify">Devido as restrições que o aplicativo tem em relação a Internet, o projeto conta com dois bancos de dados. O primeiro é *offline* e guarda os atributos dos livros, elementos, conquistas e questões, assim o usuário consegue realizar as ações do jogo enquanto percorre a trilha, já que a vegetação excessiva no local interfere no sinal de qualquer rede sem fio. O segundo banco é *online* e armazena os dados cadastrais do usuário,informações dos elementos, questões e armazena o progresso do explorador.Por esse motivo, para se cadastrar, fazer *login* pela primeira vez, editar dados e deletar a própria conta é necessário ter conexão com a Internet.
 
-#####5.2.1 DER
+##### 5.2.1 DER
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/DER2.jpg)
 
-#####5.2.2 Modelo Lógico
+##### 5.2.2 Modelo Lógico
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/ModeloLogico2.png)
 
 <br>
+
 ### 6. Tamanho e Desempenho
 <p align ="justify">O tamanho da aplicação está condicionado a ser muito grande, por conta da quantidade de imagens que serão gravadas no decorrer do modo explorador e da aventura. Outro fator a ser considerado é o uso da bateria, já que a trilha a ser explorada possui cerca de 2 horas de duração e o Missão Nascente deve estar funcionando durante todo o tempo. É importante ressaltar o fato de que o desempenho real do aplicativo está diretamente ligado as condições dos _QR Codes_ instalados nas posições estratégicas da trilha, assim como as condições do ambiente no momento do registro.
 
 <br>
+
 ### 7. Qualidade  
 <p align ="justify"> A arquitetura utilizada no Missão Nascente permite uma maior consistência do sistema. O *MVC* possibilita a melhor visualização de onde cada aspecto do produto esta localizado, além de facilitar a rastreabilidade dos casos de uso.  
 O uso de padrões da linguagem Java permite uma melhor leitura e interpretação do código-fonte. A utilização de um banco de dados interno possibilita ainda, que o aplicativo não necessite de uma conexão com rede ativa para ser utilizado continuamente, sendo esta necessária apenas no primeiro acesso.
