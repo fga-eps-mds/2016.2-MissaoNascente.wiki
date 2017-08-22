@@ -13,7 +13,7 @@
 | 08/09/2016 | 9.0 | DER, Modelo Lógico | Ronyell Henrique, João Paulo, Igor Gabriel |
 | 08/09/2016 | 10.0 | Banco de dados | Hugo Alves |
 | 08/09/2016 | 11.0 | Visão Lógica | Allan Jefrey |
-| 15/09/2016 | 12.0 | DER,Modelo Lógico | Ronyell Henrique |
+| 15/09/2016 | 12.0 | DER, Modelo Lógico | Ronyell Henrique |
 | 20/09/2016| 13.0 | Diagrama de Classes | Roger Lenke |
 | 23/11/2016 | 14.0 | Diagrama de Classes do pacote Model | Renata Soares |
 | 24/11/2016 | 15.0 | Diagrama de Classes do pacote Controller | Renata Soares |
