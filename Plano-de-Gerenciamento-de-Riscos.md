@@ -59,7 +59,7 @@ Apesar de não fazer parte essencial deste documento, o processo de gerenciament
 * **Analisar qualitativamente:** Nesta etapa são aplicadas métricas de impacto e probabilidade aos riscos a fim de obter uma compreensão maior sobre eles.
 * **Analisar quantitativamente:** Consiste em analisar de forma numérica os riscos para investigar melhor as métricas definidas no processo anterior.
 * **Planejar respostas:** Com base na análise feita, é estipulado um conjunto de ações a serem tomadas de acordo com cada risco.
-Monitorar: Consiste em controlar os riscos durante o projeto, avaliando as suas causas. Uma prática que pode ser adotada nesta atividade é atribuir pessoas responsáveis por realizar o monitoramento.
+* **Monitorar:** Consiste em controlar os riscos durante o projeto, avaliando as suas causas. Uma prática que pode ser adotada nesta atividade é atribuir pessoas responsáveis por realizar o monitoramento.
 
 ### 3. Metodologia
 
@@ -122,6 +122,7 @@ Abaixo é apresentado o resultado da intersecção entre os pesos atribuídos pa
 .tg .tg-yw4l{vertical-align:top}
 .tg .tg-5ex6{color:#009901;vertical-align:top}
 </style>
+
 <table class="tg">
   <tr>
     <th class="tg-031e">P\I<br></th>
