@@ -25,7 +25,7 @@ _Vídeo-resumo (30s):_ https://www.youtube.com/watch?v=xraqum2y0sw
 
 |               Membro              |           Email           |       GitHub      |
 |:---------------------------------:|:-------------------------:|:-----------------:|
-|     Allan Jefrey Pereira Nobre    |   allanjefrey9@gmail.com  |[@AllanNobre](https://github.com/AllanNobre)|
+|     Allan Jefrey Pereira Nobre    |   allanjefrey9@hotmail.com  |[@AllanNobre](https://github.com/AllanNobre)|
 |   Hugo Alves dos Santos Barbosa   |    hugo.asb96@gmail.com   |[@hugo-asb](https://github.com/hugo-asb)|
 | Igor Gabriel Marciano Evangelista |  igorgabriel515@gmail.com |[@igor-gme](https://github.com/igor-gme)|
 |      João Paulo Nunes Soares      |  joaopaulo331.2@gmail.com |[@joaopaulonsoares](https://github.com/joaopaulonsoares)|
