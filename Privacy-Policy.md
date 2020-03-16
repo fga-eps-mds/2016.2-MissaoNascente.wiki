@@ -15,7 +15,6 @@ Os Dados Pessoais são coletados para os seguintes propósitos e usando os segui
 | Estatísticas | Google Analytics for Firebase | Dados Pessoais: duração da sessão; geografia; número de sessões; número de Usuários; primeiras inicializações; sistemas operacionais |
 | Permissões de dispositivos para acesso a Dados Pessoais | Permissões de dispositivos para acesso a Dados Pessoais | Dados Pessoais: Permissão de armazenamento; Permissão de contas de mídia social; Permissão de câmera |
 | Registro e autenticação | Firebase Authentication | Dados Pessoais: contas de mídia social; e-mail; nome; nome de Usuário; senha; sobrenome |
-| Armazenamento de Dados | Firebase Cloud Firestore | Dados Pessoais: nome de Usuário; dados de uso fictícios gerados pela aplicação referentes ao usuário |
 | Serviços de plataforma e hospedagem | Google Play Store | Dados Pessoais: Dados de uso |
 
 ---
@@ -96,3 +95,51 @@ Se o Usuário conceder quaisquer das permissões relacionadas abaixo, estes Dado
 * Permissão de contas de mídia social - Usada para acessar os perfis de contas de mídias sociais do Usuário, tais como o Facebook e o Twitter.
 
 * Permissão de câmera - Usada para acessar a câmera ou capturar imagens e vídeo do dispositivo.
+
+### Informações detalhadas sobre o processamento de Dados Pessoais
+
+Os Dados Pessoais são recolhidos para os seguintes fins e utilizando os seguintes serviços:
+
+#### _Estatísticas_
+
+Os serviços contidos nesta seção habilitam o Proprietário a monitorar e analisar o tráfego da web e podem ser usados para rastrear o comportamento do Usuário.
+
+**Google Analytics for Firebase (Google LLC)**
+
+* O Google Analytics para Firebase ou Firebase Analytics é um serviço de analítica fornecido pela Google LLC.
+Para poder compreender a utilização de Dados pelo Google, consulte a política de parceiros do Google. O Firebase Analytics poderá compartilhar Dados com outras ferramentas fornecidas pelo Firebase, tais como o Crash Reporting, Authentication, Remote Config ou Notifications. O Usuário poderá verificar a política de privacidade para encontrar uma explicação detalhada sobre as outras ferramentas utilizadas pelo Proprietário. Este Aplicativo utiliza identificadores para dispositivos móveis e tecnologias semelhantes aos cookies para fazer funcionar o serviço Firebase Analytics. Os Usuários podem escolher não participar de determinados recursos do Firebase através das configurações aplicáveis de dispositivos, tais como as configurações de publicidade dos dispositivos para telefones celulares ou seguindo as instruções em outras seções relacionadas com o Firebase desta política de privacidade, se estiverem disponíveis.
+Dados Pessoais processados: duração da sessão; geografia; número de sessões; número de Usuários; primeiras inicializações; sistemas operacionais.
+* Lugar de processamento: EUA – Política de Privacidade. Participante do Privacy Shield.
+
+#### _Registro e autenticação_
+
+Ao se registrar ou autenticar, os Usuários permitem a este serviço (este Aplicativo) identificá-los e dar-lhes o acesso a serviços dedicados.
+Dependendo do que estiver descrito abaixo, os serviços de registro e autenticação podem ser fornecidos por terceiros. Neste caso, este Aplicativo poderá acessar alguns Dados armazenados por estes serviços de terceiros para fins de registro ou identificação.
+Alguns dos serviços listados abaixo também podem coletar Dados Pessoais para fins de direcionamento e perfil; para saber mais, consulte a descrição de cada serviço.
+
+**Firebase Authentication (Google LLC)**
+
+* O Firebase Authentication é um serviço de registro e autenticação fornecido pela Google LLC. Para simplificar o processo de registro e autenticação, o Firebase Authentication pode fazer uso de outros fornecedores de identidade e salvar as informações em sua plataforma.
+Dados Pessoais processados: contas de mídia social; e-mail; nome; nome de Usuário; senha; sobrenome.
+* Lugar de processamento: EUA – Política de Privacidade. Participante do Privacy Shield.
+
+#### _Permissões de dispositivos para acesso a Dados Pessoais_
+
+Este Aplicativo solicita determinadas permissões dos Usuário que lhe permitem acessar os Dados do dispositivo do Usuário conforme descritos abaixo.
+
+**Permissões de dispositivos para acesso a Dados Pessoais (este Aplicativo)**
+
+* Este Aplicativo solicita determinadas permissões dos Usuário que lhe permitem acessar os Dados do dispositivo do Usuário conforme descritos en este documento.
+* Dados Pessoais processados: Permissão de armazenamento; Permissão de contas de mídia social; Permissão de câmera.
+
+#### _Serviços de plataforma e hospedagem_
+
+Estes serviços têm como objetivo hospedar e rodar componentes-chave para este Aplicativo, permitindo, assim, a oferta deste aplicativo dentro de uma plataforma unificada. Tais plataformas oferecem uma vasta gama de ferramentas ao Proprietário – como análises, registro de usuários, comentários, gerenciamento de banco de dados, e-commerce, processamento de pagamentos – o que resulta na coleta e manuseio de Dados Pessoais.
+Alguns destes serviços funcionam através de servidores distribuídos geograficamente, o que torna difícil saber onde exatamente os Dados Pessoais estão armazenados.
+
+**Google Play Store (Google LLC)**
+
+* Este Aplicativo é distribuído na Google Play Store, uma plataforma para a distribuição de aplicativos móveis, disponibilizada pela Google LLC. Por ser distribuído através desta loja de aplicativos, a Google coletará dados de utilização e diagnóstico e compartilhará informações agregadas com o Proprietário. Muitas destas informações são processadas mediante aceitação. Os Usuários poderão optar por não aceitar este recurso analítico diretamente através das configurações de seus dispositivos. Mais informações sobre como gerenciar as configurações de análise se encontram nesta página.
+* Dados Pessoais processados: Dados de uso.
+* Lugar de processamento: EUA – Política de Privacidade. Participante do Privacy Shield.
+
