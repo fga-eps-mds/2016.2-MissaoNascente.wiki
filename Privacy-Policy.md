@@ -197,3 +197,49 @@ Para determinar se qualquer um dos serviços de terceiros que utiliza honram sol
 O Proprietário se reserva o direito de fazer alterações nesta política de privacidade a qualquer momento, através de notificação a seus Usuários nesta página e possivelmente dentro deste Serviço (este Aplicativo) e/ou – na medida em que for técnica e juridicamente viável – enviando um aviso para os Usuários através de quaisquer informações de contato disponíveis para o Proprietário. É altamente recomendável checar esta página regularmente, consultando a data da última modificação informada na parte inferior.
 
 Caso as mudanças afetem as atividades de processamento realizadas com base na anuência do Usuário, o Proprietáriocoletará nova anuência do Usuário, onde for exigida.
+
+### Definições e referências jurídicas
+
+**Dados Pessoais (ou Dados)**
+
+Quaisquer informações que diretamente, indiretamente ou em relação com outras informações – incluindo um número de identificação pessoal – permitam a identificação ou identificabilidade de uma pessoa física.
+
+**Dados de Uso**
+
+As informações coletadas automaticamente através deste este Aplicativo (ou serviços de terceiros contratados neste Serviço (este Aplicativo)), que podem incluir: os endereços IP ou nomes de domínio dos computadores utilizados pelos Usuários que utilizam este Aplicativo, os endereços URI (Identificador Uniforme de Recurso), a data e hora do pedido, o método utilizado para submeter o pedido ao servidor, o tamanho do arquivo recebido em resposta, o código numérico que indica o status do servidor de resposta (resultado positivo, erro , etc.), o país de origem, as características do navegador e do sistema operacional utilizado pelo Usuário, os vários detalhes de tempo por visita (por exemplo, o tempo gasto em cada página dentro do aplicativo) e os detalhes sobre o caminho seguido dentro da aplicação, com especial referência à sequência de páginas visitadas e outros parâmetros sobre o sistema operacional do dispositivo e/ou ambiente de TI do Usuário.
+
+**Usuário**
+
+A pessoa que usa este Aplicativo que, a menos que especificado diferentemente, coincida com o Titular dos Dados.
+
+**Titular dos Dados**
+
+A pessoa física a quem os Dados Pessoais se referem.
+
+**Processador de Dados (ou supervisor de Dados)**
+
+A pessoa física ou jurídica, administração pública, agência ou outro órgão que processe os Dados Pessoais em nome do Controlador conforme descrito nesta política de privacidade.
+
+**Controlador de Dados (ou Proprietário)**
+
+A pessoa física ou jurídica, administração pública, agência ou outro órgão que, isoladamente ou em conjunto com outros determinar as finalidades e os meios de processamento dos Dados Pessoais, incluindo medidas de segurança relativas ao funcionamento e ao uso deste Serviço (este Aplicativo). O Controlador de Dados, a menos que seja especificado de outra forma, é o Proprietário deste Serviço (este Aplicativo).
+
+**Este Aplicativo**
+
+O meio pelo qual os Dados Pessoais do Usuário são coletados e processados.
+
+**Serviço**
+
+O serviço fornecido por este Aplicativo conforme descrito nos termos relativos (se disponíveis) e neste site/aplicativo.
+
+**União Europeia (ou UE)**
+
+A menos que especificado diferentemente, todas as referências feitas neste documento à União Europeia incluem todos os atuais estados membros da União Europeia e do Espaço Econômico Europeu.
+
+---
+
+**Informação jurídica**
+
+Esta declaração de privacidade foi preparada com base em determinações demúltiplas legislações, inclusive os Arts. 13/14 do Regulamento (EU) 2016/679 (GDPR - Regulamento Geral de Proteção de Dados).
+
+Esta política de privacidade se refere somente a este Aplicativo, se não afirmado diferentemente neste documento.
