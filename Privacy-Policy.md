@@ -1,1 +1,98 @@
-Here
+# Política de Privacidade do **Missão Nascente**
+
+Este Aplicativo recolhe alguns Dados Pessoais dos Usuários.
+
+Este documento pode ser impresso para fins de consulta, através do comando imprimir nas configurações de seu navegador.
+
+---
+
+## Resumo da Política de privacidade
+
+Os Dados Pessoais são coletados para os seguintes propósitos e usando os seguintes serviços:
+
+| Propósito | Serviço | Dados |
+|:---------:|:------:|:-------------:|
+| Estatísticas | Google Analytics for Firebase | Dados Pessoais: duração da sessão; geografia; número de sessões; número de Usuários; primeiras inicializações; sistemas operacionais |
+| Permissões de dispositivos para acesso a Dados Pessoais | Permissões de dispositivos para acesso a Dados Pessoais | Dados Pessoais: Permissão de armazenamento; Permissão de contas de mídia social; Permissão de câmera |
+| Registro e autenticação | Firebase Authentication | Dados Pessoais: contas de mídia social; e-mail; nome; nome de Usuário; senha; sobrenome |
+| Armazenamento de Dados | Firebase Cloud Firestore | Dados Pessoais: nome de Usuário; dados de uso fictícios gerados pela aplicação referentes ao usuário |
+| Serviços de plataforma e hospedagem | Google Play Store | Dados Pessoais: Dados de uso |
+
+---
+
+## Política de privacidade completa
+
+### Tipos de Dados coletados
+
+Entre os tipos de Dados Pessoais que este Aplicativo coleta, por si mesmo ou através de terceiros, existem: geografia; número de Usuários; número de sessões; duração da sessão; primeiras inicializações; sistemas operacionais; Dados de uso; nome; sobrenome; e-mail; nome de Usuário; senha; contas de mídia social; Permissão de câmera; Permissão de contas de mídia social; Permissão de armazenamento.
+
+Detalhes completos sobre cada tipo de Dados Pessoais coletados são fornecidos nas seções dedicadas desta política de privacidade ou por textos explicativos específicos exibidos antes da coleta de Dados.
+Os Dados Pessoais poderão ser fornecidos livremente pelo Usuário, ou, no caso dos Dados de Utilização, coletados automaticamente ao se utilizar este Aplicativo.
+A menos que especificado diferentemente todos os Dados solicitados por este Aplicativo são obrigatórios e a falta de fornecimento destes Dados poderá impossibilitar este Aplicativo de fornecer os seus Serviços. Nos casos em que este Aplicativo afirmar especificamente que alguns Dados não forem obrigatórios, os Usuários ficam livres para deixarem de comunicar estes Dados sem nenhuma consequência para a disponibilidade ou o funcionamento do Serviço.
+Os Usuários que tiverem dúvidas a respeito de quais Dados Pessoais são obrigatórios estão convidados a entrar em contato com o Proprietário.
+Quaisquer usos de cookies – ou de outras ferramentas de rastreamento – por este Aplicativo ou pelos proprietários de serviços terceiros utilizados por este Aplicativo serão para a finalidade de fornecer os Serviços solicitados pelo Usuário, além das demais finalidades descritas no presente documento e na Política de Cookies, se estiver disponível.
+
+Os Usuários ficam responsáveis por quaisquer Dados Pessoais de terceiros que forem obtidos, publicados ou compartilhados através deste Serviço (este Aplicativo) e confirmam que possuem a autorização dos terceiros para fornecerem os Dados para o Proprietário.
+
+### Modo e local de processamento dos Dados
+
+#### Método de processamento
+
+O Proprietário tomará as medidas de segurança adequadas para impedir o acesso não autorizado, divulgação, alteração ou destruição não autorizada dos Dados.
+O processamento dos Dados é realizado utilizando computadores e /ou ferramentas de TI habilitadas, seguindo procedimentos organizacionais e meios estritamente relacionados com os fins indicados. Além do Proprietário, em alguns casos, os Dados podem ser acessados por certos tipos de pessoas encarregadas, envolvidas com a operação deste Serviço (este Aplicativo) (administração, vendas, marketing, administração legal do sistema) ou pessoas externas (como fornecedores terceirizados de serviços técnicos, carteiros, provedores de hospedagem, empresas de TI, agências de comunicação) nomeadas, quando necessário, como Processadores de Dados por parte do Proprietário. A lista atualizada destas partes pode ser solicitada ao Proprietário a qualquer momento.
+
+#### Base jurídica para o processamento
+
+O Proprietário poderá processar os Dados Pessoais relacionados ao Usuário se uma das hipóteses a seguir se aplicar:
+
+Os Usuários tenham dado a sua anuência para uma ou mais finalidades específicas; Observação: De acordo com algumas legislações o Proprietário poderá ter a permissão para processar os Dados Pessoais ATÉ QUE O Usuário faça objeção a isto (“opt-out”), sem ter que se basear em anuência ou em quaisquer outras bases jurídicas a seguir. Isto contudo não se aplica sempre que o processamento de Dados Pessoais estiver sujeito à legislação europeia de proteção de dados;
+o fornecimento dos Dados for necessário para o cumprimento de um contrato com o Usuário e/ou quaisquer obrigações pré-contratuais do mesmo;
+o processamento for necessário para o cumprimento de uma obrigação jurídica à qual o Proprietário estiver sujeito;
+o processamento estiver relacionado a uma tarefa que for executada no interesse público ou no exercício de uma autorização oficial na qual o Proprietário estiver investido;
+o processamento for necessário para a finalidade de interesses legítimos perseguidos pelo Proprietário ou por um terceiro;
+Em qualquer caso, o Proprietário colaborará de bom grado para esclarecer qual a base jurídica que se aplica ao processamento, e em especial se o fornecimento de Dados for um requisito obrigatório por força de lei ou contratual, ou uma exigência necessária para celebrar um contrato.
+
+#### Lugar
+
+Os dados são processados ​​nas sedes de operação dos Proprietários, e em quaisquer outros lugares onde as partes envolvidas com o processamento estiverem localizadas.
+Dependendo da localização do Usuário as transferências de dados poderão envolver a transferência dos Dados do Usuário para outro país que não seja o seu. Para descobrirem mais sobre o local de processamento de tais Dados transferidos os Usuários poderão verificar a seção contendo os detalhes sobre o processamento de Dados Pessoais.
+
+Os Usuários também possuem o direito de serem informados sobre a base jurídica das transferências de Dados para países de fora da União Europeia ou para quaisquer organizações internacionais regidas pelo direito internacional público ou formadas por dois ou mais países, tal como a ONU, e sobre as medidas de segurança tomadas pelo Proprietário para proteger os seus Dados.
+
+Se ocorrerem quaisquer tais transferências os Usuários poderão descobrir mais a respeito verificando as seções pertinentes deste documento ou perguntando ao Proprietário utilizando as informações fornecidas na seção de contatos.
+
+#### Período de conservação
+
+Os Dados Pessoais serão processados e armazenados pelo tempo que for necessário para as finalidades para as quais forem coletados.
+
+Portanto:
+
+* Os Dados Pessoais coletados para as finalidades relacionadas com a execução de um contrato entre o Proprietário e o Usuário serão conservados até que tal contrato tenha sido completamente cumprido.
+* Os Dados Pessoais coletados para as finalidades relacionadas com os legítimos interesses do Proprietário serão conservados pelo tempo que for necessário para cumprir tais finalidades. Os Usuários poderão obter informações específicas sobre os interesses legítimos perseguidos pelo Proprietário dentro das seções pertinentes deste documento ou entrando em contato com o Proprietário.
+
+O Proprietário poderá ter a permissão de conservar os Dados Pessoais por um prazo maior sempre que o Usuário tiver dado a sua autorização para tal processamento, enquanto tal autorização não tiver sido retirada. Além disso, o Proprietário poderá ficar obrigado a conservar os Dados Pessoais por um prazo maior em todas as ocasiões em que estiver obrigado a fazê-lo para o cumprimento de uma obrigação jurídica ou em cumprimento de um mandado de uma autoridade.
+
+Assim que o prazo de conservação vencer os Dados Pessoais serão apagados. Desta forma o direito de acessar, o direito de apagar, o direito de corrigir e o direito à portabilidade dos dados não poderão ter o seu cumprimento exigido após o vencimento do prazo de conservação.
+
+### As finalidades do processamento
+
+Os Dados relativos ao Usuário são coletados para permitir que o Proprietário preste seu Serviço, cumpra suas obrigações legais, responda a solicitações de execução, proteja seus direitos e interesses (ou aqueles de seus Usuários ou terceiros), detecte qualquer atividade maliciosa ou fraudulenta, assim como: Estatísticas, Serviços de plataforma e hospedagem, Registro e autenticação e Permissões de dispositivos para acesso a Dados Pessoais.
+
+Para obter informações específicas sobre os Dados Pessoais utilizados para cada finalidade, o Usuário poderá consultar a seção "Informações detalhadas sobre o processamento de Dados Pessoais".
+
+### Permissões de dispositivos para acesso a Dados Pessoais
+
+Dependendo do dispositivo específico do Usuário, este Aplicativo pode solicitar certas permissões que permitem-no acessar os Dados do dispositivo do Usuário conforme descrito abaixo.
+
+Por padrão estas permissões devem ser concedidas pelo Usuário antes que as respectivas informações possam ser acessadas. Uma vez que a permissão tenha sido dada, esta pode ser revogada pelo Usuário a qualquer momento. Para poder revogar estas permissões os Usuários devem consultar as configurações do dispositivo ou entrar em contato com o Proprietário para receber suporte através dos dados para contato fornecidos no presente documento.
+O procedimento exato para controlar as permissões de aplicativos poderá depender dos dispositivo e software do Usuário.
+
+Por favor observar que a revogação de tais permissões poderá afetar o funcionamento apropriado do este Aplicativo
+
+Se o Usuário conceder quaisquer das permissões relacionadas abaixo, estes Dados Pessoais respectivos poderão ser processados (isto é, acessados, modificados ou removidos) por este Aplicativo.
+
+* Permissão de armazenamento - Usada para acessar o armazenamento externo compartilhado, inclusive a leitura e o acréscimo de quaisquer itens.
+
+* Permissão de contas de mídia social - Usada para acessar os perfis de contas de mídias sociais do Usuário, tais como o Facebook e o Twitter.
+
+* Permissão de câmera - Usada para acessar a câmera ou capturar imagens e vídeo do dispositivo.
